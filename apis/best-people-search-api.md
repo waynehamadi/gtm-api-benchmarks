@@ -1,6 +1,6 @@
 # People lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 96.9 out of 100. GetProspect scores 100 out of 100 for accuracy. GetProspect's plan "$49 monthly, Starter" costs $0 extra per 1,000 people. The $49 monthly price covers any number of people. We rank 61 providers. We last tested them on 2026-11-27.
 
@@ -16,7 +16,7 @@ Every plan below is on our ranking page, [People lookup API: best providers in 2
 | 6 | [MillionPhones](https://datacircle.dev/people-search-apis/millionphones/300-monthly-pro-40000-credits-mo-get-search-people) | $300 monthly, Pro 40,000 credits/mo | 76.8 | 77 | $0.75 per 1,000 people | 2026-11-16 |
 | 7 | [GetLeads](https://datacircle.dev/people-search-apis/getleads/497-monthly-unlimited-post-api-v1-contacts-search) | $497 monthly, Unlimited | 76 | 62 | $0.083 per 1,000 people | 2026-11-16 |
 | 8 | [graph8](https://datacircle.dev/people-search-apis/graph8/99-monthly) | $99 monthly | 74.6 | 79 | $0.000023 per 1,000 people when you call at the rate limit all month | 2026-11-16 |
-| 9 | [NeuralVerge](https://datacircle.dev/people-search-apis/neuralverge/50-monthly-base-post-functions-v1-run-company-employees) | $50 monthly, Base | 72.2 | 88 | $2.00 per 1,000 people | 2026-11-16 |
+| 9 | [NeuralVerge](https://datacircle.dev/people-search-apis/neuralverge/50-monthly-base-post-functions-v1-run-company-employees) | $50 monthly, Base | 72.1 | 88 | $2.00 per 1,000 people | 2026-11-16 |
 | 10 | [LeadMagic](https://datacircle.dev/people-search-apis/leadmagic/499-monthly-professional-post-v1-people-employee-finder) | $499 monthly, Professional | 72.1 | 80 | $0.50 per 1,000 people | 2026-11-16 |
 | 11 | [RouterGrowth](https://datacircle.dev/people-search-apis/routergrowth/39-monthly) | $39 monthly | 71.9 | 72 | $0.37 per 1,000 people | 2026-10-25 |
 | 12 | [LeadMCP](https://datacircle.dev/people-search-apis/leadmcp/49-monthly-leadmcp-post-contacts-search) | $49 monthly | 71.2 | 68 | $0.049 per 1,000 people | 2026-11-16 |
@@ -28,12 +28,12 @@ Every plan below is on our ranking page, [People lookup API: best providers in 2
 | 18 | [Exa](https://datacircle.dev/people-search-apis/exa/top-up-from-5-developer-pay-as-you-go-post-search-search) | top-up from $5, Developer (pay as you go) | 61.8 | 87 | $0.70 per 1,000 people | 2026-11-16 |
 | 19 | [The Swarm](https://datacircle.dev/people-search-apis/the-swarm/500-monthly-premium-1000-post-v3-profiles-fetch) | $500 monthly, Premium 1000 | 60.6 | 66 | $10.00 per 1,000 people | 2026-10-20 |
 | 20 | [OneShot](https://datacircle.dev/people-search-apis/oneshot/top-up-from-0-01-card-via-stripe-checkout) | top-up from $0.01, Card via Stripe Checkout | 58.1 | 65 | $0.02 per 1,000 people | 2026-11-16 |
-| 21 | [PeopleSearch.im](https://datacircle.dev/people-search-apis/peoplesearch-im/50-pack-scale-post-api-v1-deliver) | $50 pack, Scale | 57.9 | 92 | $27.78 per 1,000 people | 2026-11-16 |
-| 22 | [Village](https://datacircle.dev/people-search-apis/village/1-monthly) | $1 monthly | 57.9 | 58 | $3.00 per 1,000 people | 2026-11-16 |
+| 21 | [Village](https://datacircle.dev/people-search-apis/village/1-monthly) | $1 monthly | 57.9 | 58 | $3.00 per 1,000 people | 2026-11-16 |
+| 22 | [PeopleSearch.im](https://datacircle.dev/people-search-apis/peoplesearch-im/50-pack-scale-post-api-v1-deliver) | $50 pack, Scale | 57.8 | 92 | $27.78 per 1,000 people | 2026-11-16 |
 | 23 | [DiscoLike](https://datacircle.dev/people-search-apis/discolike/99-monthly-starter-post-contacts-discover) | $99 monthly, Starter | 57.5 | 71 | $3.50 per 1,000 people | 2026-11-16 |
 | 24 | [CompanyEnrich](https://datacircle.dev/people-search-apis/companyenrich/149-monthly-pro-post-people-search-search) | $149 monthly, Pro | 50.4 | 71 | $5.96 per 1,000 people | 2026-10-24 |
 | 25 | [Instantly](https://datacircle.dev/people-search-apis/instantly/94-monthly) | $94 monthly | 50.3 | 91 |  | 2026-10-27 |
-| 26 | [Tamz](https://datacircle.dev/people-search-apis/tamz/r-100-pack) | R$100 (about $20) pack | 50.1 | 65 | $14.10 per 1,000 people | 2026-11-25 |
+| 26 | [Tamz](https://datacircle.dev/people-search-apis/tamz/r-100-pack) | R$100 (about $20) pack | 50 | 65 | $14.10 per 1,000 people | 2026-11-25 |
 | 27 | [Explee](https://datacircle.dev/people-search-apis/explee/top-up-credits-pay-as-you-go-post-public-api-v1-search-people-by-domains) | top-up, Credits (pay as you go) | 49.3 | 50 | $10.00 per 1,000 people | 2026-11-16 |
 | 28 | [Listar](https://datacircle.dev/people-search-apis/listar/top-up-from-10) | top-up from €10 | 47.7 | 72 | $56.27 per 1,000 people | 2026-11-27 |
 | 29 | [Leadscart](https://datacircle.dev/people-search-apis/leadscart/29-monthly) | $29 monthly | 43.3 | 80 |  | 2026-11-16 |

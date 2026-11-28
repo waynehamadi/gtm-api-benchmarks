@@ -1,6 +1,6 @@
 # Web scraping API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 Scrape.land ranks first in our benchmark, with an Overall score of 85.1 out of 100. Scrape.land scores 92 out of 100 for accuracy. Scrape.land's plan "$19 monthly, Pool" costs $0.00073 per 1,000 pages when you call at the rate limit all month. We rank 270 providers. We last tested them on 2026-11-26.
 
@@ -16,8 +16,8 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 6 | [AlterLab](https://datacircle.dev/web-scraping-apis/alterlab/top-up-from-10-deposit-10-post-api-v1-scrape-scrape-a-web-page) | top-up from $10, Deposit $10 | 81.3 | 87 | $0.20 per 1,000 pages | 2026-11-01 |
 | 7 | [APIFreaks](https://datacircle.dev/web-scraping-apis/apifreaks/100-monthly-monthly-1500000-credits-post-scraping-web-scraper-api) | $100 monthly, Monthly 1,500,000 credits | 81.2 | 86 | $0.27 per 1,000 pages | 2026-11-25 |
 | 8 | [Geonode](https://datacircle.dev/web-scraping-apis/geonode/100-pack-try-unlimited-100-for-48-hours-post-v1-extract) | $100 pack, Try Unlimited, $100 for 48 hours | 80.6 | 91 | $0.20 per 1,000 pages | 2026-11-03 |
-| 9 | [FineData](https://datacircle.dev/web-scraping-apis/finedata/284-monthly-team-m-post-api-v1-scrape-scrape-url) | $284 monthly, Team M | 80.3 | 87 | $0.095 per 1,000 pages | 2026-11-01 |
-| 10 | [Crawl4AI Cloud](https://datacircle.dev/web-scraping-apis/crawl4ai-cloud/10-monthly-starter-post-scrape-scrape-browser-engine) | $10 monthly, Starter | 80.2 | 91 | $0.50 per 1,000 pages | 2026-11-15 |
+| 9 | [FineData](https://datacircle.dev/web-scraping-apis/finedata/399-monthly-team-l-post-api-v1-scrape-scrape-url) | $399 monthly, Team L | 80.4 | 87 | $0.08 per 1,000 pages | 2026-11-01 |
+| 10 | [Crawl4AI Cloud](https://datacircle.dev/web-scraping-apis/crawl4ai-cloud/10-monthly-starter-post-scrape-scrape-browser-engine) | $10 monthly, Starter | 80.3 | 91 | $0.50 per 1,000 pages | 2026-11-15 |
 | 11 | [Scrappa](https://datacircle.dev/web-scraping-apis/scrappa/10-pack) | $10 pack | 80.2 | 83 | $0.30 per 1,000 pages | 2026-10-29 |
 | 12 | [Hydrafetch](https://datacircle.dev/web-scraping-apis/hydrafetch/99-monthly-ship-post-v1-web-scrape) | $99 monthly, Ship | 79.1 | 92 | $0.50 per 1,000 pages | 2026-11-15 |
 | 13 | [Scrapestack](https://datacircle.dev/web-scraping-apis/scrapestack/79-99-monthly-professional-get-scrape-scrape) | $79.99 monthly, Professional | 79 | 87 | $0.08 per 1,000 pages | 2026-10-28 |
@@ -26,9 +26,9 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 16 | [Scrapa](https://datacircle.dev/web-scraping-apis/scrapa/99-monthly) | $99 monthly, Scale | 78.3 | 86 | $0.25 per 1,000 pages | 2026-11-07 |
 | 17 | [Olostep](https://datacircle.dev/web-scraping-apis/olostep/99-monthly) | $99 monthly | 78.2 | 92 | $0.50 per 1,000 pages | 2026-11-25 |
 | 18 | [Parse Everything](https://datacircle.dev/web-scraping-apis/parse-everything/399-monthly-scale-post-api-v1-extract-single-url-extraction-api-post) | $399 monthly, Scale | 78.2 | 86 | $0.20 per 1,000 pages | 2026-11-07 |
-| 19 | [HirePulse](https://datacircle.dev/web-scraping-apis/hirepulse/free-daily-calls) | free daily calls | 78.1 | 63 | $0.00 per 1,000 pages | 2026-11-08 |
-| 20 | [Desearch](https://datacircle.dev/web-scraping-apis/desearch/top-up-pay-as-you-go-get-web-extract-extract) | top-up, Pay as you go | 78 | 85 | $0.50 per 1,000 pages | 2026-11-06 |
-| 21 | [Ragfeed](https://datacircle.dev/web-scraping-apis/ragfeed/199-monthly-strom-post-v2-scrape) | €199 monthly, Strom | 77.1 | 86 | $0.45 per 1,000 pages | 2026-11-07 |
+| 19 | [Desearch](https://datacircle.dev/web-scraping-apis/desearch/top-up-pay-as-you-go-get-web-extract-extract) | top-up, Pay as you go | 78.1 | 85 | $0.50 per 1,000 pages | 2026-11-06 |
+| 20 | [HirePulse](https://datacircle.dev/web-scraping-apis/hirepulse/free-daily-calls) | free daily calls | 78.1 | 63 | $0.00 per 1,000 pages | 2026-11-08 |
+| 21 | [Ragfeed](https://datacircle.dev/web-scraping-apis/ragfeed/199-monthly-strom-post-v2-scrape) | €199 monthly, Strom | 77.2 | 86 | $0.45 per 1,000 pages | 2026-11-07 |
 | 22 | [GcrawlAI](https://datacircle.dev/web-scraping-apis/gcrawlai/499-monthly) | $499 monthly, Scale | 76.5 | 92 | $0.67 per 1,000 pages | 2026-11-07 |
 | 23 | [Perplexity](https://datacircle.dev/web-scraping-apis/perplexity/top-up) | top-up | 76 | 85 | $1.00 per 1,000 pages | 2026-11-25 |
 | 24 | [API Tool Calls](https://datacircle.dev/web-scraping-apis/api-tool-calls/free) | free | 76 | 58 | $0.00 per 1,000 pages | 2026-11-10 |
@@ -46,7 +46,7 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 36 | [Berrycrawl](https://datacircle.dev/web-scraping-apis/berrycrawl/top-up-from-10-pay-as-you-go-tier-1-post-scrape-scrape-one-web-page) | top-up from $10, Pay as you go, Tier 1 | 74 | 86 | $1.00 per 1,000 pages | 2026-11-13 |
 | 37 | [Scrapeless](https://datacircle.dev/web-scraping-apis/scrapeless/49-monthly-growth-post-api-v2-unlocker-request-web-unlocker) | $49 monthly, Growth | 73.9 | 87 | $0.90 per 1,000 pages | 2026-10-28 |
 | 38 | [AIsa](https://datacircle.dev/web-scraping-apis/aisa/19-monthly-builder-post-apis-v1-firecrawl-scrape) | $19 monthly, Builder | 73.7 | 77 | $0.68 per 1,000 pages | 2026-11-10 |
-| 39 | [FetchFox](https://datacircle.dev/web-scraping-apis/fetchfox/10-monthly) | $10 monthly, Monthly subscription | 73.4 | 91 | $1.00 per 1,000 pages | 2026-11-03 |
+| 39 | [FetchFox](https://datacircle.dev/web-scraping-apis/fetchfox/10-monthly) | $10 monthly, Monthly subscription | 73.5 | 91 | $1.00 per 1,000 pages | 2026-11-03 |
 | 40 | [Fastcrawl](https://datacircle.dev/web-scraping-apis/fastcrawl/5-monthly) | $5 monthly | 73.4 | 86 | $1.00 per 1,000 pages | 2026-11-13 |
 | 41 | [Agent Toolbox](https://datacircle.dev/web-scraping-apis/agent-toolbox/free-get-free-markdown) | free | 73.4 | 71 | $0.00 per 1,000 pages | 2026-11-09 |
 | 42 | [80legs](https://datacircle.dev/web-scraping-apis/80legs/29-monthly) | $29 monthly | 73.1 | 80 | $0 extra per 1,000. The $29 monthly price covers any number of pages | 2026-11-14 |
@@ -61,7 +61,7 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 51 | [JsonLink](https://datacircle.dev/web-scraping-apis/jsonlink/15-monthly-hobbie-post-api-markdown) | $15 monthly, Hobbie | 69.9 | 57 | $0.30 per 1,000 pages | 2026-11-07 |
 | 52 | [Exa](https://datacircle.dev/web-scraping-apis/exa/top-up-from-5-developer-pay-as-you-go-post-contents-get-contents) | top-up from $5, Developer (pay as you go) | 69.8 | 54 | $1.00 per 1,000 pages | 2026-11-01 |
 | 53 | [DeepSFetch](https://datacircle.dev/web-scraping-apis/deepsfetch/249-monthly) | $249 monthly | 69.3 | 82 | $1.00 per 1,000 pages | 2026-11-06 |
-| 54 | [Seonio](https://datacircle.dev/web-scraping-apis/seonio/60-monthly) | $60 monthly | 69.2 | 86 | $1.33 per 1,000 pages | 2026-11-07 |
+| 54 | [Seonio](https://datacircle.dev/web-scraping-apis/seonio/60-monthly) | $60 monthly | 69.1 | 86 | $1.33 per 1,000 pages | 2026-11-07 |
 | 55 | [Shotkiln](https://datacircle.dev/web-scraping-apis/shotkiln/49-monthly-scale-get-v1-pdf) | $49 monthly, Scale | 68.9 | 82 | $0.98 per 1,000 pages | 2026-11-14 |
 | 56 | [Scrape Technology](https://datacircle.dev/web-scraping-apis/scrape-technology/395-monthly-professional-post-api-scrape) | $395 monthly, Professional | 68.8 | 72 | $0.79 per 1,000 pages | 2026-11-23 |
 | 57 | [Oassis](https://datacircle.dev/web-scraping-apis/oassis/5-pack-2500-credits-post-web-v1-scrape-web-scrape) | $5 pack, 2,500 credits | 68.7 | 92 | $2.00 per 1,000 pages | 2026-11-13 |
@@ -77,7 +77,7 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 67 | [Context.dev](https://datacircle.dev/web-scraping-apis/context-dev/500-monthly-scale-post-v1-web-scrape-scrape-full) | $500 monthly, Scale | 66.7 | 92 | $1.00 per 1,000 pages | 2026-11-01 |
 | 68 | [ScreenshotAPI](https://datacircle.dev/web-scraping-apis/screenshotapi/69-monthly) | $69 monthly | 66.7 | 92 | $1.73 per 1,000 pages | 2026-11-04 |
 | 69 | [Nimble](https://datacircle.dev/web-scraping-apis/nimble/pay-as-you-go) | pay as you go | 66 | 87 | $1.00 per 1,000 pages | 2026-11-01 |
-| 70 | [API Ninjas](https://datacircle.dev/web-scraping-apis/api-ninjas/299-monthly) | $299 monthly | 65.7 | 86 | $0.03 per 1,000 pages | 2026-10-31 |
+| 70 | [API Ninjas](https://datacircle.dev/web-scraping-apis/api-ninjas/299-monthly) | $299 monthly | 65.8 | 86 | $0.03 per 1,000 pages | 2026-10-31 |
 | 71 | [SpecStream](https://datacircle.dev/web-scraping-apis/specstream/top-up-from-10) | top-up from $10 | 65.4 | 58 | $0.80 per 1,000 pages | 2026-11-07 |
 | 72 | [ScrapeNest](https://datacircle.dev/web-scraping-apis/scrapenest/top-up-pay-as-you-go-post-v1-scrape-url-scrape-url) | top-up, Pay-as-you-go | 65.3 | 86 | $0.20 per 1,000 pages | 2026-11-10 |
 | 73 | [Thunderbit](https://datacircle.dev/web-scraping-apis/thunderbit/120-monthly-pro-post-distill-distill-single-page) | $120 monthly, Pro | 65.2 | 72 | $1.00 per 1,000 pages | 2026-10-29 |
@@ -105,8 +105,8 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 95 | [AgentQL](https://datacircle.dev/web-scraping-apis/agentql/0-monthly) | $0 monthly | 63.1 | 84 | $0.00 per 1,000 pages | 2026-11-06 |
 | 96 | [APICK](https://datacircle.dev/web-scraping-apis/apick/top-up-from-55000-prepaid-points-post-rest-url-html) | top-up from ₩55,000 (about $41), Prepaid points | 63 | 92 | $3.75 per 1,000 pages | 2026-11-10 |
 | 97 | [Sofya](https://datacircle.dev/web-scraping-apis/sofya/top-up-from-10) | top-up from $10 | 63 | 86 | $2.50 per 1,000 pages | 2026-11-09 |
-| 98 | [Extracto](https://datacircle.dev/web-scraping-apis/extracto/69-monthly-standard-post-v1-scrape-render-a-page-into-markdown-html-text-links-or-json) | $69 monthly, Standard | 62.9 | 92 | $2.30 per 1,000 pages | 2026-11-18 |
-| 99 | [Orange Slice](https://datacircle.dev/web-scraping-apis/orange-slice/top-up) | top-up | 62.9 | 91 | $5.00 per 1,000 pages | 2026-11-25 |
+| 98 | [Orange Slice](https://datacircle.dev/web-scraping-apis/orange-slice/top-up) | top-up | 62.9 | 91 | $5.00 per 1,000 pages | 2026-11-25 |
+| 99 | [Extracto](https://datacircle.dev/web-scraping-apis/extracto/69-monthly-standard-post-v1-scrape-render-a-page-into-markdown-html-text-links-or-json) | $69 monthly, Standard | 62.8 | 92 | $2.30 per 1,000 pages | 2026-11-18 |
 | 100 | [Anakin](https://datacircle.dev/web-scraping-apis/anakin/top-up-from-10-business-top-up-post-v1-url-scraper-scrape-scrape-url-inline) | top-up from $10, Business top-up | 62.8 | 87 | $0.89 per 1,000 pages | 2026-10-29 |
 | 101 | [2Captcha](https://datacircle.dev/web-scraping-apis/2captcha/0-30-pack-scraper-1k-post-tasks-sync) | $0.30 pack, Scraper-1K | 62.8 | 86 | $0.30 per 1,000 pages | 2026-11-24 |
 | 102 | [Parallel](https://datacircle.dev/web-scraping-apis/parallel/top-up) | top-up | 62.7 | 67 | $1.00 per 1,000 pages | 2026-11-01 |
@@ -122,7 +122,7 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 112 | [Writ](https://datacircle.dev/web-scraping-apis/writ/15-monthly) | $15 monthly | 61.6 | 86 | $0.75 per 1,000 pages | 2026-11-11 |
 | 113 | [AnyCrawl](https://datacircle.dev/web-scraping-apis/anycrawl/99-monthly) | $99 monthly | 61.5 | 92 | $0.66 per 1,000 pages | 2026-10-29 |
 | 114 | [LLMLayer](https://datacircle.dev/web-scraping-apis/llmlayer/top-up-pay-as-you-go-post-api-v2-scrape-scraper-api) | top-up, Pay as you go | 61.5 | 87 | $1.00 per 1,000 pages | 2026-11-01 |
-| 115 | [Bright Data](https://datacircle.dev/web-scraping-apis/bright-data/top-up-pay-as-you-go-post-request) | top-up, Pay as you go | 61.5 | 86 | $1.50 per 1,000 pages | 2026-11-19 |
+| 115 | [Bright Data](https://datacircle.dev/web-scraping-apis/bright-data/top-up-pay-as-you-go-post-request) | top-up, Pay as you go | 61.4 | 86 | $1.50 per 1,000 pages | 2026-11-19 |
 | 116 | [Tabstack](https://datacircle.dev/web-scraping-apis/tabstack/10-monthly) | $10 monthly, Starter | 61.3 | 91 | $1.00 per 1,000 pages | 2026-11-03 |
 | 117 | [ScrapeGraphAI](https://datacircle.dev/web-scraping-apis/scrapegraphai/500-monthly-pro-plan-post-api-scrape-scrape-markdown) | $500 monthly, Pro Plan | 61.1 | 91 | $0.67 per 1,000 pages | 2026-10-29 |
 | 118 | [Browserless](https://datacircle.dev/web-scraping-apis/browserless/200-monthly-starter-post-smart-scrape-smart-scrape-api) | $200 monthly, Starter | 61.1 | 86 | $0.56 per 1,000 pages | 2026-10-29 |
@@ -139,18 +139,18 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 129 | [ScrapeUnblocker](https://datacircle.dev/web-scraping-apis/scrapeunblocker/pay-as-you-go) | pay as you go | 59.5 | 81 | $1.13 per 1,000 pages | 2026-11-26 |
 | 130 | [AndiAI](https://datacircle.dev/web-scraping-apis/andiai/49-monthly) | $49 monthly | 59.5 | 54 | $1.00 per 1,000 pages | 2026-11-07 |
 | 131 | [Lightpanda](https://datacircle.dev/web-scraping-apis/lightpanda/19-monthly) | $19 monthly | 59.3 | 92 |  | 2026-11-07 |
-| 132 | [ToolTrace](https://datacircle.dev/web-scraping-apis/tooltrace/15-pack) | $15 pack | 59.3 | 86 | $1.50 per 1,000 pages | 2026-11-07 |
-| 133 | [Spicrawl](https://datacircle.dev/web-scraping-apis/spicrawl/14-monthly-starter-post-v1-scrape-scrape-a-url) | $14 monthly, Starter | 59.2 | 86 | $0.47 per 1,000 pages | 2026-11-18 |
+| 132 | [Spicrawl](https://datacircle.dev/web-scraping-apis/spicrawl/14-monthly-starter-post-v1-scrape-scrape-a-url) | $14 monthly, Starter | 59.2 | 86 | $0.47 per 1,000 pages | 2026-11-18 |
+| 133 | [ToolTrace](https://datacircle.dev/web-scraping-apis/tooltrace/15-pack) | $15 pack | 59.2 | 86 | $1.50 per 1,000 pages | 2026-11-07 |
 | 134 | [ReplyNodes](https://datacircle.dev/web-scraping-apis/replynodes/99-monthly) | $99 monthly | 59.2 | 74 | $2.97 per 1,000 pages | 2026-11-07 |
 | 135 | [upAPI](https://datacircle.dev/web-scraping-apis/upapi/499-monthly) | $499 monthly | 59.1 | 72 | $0.30 per 1,000 pages | 2026-11-07 |
-| 136 | [Agenty](https://datacircle.dev/web-scraping-apis/agenty/top-up-pay-as-you-go-post-v1-content) | top-up, Pay as you go | 59 | 87 | $5.00 per 1,000 pages | 2026-11-24 |
-| 137 | [Scrapi](https://datacircle.dev/web-scraping-apis/scrapi/149-monthly-business-post-mcp-scrape-url) | $149 monthly, Business | 58.8 | 91 | $2.98 per 1,000 pages | 2026-11-07 |
-| 138 | [RankSpot](https://datacircle.dev/web-scraping-apis/rankspot/top-up-from-10) | top-up from $10 | 58.8 | 76 | $4.00 per 1,000 pages | 2026-11-11 |
+| 136 | [Agenty](https://datacircle.dev/web-scraping-apis/agenty/top-up-pay-as-you-go-post-v1-content) | top-up, Pay as you go | 58.9 | 87 | $5.00 per 1,000 pages | 2026-11-24 |
+| 137 | [RankSpot](https://datacircle.dev/web-scraping-apis/rankspot/top-up-from-10) | top-up from $10 | 58.8 | 76 | $4.00 per 1,000 pages | 2026-11-11 |
+| 138 | [Scrapi](https://datacircle.dev/web-scraping-apis/scrapi/149-monthly-business-post-mcp-scrape-url) | $149 monthly, Business | 58.7 | 91 | $2.98 per 1,000 pages | 2026-11-07 |
 | 139 | [Snapshot Site](https://datacircle.dev/web-scraping-apis/snapshot-site/39-monthly) | €39 monthly | 58.3 | 92 | $1.46 per 1,000 pages | 2026-11-08 |
 | 140 | [UnblockingAPI](https://datacircle.dev/web-scraping-apis/unblockingapi/10-pack) | €10 pack | 58.2 | 91 | $1.13 per 1,000 pages | 2026-11-15 |
 | 141 | [Coinslot](https://datacircle.dev/web-scraping-apis/coinslot/5-pack) | $5 pack | 58.1 | 85 | $5.00 per 1,000 pages | 2026-11-09 |
-| 142 | [OpenWeb Ninja](https://datacircle.dev/web-scraping-apis/openweb-ninja/150-monthly-mega-post-request-web-unblocker-with-javascript-rendering) | $150 monthly, Mega | 58 | 91 | $0.75 per 1,000 pages | 2026-11-25 |
-| 143 | [Domscout](https://datacircle.dev/web-scraping-apis/domscout/99-monthly-enterprise-post-scrape) | $99 monthly, Enterprise | 58 | 49 | $0.99 per 1,000 pages | 2026-11-10 |
+| 142 | [Domscout](https://datacircle.dev/web-scraping-apis/domscout/99-monthly-enterprise-post-scrape) | $99 monthly, Enterprise | 58.1 | 49 | $0.99 per 1,000 pages | 2026-11-10 |
+| 143 | [OpenWeb Ninja](https://datacircle.dev/web-scraping-apis/openweb-ninja/150-monthly-mega-post-request-web-unblocker-with-javascript-rendering) | $150 monthly, Mega | 58 | 91 | $0.75 per 1,000 pages | 2026-11-25 |
 | 144 | [WaterCrawl](https://datacircle.dev/web-scraping-apis/watercrawl/19-monthly) | €19 monthly | 57.9 | 86 | $0.71 per 1,000 pages | 2026-11-03 |
 | 145 | [PhantomJsCloud](https://datacircle.dev/web-scraping-apis/phantomjscloud/10-monthly) | $10 monthly | 57.8 | 86 | $0.022 per 1,000 pages | 2026-10-29 |
 | 146 | [Browserbeam](https://datacircle.dev/web-scraping-apis/browserbeam/29-monthly) | $29 monthly | 57.8 | 85 |  | 2026-11-07 |
@@ -184,10 +184,10 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 174 | [ScreenshotOne](https://datacircle.dev/web-scraping-apis/screenshotone/259-monthly) | $259 monthly | 53.6 | 86 | $5.18 per 1,000 pages | 2026-11-04 |
 | 175 | [Ransack](https://datacircle.dev/web-scraping-apis/ransack/15-monthly) | $15 monthly | 53.6 | 68 | $1.00 per 1,000 pages | 2026-11-08 |
 | 176 | [Site-Shot](https://datacircle.dev/web-scraping-apis/site-shot/50-monthly) | $50 monthly | 53.1 | 91 | $1.00 per 1,000 pages | 2026-11-07 |
-| 177 | [Steel](https://datacircle.dev/web-scraping-apis/steel/top-up-from-10) | top-up from $10 | 53.1 | 91 | $5.00 per 1,000 pages | 2026-10-29 |
-| 178 | [Surfsky](https://datacircle.dev/web-scraping-apis/surfsky/199-monthly) | $199 monthly | 53.1 | 91 | $8.00 per 1,000 pages | 2026-11-21 |
-| 179 | [Agent Extraction API](https://datacircle.dev/web-scraping-apis/agent-extraction-api/40-pack-20000-credits-get-api-page-markdown) | $40 pack, 20,000 credits | 53.1 | 65 | $4.00 per 1,000 pages | 2026-11-26 |
-| 180 | [Automatio](https://datacircle.dev/web-scraping-apis/automatio/18-monthly) | $18 monthly | 53.1 | 60 | $0.67 per 1,000 pages | 2026-11-07 |
+| 177 | [Surfsky](https://datacircle.dev/web-scraping-apis/surfsky/199-monthly) | $199 monthly | 53.1 | 91 | $8.00 per 1,000 pages | 2026-11-21 |
+| 178 | [Agent Extraction API](https://datacircle.dev/web-scraping-apis/agent-extraction-api/40-pack-20000-credits-get-api-page-markdown) | $40 pack, 20,000 credits | 53.1 | 65 | $4.00 per 1,000 pages | 2026-11-26 |
+| 179 | [Automatio](https://datacircle.dev/web-scraping-apis/automatio/18-monthly) | $18 monthly | 53.1 | 60 | $0.67 per 1,000 pages | 2026-11-07 |
+| 180 | [Steel](https://datacircle.dev/web-scraping-apis/steel/top-up-from-10) | top-up from $10 | 53 | 91 | $5.00 per 1,000 pages | 2026-10-29 |
 | 181 | [BrowserCloud](https://datacircle.dev/web-scraping-apis/browsercloud/19-monthly) | $19 monthly | 53 | 55 | $0.16 per 1,000 pages | 2026-11-09 |
 | 182 | [EnConvert](https://datacircle.dev/web-scraping-apis/enconvert/99-monthly-studio-post-v2-perceive) | $99 monthly, Studio | 52.9 | 80 | $6.60 per 1,000 pages | 2026-11-06 |
 | 183 | [JustSerpAPI](https://datacircle.dev/web-scraping-apis/justserpapi/400-monthly) | $400 monthly, Plus | 52.8 | 76 |  | 2026-11-06 |
@@ -203,19 +203,19 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 193 | [WebSearchAPI.ai](https://datacircle.dev/web-scraping-apis/websearchapi-ai/189-monthly) | $189 monthly | 51.3 | 87 | $3.78 per 1,000 pages | 2026-11-01 |
 | 194 | [Screenshot Scout](https://datacircle.dev/web-scraping-apis/screenshot-scout/319-monthly) | $319 monthly | 51.2 | 91 | $6.38 per 1,000 pages | 2026-11-25 |
 | 195 | [WebExtract](https://datacircle.dev/web-scraping-apis/webextract/50-pack-15000-credits-get-v1-extract) | $50 pack, 15,000 credits | 50.6 | 60 | $3.33 per 1,000 pages | 2026-11-09 |
-| 196 | [UpRock](https://datacircle.dev/web-scraping-apis/uprock/20-monthly) | $20 monthly | 50.5 | 92 |  | 2026-11-16 |
-| 197 | [Suprsonic](https://datacircle.dev/web-scraping-apis/suprsonic/29-monthly-pro-post-v1-scrape-scrape-standard) | $29 monthly, Pro | 50.4 | 92 | $29.00 per 1,000 pages | 2026-11-15 |
+| 196 | [Suprsonic](https://datacircle.dev/web-scraping-apis/suprsonic/29-monthly-pro-post-v1-scrape-scrape-standard) | $29 monthly, Pro | 50.4 | 92 | $29.00 per 1,000 pages | 2026-11-15 |
+| 197 | [UpRock](https://datacircle.dev/web-scraping-apis/uprock/20-monthly) | $20 monthly | 50.4 | 92 |  | 2026-11-16 |
 | 198 | [Rayobyte](https://datacircle.dev/web-scraping-apis/rayobyte/top-up) | top-up | 50.4 | 87 | $1.80 per 1,000 pages | 2026-10-29 |
 | 199 | [rasterly](https://datacircle.dev/web-scraping-apis/rasterly/99-monthly-scale-get-v1-read) | $99 monthly, Scale | 50.3 | 57 | $0.40 per 1,000 pages | 2026-11-07 |
-| 200 | [Simplescraper](https://datacircle.dev/web-scraping-apis/simplescraper/249-monthly) | $249 monthly, Scale | 50 | 86 | $4.98 per 1,000 pages | 2026-11-25 |
-| 201 | [API.SH](https://datacircle.dev/web-scraping-apis/api-sh/50-monthly-monthly-50-get-web-v1-page) | $50 monthly | 50 | 55 | $1.00 per 1,000 pages | 2026-11-06 |
+| 200 | [API.SH](https://datacircle.dev/web-scraping-apis/api-sh/50-monthly-monthly-50-get-web-v1-page) | $50 monthly | 50 | 55 | $1.00 per 1,000 pages | 2026-11-06 |
+| 201 | [Simplescraper](https://datacircle.dev/web-scraping-apis/simplescraper/249-monthly) | $249 monthly, Scale | 49.9 | 86 | $4.98 per 1,000 pages | 2026-11-25 |
 | 202 | [BrowserForest](https://datacircle.dev/web-scraping-apis/browserforest/249-monthly-business-post-scrape) | $249 monthly, Business | 49.6 | 86 | $4.15 per 1,000 pages | 2026-11-23 |
 | 203 | [AgentKey](https://datacircle.dev/web-scraping-apis/agentkey/12-90-monthly) | $12.90 monthly | 49.5 | 77 | $5.16 per 1,000 pages | 2026-11-13 |
 | 204 | [YepAPI](https://datacircle.dev/web-scraping-apis/yepapi/top-up-pay-as-you-go-post-v1-scrape) | top-up, Pay as you go | 49.5 | 72 | $10.00 per 1,000 pages | 2026-11-16 |
 | 205 | [Browserbase](https://datacircle.dev/web-scraping-apis/browserbase/99-monthly-startup-post-v1-fetch-10000-requests-a-month) | $99 monthly, Startup | 49.4 | 86 | $9.90 per 1,000 pages | 2026-11-06 |
-| 206 | [Geo402](https://datacircle.dev/web-scraping-apis/geo402/pay-as-you-go) | pay as you go | 49.3 | 86 | $5.00 per 1,000 pages | 2026-11-18 |
-| 207 | [ScreenshotMAX](https://datacircle.dev/web-scraping-apis/screenshotmax/199-monthly) | $199 monthly | 49.3 | 82 | $3.98 per 1,000 pages | 2026-11-11 |
-| 208 | [WebScrapingAPI](https://datacircle.dev/web-scraping-apis/webscrapingapi/149-monthly-advanced-get-v2-async-request) | $149 monthly, Advanced | 49.1 | 87 |  | 2026-10-29 |
+| 206 | [ScreenshotMAX](https://datacircle.dev/web-scraping-apis/screenshotmax/199-monthly) | $199 monthly | 49.3 | 82 | $3.98 per 1,000 pages | 2026-11-11 |
+| 207 | [Geo402](https://datacircle.dev/web-scraping-apis/geo402/pay-as-you-go) | pay as you go | 49.2 | 86 | $5.00 per 1,000 pages | 2026-11-18 |
+| 208 | [WebScrapingAPI](https://datacircle.dev/web-scraping-apis/webscrapingapi/149-monthly-advanced-get-v2-get-request) | $149 monthly, Advanced | 49 | 87 | $1.49 per 1,000 pages | 2026-10-29 |
 | 209 | [Corepin](https://datacircle.dev/web-scraping-apis/corepin/pay-as-you-go-postpaid-auto-payment-post-v1-crawl-scrape) | pay as you go, Postpaid auto-payment | 49 | 50 | $1.50 per 1,000 pages | 2026-11-16 |
 | 210 | [Sequentum](https://datacircle.dev/web-scraping-apis/sequentum/top-up) | top-up | 48.8 | 92 |  | 2026-11-09 |
 | 211 | [glim.sh](https://datacircle.dev/web-scraping-apis/glim-sh/top-up) | top-up | 48.6 | 59 | $2.00 per 1,000 pages | 2026-11-06 |
@@ -224,13 +224,13 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 214 | [Capture by Techulus](https://datacircle.dev/web-scraping-apis/capture-by-techulus/15-pack-15-get-api-key-hash-content) | $15 pack | 47.7 | 86 |  | 2026-11-16 |
 | 215 | [The Drive AI](https://datacircle.dev/web-scraping-apis/the-drive-ai/top-up-pro-post-api-v1-markdown-convert) | top-up, Pro | 47.6 | 78 | $10.00 per 1,000 pages | 2026-10-29 |
 | 216 | [IPRoyal](https://datacircle.dev/web-scraping-apis/iproyal/4-50-pack) | $4.50 pack | 47.5 | 70 | $0.90 per 1,000 pages | 2026-11-18 |
-| 217 | [socially](https://datacircle.dev/web-scraping-apis/socially/149-monthly-scale-post-v1-web-read-website-read-refreshed) | $149 monthly, Scale | 47.5 | 68 | $2.98 per 1,000 pages | 2026-11-11 |
-| 218 | [Browshot](https://datacircle.dev/web-scraping-apis/browshot/500-pack) | $500 pack | 47.4 | 76 | $8.00 per 1,000 pages | 2026-11-16 |
+| 217 | [Browshot](https://datacircle.dev/web-scraping-apis/browshot/500-pack) | $500 pack | 47.4 | 76 | $8.00 per 1,000 pages | 2026-11-16 |
+| 218 | [socially](https://datacircle.dev/web-scraping-apis/socially/149-monthly-scale-post-v1-web-read-website-read-refreshed) | $149 monthly, Scale | 47.4 | 68 | $2.98 per 1,000 pages | 2026-11-11 |
 | 219 | [Skyvern](https://datacircle.dev/web-scraping-apis/skyvern/29-monthly) | $29 monthly | 47.3 | 88 |  | 2026-11-26 |
-| 220 | [AgentDiet](https://datacircle.dev/web-scraping-apis/agentdiet/29-monthly) | $29 monthly | 46.4 | 47 | $1.45 per 1,000 pages | 2026-11-24 |
+| 220 | [AgentDiet](https://datacircle.dev/web-scraping-apis/agentdiet/29-monthly) | $29 monthly | 46.3 | 47 | $1.45 per 1,000 pages | 2026-11-24 |
 | 221 | [Rendex](https://datacircle.dev/web-scraping-apis/rendex/179-monthly) | $179 monthly | 46.2 | 60 | $1.79 per 1,000 pages | 2026-11-07 |
-| 222 | [PageBolt](https://datacircle.dev/web-scraping-apis/pagebolt/199-monthly) | $199 monthly | 46.1 | 60 | $1.99 per 1,000 pages | 2026-11-04 |
-| 223 | [grep.md](https://datacircle.dev/web-scraping-apis/grep-md/60-pack-agent-get-url-convert-url-to-markdown) | $60 pack, Agent | 46.1 | 53 | $0.60 per 1,000 pages | 2026-11-06 |
+| 222 | [grep.md](https://datacircle.dev/web-scraping-apis/grep-md/60-pack-agent-get-url-convert-url-to-markdown) | $60 pack, Agent | 46.1 | 53 | $0.60 per 1,000 pages | 2026-11-06 |
+| 223 | [PageBolt](https://datacircle.dev/web-scraping-apis/pagebolt/199-monthly) | $199 monthly | 46 | 60 | $1.99 per 1,000 pages | 2026-11-04 |
 | 224 | [Unstuckapi](https://datacircle.dev/web-scraping-apis/unstuckapi/10-pack) | $10 pack | 45.7 | 50 | $5.00 per 1,000 pages | 2026-11-06 |
 | 225 | [Databar](https://datacircle.dev/web-scraping-apis/databar/495-monthly) | $495 monthly | 45.5 | 77 | $9.90 per 1,000 pages | 2026-11-08 |
 | 226 | [Smooth](https://datacircle.dev/web-scraping-apis/smooth/50-monthly) | $50 monthly | 45.2 | 85 |  | 2026-11-09 |
@@ -276,7 +276,7 @@ Every plan below is on our ranking page, [Web scraping API: best providers in 20
 | 266 | [LinkPreview](https://datacircle.dev/web-scraping-apis/linkpreview/25-monthly) | $25 monthly | 27.6 | 1 |  | 2026-11-07 |
 | 267 | [Peekalink](https://datacircle.dev/web-scraping-apis/peekalink/49-monthly) | $49 monthly | 24.8 | 1 | $0.14 per 1,000 pages | 2026-11-07 |
 | 268 | [World News API](https://datacircle.dev/web-scraping-apis/world-news-api/39-monthly-reporter-get-extract-news-extract-news) | $39 monthly, Reporter | 24.2 | 8 | $5.20 per 1,000 pages | 2026-11-01 |
-| 269 | [Embedly](https://datacircle.dev/web-scraping-apis/embedly/119-monthly-api-get-1-extract) | $119 monthly, API | 19.8 | 6 | $11.90 per 1,000 pages | 2026-11-07 |
+| 269 | [Embedly](https://datacircle.dev/web-scraping-apis/embedly/119-monthly-api-get-1-extract) | $119 monthly, API | 19.7 | 6 | $11.90 per 1,000 pages | 2026-11-07 |
 | 270 | [Scrooge Tool Mill](https://datacircle.dev/web-scraping-apis/scrooge-tool-mill/pay-as-you-go-x402-pay-per-call-post-v1-page-meta) | pay as you go, x402 pay per call | 18.1 | 1 | $2.00 per 1,000 pages | 2026-11-10 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.

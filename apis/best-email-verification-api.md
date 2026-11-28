@@ -1,6 +1,6 @@
 # Email verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 pingutil ranks first in our benchmark, with an Overall score of 82.3 out of 100. pingutil scores 77 out of 100 for accuracy. pingutil's plan "free API key" costs $0.00 per 1,000 emails. We rank 346 providers. We last tested them on 2026-11-27.
 
@@ -41,12 +41,12 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 31 | [EmailCheckPro](https://datacircle.dev/validate-email-apis/emailcheckpro/99-90-monthly-advanced-30-day-plan-post-api-v1-check) | $99.90 monthly, Advanced · 30-day plan | 67.5 | 77 | $1.43 per 1,000 emails | 2026-11-16 |
 | 32 | [ProofTell](https://datacircle.dev/validate-email-apis/prooftell/pay-as-you-go-volume-250001-to-1000000-checks-a-month-post-v1-email) | pay as you go, Volume, 250,001 to 1,000,000 checks a month | 67.3 | 80 | $1.20 per 1,000 emails | 2026-11-22 |
 | 33 | [Reoon](https://datacircle.dev/validate-email-apis/reoon/9-monthly-daily-credits-get-verify) | $9 monthly, Daily Credits | 67.1 | 64 | $0.60 per 1,000 emails | 2026-11-06 |
-| 34 | [NullBounce](https://datacircle.dev/validate-email-apis/nullbounce/500-pack) | $500 pack | 66.5 | 77 | $0.50 per 1,000 emails | 2026-11-06 |
-| 35 | [EmailVerify.io](https://datacircle.dev/validate-email-apis/emailverify-io/45-monthly-30000-credits-billed-monthly-get-validate) | $45 monthly, 30,000 Credits, Billed Monthly | 66.5 | 62 | $1.50 per 1,000 emails | 2026-11-23 |
-| 36 | [mxprobe](https://datacircle.dev/validate-email-apis/mxprobe/9-pack) | $9 pack | 66.4 | 80 | $0.90 per 1,000 emails | 2026-11-03 |
-| 37 | [TrustLookup](https://datacircle.dev/validate-email-apis/trustlookup/249-monthly) | $249 monthly | 66 | 75 | $1.99 per 1,000 emails | 2026-11-11 |
-| 38 | [VerifyKit](https://datacircle.dev/validate-email-apis/verifykit/249-monthly-unlimited-post-v1-verify) | $249 monthly, Unlimited | 65.5 | 47 | $0.05 per 1,000 emails | 2026-11-06 |
-| 39 | [Truelist](https://datacircle.dev/validate-email-apis/truelist/225-pack-pay-as-you-go-up-to-250k-post-api-v1-verify-inline) | $225 pack, Pay as you go, up to 250k | 65.3 | 72 | $0.90 per 1,000 emails | 2026-11-18 |
+| 34 | [Truelist](https://datacircle.dev/validate-email-apis/truelist/225-pack-pay-as-you-go-up-to-250k-post-api-v1-verify-inline) | $225 pack, Pay as you go, up to 250k | 66.8 | 72 | $0.90 per 1,000 emails | 2026-11-18 |
+| 35 | [NullBounce](https://datacircle.dev/validate-email-apis/nullbounce/500-pack) | $500 pack | 66.5 | 77 | $0.50 per 1,000 emails | 2026-11-06 |
+| 36 | [EmailVerify.io](https://datacircle.dev/validate-email-apis/emailverify-io/45-monthly-30000-credits-billed-monthly-get-validate) | $45 monthly, 30,000 Credits, Billed Monthly | 66.5 | 62 | $1.50 per 1,000 emails | 2026-11-23 |
+| 37 | [mxprobe](https://datacircle.dev/validate-email-apis/mxprobe/9-pack) | $9 pack | 66.4 | 80 | $0.90 per 1,000 emails | 2026-11-03 |
+| 38 | [TrustLookup](https://datacircle.dev/validate-email-apis/trustlookup/249-monthly) | $249 monthly | 66 | 75 | $1.99 per 1,000 emails | 2026-11-11 |
+| 39 | [VerifyKit](https://datacircle.dev/validate-email-apis/verifykit/249-monthly-unlimited-post-v1-verify) | $249 monthly, Unlimited | 65.5 | 47 | $0.05 per 1,000 emails | 2026-11-06 |
 | 40 | [MailValid](https://datacircle.dev/validate-email-apis/mailvalid/499-monthly-mailvalid-plus-500000-credits-post-api-v1-verify-single) | $499 monthly, MailValid Plus 500,000 credits | 65.3 | 66 | $1.00 per 1,000 emails | 2026-11-06 |
 | 41 | [Unspam](https://datacircle.dev/validate-email-apis/unspam/252-monthly-custom-plan-over-100000-verifications-a-month-post-email-verification-instant-checks) | $258.40 monthly, Custom plan, over 100,000 verifications a month | 63.5 | 80 | $1.20 per 1,000 emails | 2026-11-24 |
 | 42 | [NexiphorVerifier](https://datacircle.dev/validate-email-apis/nexiphorverifier/389-pack-1000000-credits-post-api-v1-verify-single) | €389 pack, 1,000,000 credits | 63.5 | 58 | $0.44 per 1,000 emails | 2026-11-22 |

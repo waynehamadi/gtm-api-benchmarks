@@ -1,6 +1,6 @@
 # X (Twitter) post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 EveryInfra ranks first in our benchmark, with an Overall score of 66.8 out of 100. EveryInfra scores 35 out of 100 for accuracy. EveryInfra's plan "$10 pack" costs $0.0028 per 1,000 posts. We rank 59 providers. We last tested them on 2026-11-25.
 
@@ -9,24 +9,24 @@ Every plan below is on our ranking page, [X (Twitter) post API: best providers i
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [EveryInfra](https://datacircle.dev/x-post-apis/everyinfra/10-pack) | $10 pack | 66.8 | 35 | $0.0028 per 1,000 posts | 2026-11-07 |
-| 2 | [Scrappa](https://datacircle.dev/x-post-apis/scrappa/25-pack) | $25 pack | 65.7 | 46 | $0.015 per 1,000 posts | 2026-10-29 |
+| 2 | [Scrappa](https://datacircle.dev/x-post-apis/scrappa/10-pack) | $10 pack | 65.7 | 46 | $0.015 per 1,000 posts | 2026-10-29 |
 | 3 | [TwittrAPI](https://datacircle.dev/x-post-apis/twittrapi/top-up-from-20) | top-up from $20 | 61.3 | 66 | $0.005 per 1,000 posts | 2026-11-11 |
-| 4 | [ReefAPI](https://datacircle.dev/x-post-apis/reefapi/450-quarterly) | $450 quarterly | 61.2 | 45 | $0.025 per 1,000 posts | 2026-11-08 |
+| 4 | [ReefAPI](https://datacircle.dev/x-post-apis/reefapi/450-quarterly) | $450 quarterly | 61.3 | 45 | $0.025 per 1,000 posts | 2026-11-08 |
 | 5 | [TweetAPI](https://datacircle.dev/x-post-apis/tweetapi/17-monthly-pro-get-tw-v2-user-tweets) | $17 monthly, Pro | 60.2 | 62 | $0.0085 per 1,000 posts | 2026-10-29 |
-| 6 | [xdataapi](https://datacircle.dev/x-post-apis/xdataapi/200-pack) | $200 pack | 59 | 45 | $0.08 per 1,000 posts | 2026-11-20 |
+| 6 | [xdataapi](https://datacircle.dev/x-post-apis/xdataapi/200-pack) | $200 pack | 59.1 | 45 | $0.08 per 1,000 posts | 2026-11-20 |
 | 7 | [TwtAPI](https://datacircle.dev/x-post-apis/twtapi/12-monthly-basic-get-api-v1-twitter-usertweets) | $12 monthly, Basic | 57.7 | 61 | $0.012 per 1,000 posts | 2026-11-11 |
 | 8 | [Social Fetch](https://datacircle.dev/x-post-apis/social-fetch/29-monthly) | $29 monthly | 56.2 | 57 | $0.016 per 1,000 posts | 2026-11-07 |
-| 9 | [cheapxapi](https://datacircle.dev/x-post-apis/cheapxapi/top-up-pay-as-you-go-get-twitter-user-last-tweets) | top-up, Pay as you go | 52.7 | 53 | $0.03 per 1,000 posts | 2026-11-11 |
-| 10 | [Sorsa](https://datacircle.dev/x-post-apis/sorsa/199-monthly) | $199 monthly | 52.4 | 41 | $0.10 per 1,000 posts | 2026-10-29 |
+| 9 | [cheapxapi](https://datacircle.dev/x-post-apis/cheapxapi/top-up-pay-as-you-go-get-twitter-user-last-tweets) | top-up, Pay as you go | 52.8 | 53 | $0.03 per 1,000 posts | 2026-11-11 |
+| 10 | [Sorsa](https://datacircle.dev/x-post-apis/sorsa/199-monthly) | $199 monthly | 52.5 | 41 | $0.10 per 1,000 posts | 2026-10-29 |
 | 11 | [TwitterAPIs](https://datacircle.dev/x-post-apis/twitterapis/top-up-from-10-pay-as-you-go-get-twitter-user-tweets) | top-up from $10, Pay-as-you-go | 51.6 | 54 | $0.04 per 1,000 posts | 2026-10-29 |
-| 12 | [Desearch](https://datacircle.dev/x-post-apis/desearch/top-up-pay-as-you-go-get-twitter-user-posts) | top-up, Pay as you go | 50.3 | 55 | $0.15 per 1,000 posts | 2026-10-29 |
-| 13 | [ChatterAPI](https://datacircle.dev/x-post-apis/chatterapi/149-monthly) | $149 monthly | 49 | 35 | $0.093 per 1,000 posts | 2026-11-05 |
-| 14 | [YepAPI](https://datacircle.dev/x-post-apis/yepapi/top-up) | top-up | 47.4 | 48 | $0.10 per 1,000 posts | 2026-11-05 |
+| 12 | [Desearch](https://datacircle.dev/x-post-apis/desearch/top-up-pay-as-you-go-get-twitter-user-posts) | top-up, Pay as you go | 50.4 | 55 | $0.15 per 1,000 posts | 2026-10-29 |
+| 13 | [ChatterAPI](https://datacircle.dev/x-post-apis/chatterapi/149-monthly) | $149 monthly | 49.1 | 35 | $0.093 per 1,000 posts | 2026-11-05 |
+| 14 | [YepAPI](https://datacircle.dev/x-post-apis/yepapi/top-up) | top-up | 47.5 | 48 | $0.10 per 1,000 posts | 2026-11-05 |
 | 15 | [GetXAPI](https://datacircle.dev/x-post-apis/getxapi/15-monthly-pro-get-twitter-user-tweets) | $15 monthly, Pro | 47 | 38 | $0.025 per 1,000 posts | 2026-10-29 |
-| 16 | [TwitterAPI.io](https://datacircle.dev/x-post-apis/twitterapi-io/10-pack-10-recharge-get-twitter-user-last-tweets) | $10 pack, $10 recharge | 46.6 | 55 | $0.15 per 1,000 posts | 2026-11-04 |
-| 17 | [SocialData](https://datacircle.dev/x-post-apis/socialdata/top-up-usage-based-pricing-get-twitter-user-user-id-tweets) | top-up, Usage-based pricing | 45.9 | 47 | $0.20 per 1,000 posts | 2026-10-29 |
-| 18 | [XProAPI](https://datacircle.dev/x-post-apis/xproapi/5-pack-mini-get-twitter-user-last-tweets) | $5 pack, Mini | 43.8 | 40 | $0.11 per 1,000 posts | 2026-11-23 |
-| 19 | [glim.sh](https://datacircle.dev/x-post-apis/glim-sh/top-up-prepaid-balance-post-api-v1-twitter-users-ref-tweets) | top-up, Prepaid balance | 40.3 | 35 | $0.20 per 1,000 posts | 2026-11-05 |
+| 16 | [TwitterAPI.io](https://datacircle.dev/x-post-apis/twitterapi-io/10-pack-10-recharge-get-twitter-user-last-tweets) | $10 pack, $10 recharge | 46.7 | 55 | $0.15 per 1,000 posts | 2026-11-04 |
+| 17 | [SocialData](https://datacircle.dev/x-post-apis/socialdata/top-up-usage-based-pricing-get-twitter-user-user-id-tweets) | top-up, Usage-based pricing | 46 | 47 | $0.20 per 1,000 posts | 2026-10-29 |
+| 18 | [XProAPI](https://datacircle.dev/x-post-apis/xproapi/5-pack-mini-get-twitter-user-last-tweets) | $5 pack, Mini | 43.9 | 40 | $0.11 per 1,000 posts | 2026-11-23 |
+| 19 | [glim.sh](https://datacircle.dev/x-post-apis/glim-sh/top-up-prepaid-balance-post-api-v1-twitter-users-ref-tweets) | top-up, Prepaid balance | 40.5 | 35 | $0.20 per 1,000 posts | 2026-11-05 |
 | 20 | [FetchLayer](https://datacircle.dev/x-post-apis/fetchlayer/top-up) | top-up | 38.8 | 55 |  | 2026-11-23 |
 | 21 | [ScrapeAtlas](https://datacircle.dev/x-post-apis/scrapeatlas/19-pack) | $19 pack | 37.2 | 51 |  | 2026-11-25 |
 | 22 | [FetchGoblin](https://datacircle.dev/x-post-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 36.2 | 49 |  | 2026-11-07 |
@@ -38,16 +38,16 @@ Every plan below is on our ranking page, [X (Twitter) post API: best providers i
 | 28 | [ShapelessAI](https://datacircle.dev/x-post-apis/shapelessai/19-monthly) | $19 monthly | 29.4 | 40 |  | 2026-11-19 |
 | 29 | [CarryFeed](https://datacircle.dev/x-post-apis/carryfeed/free) | free | 64.1 | 30 | $0.00 per 1,000 posts | 2026-11-11 |
 | 30 | [Zapi](https://datacircle.dev/x-post-apis/zapi/rp129000-monthly) | Rp129,000 (about $7) monthly | 48.9 | 26 | $0.0018 per 1,000 posts | 2026-11-05 |
-| 31 | [TwexAPI](https://datacircle.dev/x-post-apis/twexapi/20-pack-mini-post-twitter-screen-name-timeline-page) | $20 pack, Mini | 45.6 | 22 | $0.05 per 1,000 posts | 2026-10-29 |
+| 31 | [TwexAPI](https://datacircle.dev/x-post-apis/twexapi/20-pack-mini-post-twitter-screen-name-timeline-page) | $20 pack, Mini | 45.7 | 22 | $0.05 per 1,000 posts | 2026-10-29 |
 | 32 | [AnyAPI](https://datacircle.dev/x-post-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-twitter-user-tweets) | top-up from $10, Manual top-up | 45 | 18 | $0.0045 per 1,000 posts | 2026-10-30 |
 | 33 | [XCROP](https://datacircle.dev/x-post-apis/xcrop/2-90-pack) | $2.90 pack | 42.5 | 22 | $0.068 per 1,000 posts | 2026-11-11 |
-| 34 | [Weir](https://datacircle.dev/x-post-apis/weir/200-pack-1600000-credits-get-v1-x-users-user-posts) | $200 pack, 1,600,000 credits | 42.3 | 28 | $0.13 per 1,000 posts | 2026-11-07 |
-| 35 | [xfetch](https://datacircle.dev/x-post-apis/xfetch/129-monthly-pro-monthly-get-v1-users-id-tweets) | $129 monthly, Pro monthly | 37.9 | 20 | $0.075 per 1,000 posts | 2026-11-05 |
-| 36 | [Refetcher](https://datacircle.dev/x-post-apis/refetcher/top-up) | top-up | 37.6 | 23 | $0.18 per 1,000 posts | 2026-11-03 |
-| 37 | [Scrape.ly](https://datacircle.dev/x-post-apis/scrape-ly/19-monthly) | $19 monthly | 35.1 | 32 | $0.34 per 1,000 posts | 2026-11-08 |
+| 34 | [Weir](https://datacircle.dev/x-post-apis/weir/200-pack-1600000-credits-get-v1-x-users-user-posts) | $200 pack, 1,600,000 credits | 42.4 | 28 | $0.13 per 1,000 posts | 2026-11-07 |
+| 35 | [xfetch](https://datacircle.dev/x-post-apis/xfetch/129-monthly-pro-monthly-get-v1-users-id-tweets) | $129 monthly, Pro monthly | 38 | 20 | $0.075 per 1,000 posts | 2026-11-05 |
+| 36 | [Refetcher](https://datacircle.dev/x-post-apis/refetcher/top-up) | top-up | 37.8 | 23 | $0.18 per 1,000 posts | 2026-11-03 |
+| 37 | [Scrape.ly](https://datacircle.dev/x-post-apis/scrape-ly/19-monthly) | $19 monthly | 35.2 | 32 | $0.34 per 1,000 posts | 2026-11-08 |
 | 38 | [Automatio](https://datacircle.dev/x-post-apis/automatio/10-pack) | $10 pack | 33.7 | 17 | $0.38 per 1,000 posts | 2026-11-07 |
 | 39 | [Tapline](https://datacircle.dev/x-post-apis/tapline/9-pack) | $9 pack | 33.4 | 31 |  | 2026-11-11 |
-| 40 | [ScrapeField](https://datacircle.dev/x-post-apis/scrapefield/149-pack) | $149 pack | 31.6 | 23 | $0.39 per 1,000 posts | 2026-11-05 |
+| 40 | [ScrapeField](https://datacircle.dev/x-post-apis/scrapefield/149-pack) | $149 pack | 31.7 | 23 | $0.39 per 1,000 posts | 2026-11-05 |
 | 41 | [API Direct](https://datacircle.dev/x-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-twitter-user-tweets-twitter-user-tweets) | pay as you go, Pay per request | 31.1 | 20 |  | 2026-11-05 |
 | 42 | [Xpoz](https://datacircle.dev/x-post-apis/xpoz/20-monthly) | $20 monthly | 27.6 | 19 |  | 2026-11-05 |
 | 43 | [ByCrawl](https://datacircle.dev/x-post-apis/bycrawl/9-monthly) | $9 monthly | 27.5 | 21 | $0.90 per 1,000 posts | 2026-11-07 |
@@ -62,7 +62,7 @@ Every plan below is on our ranking page, [X (Twitter) post API: best providers i
 | 52 | [Superpowers Social](https://datacircle.dev/x-post-apis/superpowers-social/8-monthly) | $8 monthly | 22.8 | 13 |  | 2026-11-23 |
 | 53 | [Layrcake](https://datacircle.dev/x-post-apis/layrcake/top-up-from-20) | top-up from $20 | 20.2 | 8 | $5.00 per 1,000 posts | 2026-11-22 |
 | 54 | [SocialTap](https://datacircle.dev/x-post-apis/socialtap/225-monthly) | $225 monthly | 52.9 | 3 | $0.011 per 1,000 posts | 2026-11-23 |
-| 55 | [ScraperCompany](https://datacircle.dev/x-post-apis/scrapercompany/399-monthly) | $299 monthly | 48.1 | 3 | $0.012 per 1,000 posts | 2026-11-16 |
+| 55 | [ScraperCompany](https://datacircle.dev/x-post-apis/scrapercompany/399-monthly) | $299 monthly | 48.2 | 3 | $0.012 per 1,000 posts | 2026-11-16 |
 | 56 | [Stophy](https://datacircle.dev/x-post-apis/stophy/top-up-from-10) | top-up from $10 | 22.2 | 5 |  | 2026-11-07 |
 | 57 | [Xcatcher](https://datacircle.dev/x-post-apis/xcatcher/top-up-account-points-post-api-v1-tasks-create-crawl-task) | top-up, Account points | 10.1 | 3 | $10.00 per 1,000 posts | 2026-11-07 |
 | 58 | [Moni](https://datacircle.dev/x-post-apis/moni/120-monthly) | $120 monthly | 0 | 0 |  | 2026-11-08 |

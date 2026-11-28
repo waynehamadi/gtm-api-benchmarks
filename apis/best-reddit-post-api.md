@@ -1,6 +1,6 @@
 # Reddit post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 80.7 out of 100. Scrappa scores 72 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.003 per 1,000 posts. We rank 29 providers. We last tested them on 2026-11-23.
 
@@ -12,29 +12,29 @@ Every plan below is on our ranking page, [Reddit post API: best providers in 202
 | 2 | [Arctic Shift](https://datacircle.dev/reddit-post-apis/arctic-shift/free) | free | 77.6 | 86 | $0.00 per 1,000 posts | 2026-11-03 |
 | 3 | [ReefAPI](https://datacircle.dev/reddit-post-apis/reefapi/450-quarterly) | $450 quarterly | 77.3 | 77 | $0.005 per 1,000 posts | 2026-11-09 |
 | 4 | [ScrapeAtlas](https://datacircle.dev/reddit-post-apis/scrapeatlas/249-pack) | $249 pack | 76 | 91 | $0.025 per 1,000 posts | 2026-11-06 |
-| 5 | [Sylvia API](https://datacircle.dev/reddit-post-apis/sylvia-api/top-up-from-50) | top-up from $50 | 71.4 | 55 | $0.005 per 1,000 posts | 2026-11-06 |
+| 5 | [Sylvia API](https://datacircle.dev/reddit-post-apis/sylvia-api/top-up-from-50) | top-up from $50 | 71.5 | 55 | $0.005 per 1,000 posts | 2026-11-06 |
 | 6 | [Omkar Cloud](https://datacircle.dev/reddit-post-apis/omkar-cloud/48-monthly) | $48 monthly | 66.1 | 84 | $0.0048 per 1,000 posts | 2026-11-06 |
-| 7 | [RedditAPI](https://datacircle.dev/reddit-post-apis/redditapi/top-up-from-10) | top-up from $10 | 62.4 | 80 | $0.015 per 1,000 posts | 2026-10-29 |
-| 8 | [ForumData API](https://datacircle.dev/reddit-post-apis/forumdata-api/199-monthly-scale-get-v1-users-posts) | $199 monthly, Scale | 61.4 | 54 | $0.04 per 1,000 posts | 2026-11-23 |
-| 9 | [Xpoz](https://datacircle.dev/reddit-post-apis/xpoz/200-monthly) | $200 monthly | 57.9 | 78 | $0.033 per 1,000 posts | 2026-11-17 |
-| 10 | [DataXAPI](https://datacircle.dev/reddit-post-apis/dataxapi/top-up-from-500) | top-up from $500 | 55.5 | 51 | $0.067 per 1,000 posts | 2026-11-14 |
-| 11 | [API Direct](https://datacircle.dev/reddit-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-reddit-user-posts-reddit-user-posts) | pay as you go, Pay per request | 53.6 | 78 | $0.12 per 1,000 posts | 2026-10-29 |
-| 12 | [Apixstar](https://datacircle.dev/reddit-post-apis/apixstar/9-pack-starter-get-reddit-v1-u-username-submitted) | $9 pack, Starter | 53.3 | 48 | $0.07 per 1,000 posts | 2026-11-10 |
+| 7 | [RedditAPI](https://datacircle.dev/reddit-post-apis/redditapi/top-up-from-10) | top-up from $10 | 62.5 | 80 | $0.015 per 1,000 posts | 2026-10-29 |
+| 8 | [ForumData API](https://datacircle.dev/reddit-post-apis/forumdata-api/199-monthly-scale-get-v1-users-posts) | $199 monthly, Scale | 61.1 | 54 | $0.04 per 1,000 posts | 2026-11-23 |
+| 9 | [Xpoz](https://datacircle.dev/reddit-post-apis/xpoz/200-monthly) | $200 monthly | 57.8 | 78 | $0.033 per 1,000 posts | 2026-11-17 |
+| 10 | [DataXAPI](https://datacircle.dev/reddit-post-apis/dataxapi/top-up-from-500) | top-up from $500 | 55.3 | 51 | $0.067 per 1,000 posts | 2026-11-14 |
+| 11 | [API Direct](https://datacircle.dev/reddit-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-reddit-user-posts-reddit-user-posts) | pay as you go, Pay per request | 53.5 | 78 | $0.12 per 1,000 posts | 2026-10-29 |
+| 12 | [Apixstar](https://datacircle.dev/reddit-post-apis/apixstar/9-pack-starter-get-reddit-v1-u-username-submitted) | $9 pack, Starter | 53.1 | 48 | $0.07 per 1,000 posts | 2026-11-10 |
 | 13 | [Scrape.ly](https://datacircle.dev/reddit-post-apis/scrape-ly/19-monthly) | $19 monthly | 50.3 | 86 | $3.23 per 1,000 posts | 2026-11-09 |
 | 14 | [Bridgly](https://datacircle.dev/reddit-post-apis/bridgly/top-up-from-5) | top-up from $5 | 49.1 | 72 |  | 2026-11-06 |
 | 15 | [AIsa](https://datacircle.dev/reddit-post-apis/aisa/top-up-from-10) | top-up from $10 | 46.9 | 74 |  | 2026-11-10 |
 | 16 | [API.SH](https://datacircle.dev/reddit-post-apis/api-sh/top-up-from-15) | top-up from $15 | 46.6 | 71 |  | 2026-11-06 |
 | 17 | [Bowmark](https://datacircle.dev/reddit-post-apis/bowmark/pay-as-you-go) | pay as you go | 44.8 | 69 |  | 2026-11-23 |
 | 18 | [AnyAPI](https://datacircle.dev/reddit-post-apis/anyapi/top-up-from-10) | top-up from $10 | 39 | 50 |  | 2026-10-29 |
-| 19 | [Crawlora](https://datacircle.dev/reddit-post-apis/crawlora/79-monthly) | $79 monthly | 62.6 | 28 | $0.002 per 1,000 posts | 2026-11-06 |
-| 20 | [EveryInfra](https://datacircle.dev/reddit-post-apis/everyinfra/10-pack) | $10 pack | 62.5 | 40 | $0.011 per 1,000 posts | 2026-11-06 |
+| 19 | [EveryInfra](https://datacircle.dev/reddit-post-apis/everyinfra/10-pack) | $10 pack | 62.6 | 40 | $0.011 per 1,000 posts | 2026-11-06 |
+| 20 | [Crawlora](https://datacircle.dev/reddit-post-apis/crawlora/79-monthly) | $79 monthly | 62.6 | 28 | $0.002 per 1,000 posts | 2026-11-06 |
 | 21 | [RedditScraperAPI](https://datacircle.dev/reddit-post-apis/redditscraperapi/49-monthly) | $49 monthly | 53.3 | 27 | $0.024 per 1,000 posts | 2026-11-06 |
-| 22 | [glim.sh](https://datacircle.dev/reddit-post-apis/glim-sh/top-up) | top-up | 38.6 | 40 | $0.50 per 1,000 posts | 2026-11-06 |
+| 22 | [glim.sh](https://datacircle.dev/reddit-post-apis/glim-sh/top-up) | top-up | 38.5 | 40 | $0.50 per 1,000 posts | 2026-11-06 |
 | 23 | [SocialToAI](https://datacircle.dev/reddit-post-apis/socialtoai/10-pack) | $10 pack | 38.4 | 38 | $0.27 per 1,000 posts | 2026-11-14 |
-| 24 | [SocialiQ](https://datacircle.dev/reddit-post-apis/socialiq/10-monthly) | $10 monthly | 36.8 | 28 | $0.10 per 1,000 posts | 2026-11-14 |
+| 24 | [SocialiQ](https://datacircle.dev/reddit-post-apis/socialiq/10-monthly) | $10 monthly | 36.7 | 28 | $0.10 per 1,000 posts | 2026-11-14 |
 | 25 | [TrueScrape](https://datacircle.dev/reddit-post-apis/truescrape/25-pack) | $25 pack | 28.2 | 30 |  | 2026-11-06 |
 | 26 | [Superpowers Social](https://datacircle.dev/reddit-post-apis/superpowers-social/8-monthly) | $8 monthly | 28.2 | 28 |  | 2026-11-11 |
-| 27 | [Weir](https://datacircle.dev/reddit-post-apis/weir/50-pack) | $50 pack | 37.3 | 15 | $0.44 per 1,000 posts | 2026-11-06 |
+| 27 | [Weir](https://datacircle.dev/reddit-post-apis/weir/5-pack) | $5 pack | 37.2 | 15 | $0.60 per 1,000 posts | 2026-11-06 |
 | 28 | [Bright Data](https://datacircle.dev/reddit-post-apis/bright-data/top-up) | top-up | 17.6 | 10 | $1.50 per 1,000 posts | 2026-11-06 |
 | 29 | [Redlisten](https://datacircle.dev/reddit-post-apis/redlisten/29-monthly-pro-get-v1-authors-name-posts) | $29 monthly, Pro | 45.8 | 8 | $0.0023 per 1,000 posts | 2026-11-11 |
 

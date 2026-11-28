@@ -1,6 +1,6 @@
 # Site audit API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 Geekflare ranks first in our benchmark, with an Overall score of 66.9 out of 100. Geekflare scores 99 out of 100 for accuracy. Geekflare's plan "$499 monthly" costs $4.99 per 1,000 sites. We rank 3 providers. We last tested them on 2026-11-26.
 

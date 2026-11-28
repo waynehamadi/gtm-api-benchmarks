@@ -1,6 +1,6 @@
 # LinkedIn post comment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
 
 Fetchin ranks first in our benchmark, with an Overall score of 73.5 out of 100. Fetchin scores 88 out of 100 for accuracy. Fetchin's plan "$50 monthly, Subscription 50K" costs $0.01 per 1,000 comments. We rank 18 providers. We last tested them on 2026-11-16.
 
@@ -9,20 +9,20 @@ Every plan below is on our ranking page, [LinkedIn post comment API: best provid
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Fetchin](https://datacircle.dev/linkedin-post-comment-apis/fetchin/50-monthly-subscription-50k-get-api-v1-post-comments) | $50 monthly, Subscription 50K | 73.5 | 88 | $0.01 per 1,000 comments | 2026-10-27 |
-| 2 | [HarvestAPI](https://datacircle.dev/linkedin-post-comment-apis/harvestapi/20-pack) | $20 pack, Starter | 66.8 | 94 | $0.04 per 1,000 comments | 2026-10-27 |
+| 2 | [HarvestAPI](https://datacircle.dev/linkedin-post-comment-apis/harvestapi/20-pack) | $20 pack, Starter | 66.9 | 94 | $0.04 per 1,000 comments | 2026-10-27 |
 | 3 | [AnyAPI](https://datacircle.dev/linkedin-post-comment-apis/anyapi/top-up-from-10) | top-up from $10 | 62.9 | 75 | $0.029 per 1,000 comments | 2026-10-25 |
-| 4 | [Social Fetch](https://datacircle.dev/linkedin-post-comment-apis/social-fetch/29-monthly) | $29 monthly | 56.3 | 70 | $0.097 per 1,000 comments | 2026-10-28 |
-| 5 | [Anysite](https://datacircle.dev/linkedin-post-comment-apis/anysite/300-monthly) | $300 monthly | 52.3 | 64 | $0.16 per 1,000 comments | 2026-10-25 |
+| 4 | [Social Fetch](https://datacircle.dev/linkedin-post-comment-apis/social-fetch/29-monthly) | $29 monthly | 56.5 | 70 | $0.097 per 1,000 comments | 2026-10-28 |
+| 5 | [Anysite](https://datacircle.dev/linkedin-post-comment-apis/anysite/300-monthly) | $300 monthly | 52.4 | 64 | $0.16 per 1,000 comments | 2026-10-25 |
 | 6 | [Datamagnet](https://datacircle.dev/linkedin-post-comment-apis/datamagnet/top-up-from-5) | top-up from $5 | 45.7 | 72 |  | 2026-10-26 |
-| 7 | [ScrapeField](https://datacircle.dev/linkedin-post-comment-apis/scrapefield/39-pack) | $39 pack | 60.2 | 43 | $0.055 per 1,000 comments | 2026-11-08 |
-| 8 | [The Swarm](https://datacircle.dev/linkedin-post-comment-apis/the-swarm/500-monthly) | $500 monthly | 55.1 | 42 | $0.10 per 1,000 comments | 2026-10-27 |
-| 9 | [DataForB2B](https://datacircle.dev/linkedin-post-comment-apis/dataforb2b/499-monthly) | $499 monthly | 51.7 | 42 | $0.20 per 1,000 comments | 2026-10-27 |
-| 10 | [BeReach](https://datacircle.dev/linkedin-post-comment-apis/bereach/10-pack) | €10 pack | 45.3 | 37 | $0.73 per 1,000 comments | 2026-11-08 |
-| 11 | [Up2Data](https://datacircle.dev/linkedin-post-comment-apis/up2data/25-pack-10k-post-v1-posts-engagement-comments) | $25 pack, 10K | 43.4 | 24 | $0.025 per 1,000 comments | 2026-10-27 |
-| 12 | [Bridgly](https://datacircle.dev/linkedin-post-comment-apis/bridgly/top-up-from-5) | top-up from $5 | 41.2 | 41 | $2.00 per 1,000 comments | 2026-11-08 |
+| 7 | [ScrapeField](https://datacircle.dev/linkedin-post-comment-apis/scrapefield/39-pack) | $39 pack | 60.4 | 43 | $0.055 per 1,000 comments | 2026-11-08 |
+| 8 | [The Swarm](https://datacircle.dev/linkedin-post-comment-apis/the-swarm/500-monthly) | $500 monthly | 55.3 | 42 | $0.10 per 1,000 comments | 2026-10-27 |
+| 9 | [DataForB2B](https://datacircle.dev/linkedin-post-comment-apis/dataforb2b/499-monthly) | $499 monthly | 51.8 | 42 | $0.20 per 1,000 comments | 2026-10-27 |
+| 10 | [BeReach](https://datacircle.dev/linkedin-post-comment-apis/bereach/10-pack) | €10 pack | 45.1 | 37 | $0.73 per 1,000 comments | 2026-11-08 |
+| 11 | [Up2Data](https://datacircle.dev/linkedin-post-comment-apis/up2data/25-pack-10k-post-v1-posts-engagement-comments) | $25 pack, 10K | 43.5 | 24 | $0.025 per 1,000 comments | 2026-10-27 |
+| 12 | [Bridgly](https://datacircle.dev/linkedin-post-comment-apis/bridgly/top-up-from-5) | top-up from $5 | 41.1 | 41 | $2.00 per 1,000 comments | 2026-11-08 |
 | 13 | [Scrappa](https://datacircle.dev/linkedin-post-comment-apis/scrappa/10-pack) | $10 pack | 37.8 | 39 |  | 2026-10-27 |
-| 14 | [RouterGrowth](https://datacircle.dev/linkedin-post-comment-apis/routergrowth/499-monthly) | $499 monthly | 35.8 | 37 | $2.60 per 1,000 comments | 2026-10-26 |
-| 15 | [SocQ](https://datacircle.dev/linkedin-post-comment-apis/socq/top-up-from-5) | top-up from $5 | 33.9 | 26 | $2.50 per 1,000 comments | 2026-11-16 |
+| 14 | [RouterGrowth](https://datacircle.dev/linkedin-post-comment-apis/routergrowth/499-monthly) | $499 monthly | 35.7 | 37 | $2.60 per 1,000 comments | 2026-10-26 |
+| 15 | [SocQ](https://datacircle.dev/linkedin-post-comment-apis/socq/top-up-from-5) | top-up from $5 | 33.8 | 26 | $2.50 per 1,000 comments | 2026-11-16 |
 | 16 | [ZenRows](https://datacircle.dev/linkedin-post-comment-apis/zenrows/top-up-from-5) | top-up from $5 | 24.6 | 18 |  | 2026-10-27 |
 | 17 | [Vayne](https://datacircle.dev/linkedin-post-comment-apis/vayne/49-monthly) | $49 monthly | 24.4 | 22 |  | 2026-10-25 |
 | 18 | [treg](https://datacircle.dev/linkedin-post-comment-apis/treg/top-up-from-10) | top-up from $10 | 24 | 5 |  | 2026-10-27 |
