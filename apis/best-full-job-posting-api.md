@@ -1,6 +1,6 @@
 # Full job posting API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
 freehire ranks first in our benchmark, with an Overall score of 87.3 out of 100. freehire scores 89 out of 100 for accuracy. freehire's plan "$29 monthly, API" costs $0.0000056 per 1,000 jobs when you call at the rate limit all month. We rank 53 providers. We last tested them on 2026-11-28.
 

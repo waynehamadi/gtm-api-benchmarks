@@ -1,6 +1,6 @@
 # SERP API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
 SearchApi ranks first in our benchmark, with an Overall score of 52.5 out of 100. SearchApi scores 74 out of 100 for accuracy. SearchApi's plan "$500 monthly, Scale Plan" costs $2.00 per 1,000 searches. We rank 102 providers. We last tested them on 2026-11-22.
 
@@ -23,13 +23,13 @@ Every plan below is on our ranking page, [SERP API: best providers in 2026](http
 | 13 | [FineData](https://datacircle.dev/serp-apis/finedata/399-monthly) | $399 monthly | 49.3 | 31 | $0.80 per 1,000 searches | 2026-10-28 |
 | 14 | [SearchCans](https://datacircle.dev/serp-apis/searchcans/99-pack-starter-post-api-v1-search-google-search-api) | $99 pack, Starter | 43.4 | 35 | $0.75 per 1,000 searches | 2026-10-28 |
 | 15 | [SERPHouse](https://datacircle.dev/serp-apis/serphouse/49-99-monthly-regular-post-google-web) | $49.99 monthly, Regular | 42.2 | 33 | $0.62 per 1,000 searches | 2026-10-27 |
-| 16 | [AnswerLine](https://datacircle.dev/serp-apis/answerline/top-up-from-1-starter-post-v1-monitor-google-track-google-search-results) | top-up from $1, Starter | 39.1 | 32 | $1.03 per 1,000 searches | 2026-10-28 |
+| 16 | [AnswerLine](https://datacircle.dev/serp-apis/answerline/top-up-from-1-starter-post-v1-monitor-google-track-google-search-results) | top-up from $1, Starter | 39.2 | 32 | $1.03 per 1,000 searches | 2026-10-28 |
 | 17 | [Serply](https://datacircle.dev/serp-apis/serply/375-pack-pro-pack-get-v1-search) | $375 pack, Pro Pack | 37.7 | 19 | $0.75 per 1,000 searches | 2026-10-27 |
-| 18 | [Mangools](https://datacircle.dev/serp-apis/mangools/15-monthly) | $15 monthly | 37.4 | 26 | $1.00 per 1,000 searches | 2026-10-29 |
+| 18 | [Mangools](https://datacircle.dev/serp-apis/mangools/15-monthly) | $15 monthly | 37.5 | 26 | $1.00 per 1,000 searches | 2026-10-29 |
 | 19 | [CrawlerData](https://datacircle.dev/serp-apis/crawlerdata/375-pack-standard-post-v1-jobs-google-search) | $375 pack, Standard | 37.1 | 25 | $0.75 per 1,000 searches | 2026-10-28 |
 | 20 | [FlashData](https://datacircle.dev/serp-apis/flashdata/199-monthly-starter-post-v1-queries-google-search-api-async) | $199 monthly, Starter | 37.1 | 19 | $0.65 per 1,000 searches | 2026-10-28 |
 | 21 | [Novada](https://datacircle.dev/serp-apis/novada/290-monthly-290-post-request-google-search-engine-scraping) | $290 monthly | 36.7 | 27 | $0.90 per 1,000 searches | 2026-11-16 |
-| 22 | [cloro](https://datacircle.dev/serp-apis/cloro/100-monthly-hobby-post-v1-monitor-google) | $100 monthly, Hobby | 36.3 | 32 | $2.00 per 1,000 searches | 2026-11-07 |
+| 22 | [cloro](https://datacircle.dev/serp-apis/cloro/100-monthly-hobby-post-v1-monitor-google) | $100 monthly, Hobby | 36.4 | 32 | $2.00 per 1,000 searches | 2026-11-07 |
 | 23 | [FastAF](https://datacircle.dev/serp-apis/fastaf/29-pack-growth-get-v1-serp) | $29 pack, Growth | 36.2 | 27 | $1.93 per 1,000 searches | 2026-11-10 |
 | 24 | [Geekflare](https://datacircle.dev/serp-apis/geekflare/349-monthly) | $349 monthly | 35.9 | 20 | $0.70 per 1,000 searches | 2026-10-28 |
 | 25 | [Zenserp](https://datacircle.dev/serp-apis/zenserp/499-99-monthly-premium-get-api-v2-search-google-search) | $499.99 monthly, Premium | 34.9 | 20 | $1.00 per 1,000 searches | 2026-10-27 |
@@ -73,7 +73,7 @@ Every plan below is on our ranking page, [SERP API: best providers in 2026](http
 | 63 | [lobstr.io](https://datacircle.dev/serp-apis/lobstr-io/500-monthly) | $500 monthly | 29 | 14 | $5.00 per 1,000 searches | 2026-10-29 |
 | 64 | [Nodeshub](https://datacircle.dev/serp-apis/nodeshub/299-pack) | $299 pack | 26.9 | 14 | $1.71 per 1,000 searches | 2026-11-14 |
 | 65 | [API.SH](https://datacircle.dev/serp-apis/api-sh/50-monthly-monthly-50-get-google-v1-search) | $50 monthly | 26.9 | 12 | $3.00 per 1,000 searches | 2026-11-06 |
-| 66 | [Serper.live](https://datacircle.dev/serp-apis/serper-live/top-up-from-5) | top-up from $5 | 26.7 | 18 | $5.00 per 1,000 searches | 2026-10-30 |
+| 66 | [Serper.live](https://datacircle.dev/serp-apis/serper-live/top-up-from-5) | top-up from $5 | 26.6 | 18 | $5.00 per 1,000 searches | 2026-10-30 |
 | 67 | [ByCrawl](https://datacircle.dev/serp-apis/bycrawl/9-monthly-lite-get-google-search) | $9 monthly, Lite | 26.6 | 12 | $18.00 per 1,000 searches | 2026-11-07 |
 | 68 | [JustSerpAPI](https://datacircle.dev/serp-apis/justserpapi/400-monthly) | $400 monthly, Plus | 26.3 | 10 | $2.00 per 1,000 searches | 2026-11-06 |
 | 69 | [Serplify](https://datacircle.dev/serp-apis/serplify/top-up-from-25-25-top-up-post-v1-serp-tasks) | top-up from $25 | 25.6 | 18 | $5.00 per 1,000 searches | 2026-11-04 |
@@ -86,7 +86,7 @@ Every plan below is on our ranking page, [SERP API: best providers in 2026](http
 | 76 | [Serping API](https://datacircle.dev/serp-apis/serping-api/99-monthly) | $99 monthly | 20.8 | 10 | $1.98 per 1,000 searches | 2026-11-14 |
 | 77 | [Morningscore](https://datacircle.dev/serp-apis/morningscore/69-monthly-lite-post-v1-domains-domainid-keywords-live-serp) | $69 monthly, Lite | 20.5 | 8 | $138.00 per 1,000 searches | 2026-11-06 |
 | 78 | [SerpScraper.dev](https://datacircle.dev/serp-apis/serpscraper-dev/39-monthly) | $39 monthly, Pro | 54.3 | 6 | $0.13 per 1,000 searches | 2026-11-04 |
-| 79 | [Talordata](https://datacircle.dev/serp-apis/talordata/300-pack) | $300 pack | 46.6 | 4 | $0.60 per 1,000 searches | 2026-11-03 |
+| 79 | [Talordata](https://datacircle.dev/serp-apis/talordata/300-pack) | $300 pack | 46.7 | 4 | $0.60 per 1,000 searches | 2026-11-03 |
 | 80 | [SerpData](https://datacircle.dev/serp-apis/serpdata/40-pack) | $40 pack | 41.5 | 2 | $0.10 per 1,000 searches | 2026-11-09 |
 | 81 | [SerpWiz](https://datacircle.dev/serp-apis/serpwiz/top-up) | top-up | 33.6 | 3 | $0.15 per 1,000 searches | 2026-11-09 |
 | 82 | [SocialCrawl](https://datacircle.dev/serp-apis/socialcrawl/299-pack) | £299 (about $399) pack | 33.3 | 7 | $2.66 per 1,000 searches | 2026-11-04 |

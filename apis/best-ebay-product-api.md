@@ -1,8 +1,8 @@
 # eBay product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
-Litescrape ranks first in our benchmark, with an Overall score of 77.6 out of 100. Litescrape scores 67 out of 100 for accuracy. Litescrape's plan "top-up from $10, Usage-based" costs $0.15 per 1,000 products. We rank 19 providers. We last tested them on 2026-11-27.
+Litescrape ranks first in our benchmark, with an Overall score of 77.6 out of 100. Litescrape scores 67 out of 100 for accuracy. Litescrape's plan "top-up from $10, Usage-based" costs $0.15 per 1,000 products. We rank 20 providers. We last tested them on 2026-11-29.
 
 Every plan below is on our ranking page, [eBay product API: best providers in 2026](https://datacircle.dev/best-ebay-product-api).
 
@@ -23,10 +23,11 @@ Every plan below is on our ranking page, [eBay product API: best providers in 20
 | 13 | [Scavio](https://datacircle.dev/ebay-product-apis/scavio/500-monthly) | $500 monthly | 38.7 | 27 | $1.00 per 1,000 products | 2026-10-31 |
 | 14 | [Datawebot (ecommerce product data API)](https://datacircle.dev/ebay-product-apis/datawebot-ecommerce-product-data-api/25-pack) | $25 pack | 33.2 | 21 | $0.77 per 1,000 products | 2026-11-06 |
 | 15 | [SoldFetch](https://datacircle.dev/ebay-product-apis/soldfetch/79-monthly) | $79 monthly | 33 | 28 | $1.58 per 1,000 products | 2026-11-06 |
-| 16 | [ebaysoldlistingsAPI](https://datacircle.dev/ebay-product-apis/ebaysoldlistingsapi/299-monthly) | $299 monthly | 59.4 | 15 | $0.058 per 1,000 products when you call at the rate limit all month | 2026-11-15 |
-| 17 | [Scrappa](https://datacircle.dev/ebay-product-apis/scrappa/10-pack) | $10 pack | 58.3 | 16 | $0.30 per 1,000 products | 2026-10-31 |
-| 18 | [PrismCrawl](https://datacircle.dev/ebay-product-apis/prismcrawl/10-pack) | $10 pack | 39.9 | 15 | $0.27 per 1,000 products | 2026-10-31 |
-| 19 | [Lianex](https://datacircle.dev/ebay-product-apis/lianex/free) | free | 0 | 0 | $0.00 per 1,000 products | 2026-11-12 |
+| 16 | [Vexqo](https://datacircle.dev/ebay-product-apis/vexqo/399-pack) | $399 pack | 27.1 | 20 | $7.98 per 1,000 products | 2026-11-29 |
+| 17 | [ebaysoldlistingsAPI](https://datacircle.dev/ebay-product-apis/ebaysoldlistingsapi/299-monthly) | $299 monthly | 59.4 | 15 | $0.058 per 1,000 products when you call at the rate limit all month | 2026-11-15 |
+| 18 | [Scrappa](https://datacircle.dev/ebay-product-apis/scrappa/10-pack) | $10 pack | 58.3 | 16 | $0.30 per 1,000 products | 2026-10-31 |
+| 19 | [PrismCrawl](https://datacircle.dev/ebay-product-apis/prismcrawl/10-pack) | $10 pack | 39.9 | 15 | $0.27 per 1,000 products | 2026-10-31 |
+| 20 | [Lianex](https://datacircle.dev/ebay-product-apis/lianex/free) | free | 0 | 0 | $0.00 per 1,000 products | 2026-11-12 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

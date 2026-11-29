@@ -1,8 +1,8 @@
 # Email verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
-pingutil ranks first in our benchmark, with an Overall score of 82.3 out of 100. pingutil scores 77 out of 100 for accuracy. pingutil's plan "free API key" costs $0.00 per 1,000 emails. We rank 346 providers. We last tested them on 2026-11-27.
+pingutil ranks first in our benchmark, with an Overall score of 82.3 out of 100. pingutil scores 77 out of 100 for accuracy. pingutil's plan "free API key" costs $0.00 per 1,000 emails. We rank 346 providers. We last tested them on 2026-11-28.
 
 Every plan below is on our ranking page, [Email verification API: best providers in 2026](https://datacircle.dev/best-email-verification-api).
 
@@ -14,51 +14,51 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 4 | [Mailrook](https://datacircle.dev/validate-email-apis/mailrook/99-monthly-volume-get-v1-validate-email-validate-a-single-email) | $99 monthly, Volume | 76.7 | 75 | $0.099 per 1,000 emails | 2026-11-23 |
 | 5 | [emailvalidation.io](https://datacircle.dev/validate-email-apis/emailvalidation-io/279-monthly-business-get-v1-info) | $279 monthly, Business | 76.6 | 80 | $0.28 per 1,000 emails | 2026-11-16 |
 | 6 | [MyEmailVerifier](https://datacircle.dev/validate-email-apis/myemailverifier/299-monthly-monthly-subscription-1000000-emails-50000-bonus-get-verifier-validate-single-email-api-key) | $299 monthly, Monthly Subscription, 1,000,000 emails + 50,000 bonus | 76.5 | 75 | $0.28 per 1,000 emails | 2026-11-16 |
-| 7 | [MailTester Ninja](https://datacircle.dev/validate-email-apis/mailtester-ninja/23-99-monthly) | $23.99 monthly | 75.6 | 74 | $0.008 per 1,000 emails | 2026-11-03 |
+| 7 | [MailTester Ninja](https://datacircle.dev/validate-email-apis/mailtester-ninja/23-99-monthly) | $23.99 monthly | 75.5 | 74 | $0.008 per 1,000 emails | 2026-11-03 |
 | 8 | [email-validation.org](https://datacircle.dev/validate-email-apis/email-validation-org/450-pack-1000000-credits-post-v1-validate) | $450 pack, 1,000,000 credits | 74.6 | 85 | $0.45 per 1,000 emails | 2026-11-05 |
-| 9 | [MillionVerifier](https://datacircle.dev/validate-email-apis/millionverifier/449-pack-1000000-verification-credits-get-api-v3) | $449 pack, 1,000,000 verification credits | 74.4 | 80 | $0.45 per 1,000 emails | 2026-11-14 |
-| 10 | [GetProspect](https://datacircle.dev/validate-email-apis/getprospect/369-pack) | $369 pack, 1,000,000 verifications | 73.5 | 83 | $0.37 per 1,000 emails | 2026-11-03 |
-| 11 | [BillionVerify](https://datacircle.dev/validate-email-apis/billionverify/160-monthly-enterprise-post-verify-single) | $160 monthly, Enterprise | 73.4 | 72 | $0.32 per 1,000 emails | 2026-11-06 |
+| 9 | [MillionVerifier](https://datacircle.dev/validate-email-apis/millionverifier/449-pack-1000000-verification-credits-get-api-v3) | $449 pack, 1,000,000 verification credits | 74.5 | 80 | $0.45 per 1,000 emails | 2026-11-14 |
+| 10 | [GetProspect](https://datacircle.dev/validate-email-apis/getprospect/369-pack) | $369 pack, 1,000,000 verifications | 73.6 | 83 | $0.37 per 1,000 emails | 2026-11-03 |
+| 11 | [BillionVerify](https://datacircle.dev/validate-email-apis/billionverify/280-monthly-ultimate-post-verify-single) | $280 monthly, Ultimate | 73.5 | 72 | $0.28 per 1,000 emails | 2026-11-06 |
 | 12 | [IPAddress.to](https://datacircle.dev/validate-email-apis/ipaddress-to/free) | free | 73.2 | 72 | $0.00 per 1,000 emails | 2026-11-08 |
 | 13 | [Prime Verifier](https://datacircle.dev/validate-email-apis/prime-verifier/368-monthly-monthly-500000-credits-post-v1-verify-single) | $368 monthly, Monthly 500,000 credits | 73.1 | 80 | $0.74 per 1,000 emails | 2026-11-05 |
 | 14 | [Proofy](https://datacircle.dev/validate-email-apis/proofy/364-65-monthly-monthly-1000000-credits-post-verify-batch-create) | $364.65 monthly, 1,000,000 credits | 73.1 | 77 | $0.36 per 1,000 emails | 2026-11-14 |
 | 15 | [Apixies](https://datacircle.dev/validate-email-apis/apixies/free-sandbox-no-account) | free, Sandbox (no account) | 72.7 | 47 | $0.00 per 1,000 emails | 2026-11-11 |
-| 16 | [BounceLayer](https://datacircle.dev/validate-email-apis/bouncelayer/249-monthly-business-post-verify-single) | $249 monthly, Business | 72.3 | 70 | $0.50 per 1,000 emails | 2026-11-11 |
-| 17 | [Giggal](https://datacircle.dev/validate-email-apis/giggal/39-pack-50000-credits-post-v1-verify) | $39 pack, 50,000 credits | 72.2 | 82 | $0.78 per 1,000 emails | 2026-11-14 |
-| 18 | [KaijuVerifier](https://datacircle.dev/validate-email-apis/kaijuverifier/149-monthly-scale-post-api-v1-verify-single) | $149 monthly, Scale | 72 | 72 | $0.60 per 1,000 emails | 2026-11-06 |
-| 19 | [Bounceless](https://datacircle.dev/validate-email-apis/bounceless/499-monthly-scale-1000000-credits-per-month-post-v1-verify) | $499 monthly, Scale: 1,000,000 credits per month | 71.9 | 80 | $0.50 per 1,000 emails | 2026-11-06 |
-| 20 | [HeroBounce](https://datacircle.dev/validate-email-apis/herobounce/200-monthly-pro-post-validation-single) | $200 monthly, Pro | 71.8 | 72 | $0.40 per 1,000 emails | 2026-11-06 |
-| 21 | [Verifly](https://datacircle.dev/validate-email-apis/verifly/349-pack-business-get-verify) | $349 pack, Business | 71.5 | 80 | $0.70 per 1,000 emails | 2026-11-06 |
+| 16 | [Giggal](https://datacircle.dev/validate-email-apis/giggal/39-pack-50000-credits-post-v1-verify) | $39 pack, 50,000 credits | 72.3 | 82 | $0.78 per 1,000 emails | 2026-11-14 |
+| 17 | [BounceLayer](https://datacircle.dev/validate-email-apis/bouncelayer/249-monthly-business-post-verify-single) | $249 monthly, Business | 72.3 | 70 | $0.50 per 1,000 emails | 2026-11-11 |
+| 18 | [Bounceless](https://datacircle.dev/validate-email-apis/bounceless/499-monthly-scale-1000000-credits-per-month-post-v1-verify) | $499 monthly, Scale: 1,000,000 credits per month | 72 | 80 | $0.50 per 1,000 emails | 2026-11-06 |
+| 19 | [KaijuVerifier](https://datacircle.dev/validate-email-apis/kaijuverifier/149-monthly-scale-post-api-v1-verify-single) | $149 monthly, Scale | 72 | 72 | $0.60 per 1,000 emails | 2026-11-06 |
+| 20 | [HeroBounce](https://datacircle.dev/validate-email-apis/herobounce/200-monthly-pro-post-validation-single) | $200 monthly, Pro | 71.9 | 72 | $0.40 per 1,000 emails | 2026-11-06 |
+| 21 | [Verifly](https://datacircle.dev/validate-email-apis/verifly/349-pack-business-get-verify) | $349 pack, Business | 71.6 | 80 | $0.70 per 1,000 emails | 2026-11-06 |
 | 22 | [DeBounce](https://datacircle.dev/validate-email-apis/debounce/414-monthly-500k-credits-monthly-get-v1) | $414 monthly, 500K credits | 70.6 | 76 | $0.83 per 1,000 emails | 2026-11-24 |
 | 23 | [verifications.email](https://datacircle.dev/validate-email-apis/verifications-email/20-monthly-starter-post-api-v1-verify) | $20 monthly, Starter | 70.4 | 80 | $1.00 per 1,000 emails | 2026-11-06 |
-| 24 | [Listclean](https://datacircle.dev/validate-email-apis/listclean/175-pack-1m-credits-get-verify-email-email) | $175 pack, 1M Credits | 70.1 | 67 | $0.18 per 1,000 emails | 2026-11-06 |
-| 25 | [MillionPhones](https://datacircle.dev/validate-email-apis/millionphones/300-monthly) | $300 monthly | 70 | 72 | $0.75 per 1,000 emails | 2026-11-06 |
+| 24 | [MillionPhones](https://datacircle.dev/validate-email-apis/millionphones/300-monthly) | $300 monthly | 70 | 72 | $0.75 per 1,000 emails | 2026-11-06 |
+| 25 | [Listclean](https://datacircle.dev/validate-email-apis/listclean/175-pack-1m-credits-get-verify-email-email) | $175 pack, 1M Credits | 70 | 67 | $0.18 per 1,000 emails | 2026-11-06 |
 | 26 | [Verimail](https://datacircle.dev/validate-email-apis/verimail/299-monthly) | $299 monthly | 69.9 | 67 | $0.30 per 1,000 emails | 2026-11-06 |
-| 27 | [WarmySender](https://datacircle.dev/validate-email-apis/warmysender/499-pack-1000000-verification-credits-post-verification-verify) | $499 pack, 1,000,000 verification credits | 69.3 | 75 | $0.50 per 1,000 emails | 2026-11-06 |
-| 28 | [MailVeri](https://datacircle.dev/validate-email-apis/mailveri/299-pack-1000000-credits-post-verify-mails) | $299 pack, 1,000,000 credits | 69.3 | 70 | $0.30 per 1,000 emails | 2026-11-09 |
+| 27 | [WarmySender](https://datacircle.dev/validate-email-apis/warmysender/499-pack-1000000-verification-credits-post-verification-verify) | $499 pack, 1,000,000 verification credits | 69.4 | 75 | $0.50 per 1,000 emails | 2026-11-06 |
+| 28 | [MailVeri](https://datacircle.dev/validate-email-apis/mailveri/299-pack-1000000-credits-post-verify-mails) | $299 pack, 1,000,000 credits | 69.4 | 70 | $0.30 per 1,000 emails | 2026-11-09 |
 | 29 | [Easy Email Verification](https://datacircle.dev/validate-email-apis/easy-email-verification/260-monthly-monthly-subscription-10000-emails-a-day-get-verify) | $260 monthly, Monthly subscription, 10,000 emails a day | 68.8 | 77 | $0.87 per 1,000 emails | 2026-11-07 |
-| 30 | [Valid Email Checker](https://datacircle.dev/validate-email-apis/valid-email-checker/415-pack-507500-credits-post-verify-single) | $415 pack, 507,500 credits | 68.1 | 80 | $0.82 per 1,000 emails | 2026-11-14 |
+| 30 | [Valid Email Checker](https://datacircle.dev/validate-email-apis/valid-email-checker/415-pack-507500-credits-post-verify-single) | $415 pack, 507,500 credits | 68.2 | 80 | $0.82 per 1,000 emails | 2026-11-14 |
 | 31 | [EmailCheckPro](https://datacircle.dev/validate-email-apis/emailcheckpro/99-90-monthly-advanced-30-day-plan-post-api-v1-check) | $99.90 monthly, Advanced · 30-day plan | 67.5 | 77 | $1.43 per 1,000 emails | 2026-11-16 |
-| 32 | [ProofTell](https://datacircle.dev/validate-email-apis/prooftell/pay-as-you-go-volume-250001-to-1000000-checks-a-month-post-v1-email) | pay as you go, Volume, 250,001 to 1,000,000 checks a month | 67.3 | 80 | $1.20 per 1,000 emails | 2026-11-22 |
+| 32 | [ProofTell](https://datacircle.dev/validate-email-apis/prooftell/pay-as-you-go-volume-250001-to-1000000-checks-a-month-post-v1-email) | pay as you go, Volume, 250,001 to 1,000,000 checks a month | 67.4 | 80 | $1.20 per 1,000 emails | 2026-11-22 |
 | 33 | [Reoon](https://datacircle.dev/validate-email-apis/reoon/9-monthly-daily-credits-get-verify) | $9 monthly, Daily Credits | 67.1 | 64 | $0.60 per 1,000 emails | 2026-11-06 |
-| 34 | [Truelist](https://datacircle.dev/validate-email-apis/truelist/225-pack-pay-as-you-go-up-to-250k-post-api-v1-verify-inline) | $225 pack, Pay as you go, up to 250k | 66.8 | 72 | $0.90 per 1,000 emails | 2026-11-18 |
-| 35 | [NullBounce](https://datacircle.dev/validate-email-apis/nullbounce/500-pack) | $500 pack | 66.5 | 77 | $0.50 per 1,000 emails | 2026-11-06 |
+| 34 | [Truelist](https://datacircle.dev/validate-email-apis/truelist/225-pack-pay-as-you-go-up-to-250k-post-api-v1-verify-inline) | $225 pack, Pay as you go, up to 250k | 66.9 | 72 | $0.90 per 1,000 emails | 2026-11-18 |
+| 35 | [NullBounce](https://datacircle.dev/validate-email-apis/nullbounce/500-pack) | $500 pack | 66.6 | 77 | $0.50 per 1,000 emails | 2026-11-06 |
 | 36 | [EmailVerify.io](https://datacircle.dev/validate-email-apis/emailverify-io/45-monthly-30000-credits-billed-monthly-get-validate) | $45 monthly, 30,000 Credits, Billed Monthly | 66.5 | 62 | $1.50 per 1,000 emails | 2026-11-23 |
 | 37 | [mxprobe](https://datacircle.dev/validate-email-apis/mxprobe/9-pack) | $9 pack | 66.4 | 80 | $0.90 per 1,000 emails | 2026-11-03 |
 | 38 | [TrustLookup](https://datacircle.dev/validate-email-apis/trustlookup/249-monthly) | $249 monthly | 66 | 75 | $1.99 per 1,000 emails | 2026-11-11 |
 | 39 | [VerifyKit](https://datacircle.dev/validate-email-apis/verifykit/249-monthly-unlimited-post-v1-verify) | $249 monthly, Unlimited | 65.5 | 47 | $0.05 per 1,000 emails | 2026-11-06 |
-| 40 | [MailValid](https://datacircle.dev/validate-email-apis/mailvalid/499-monthly-mailvalid-plus-500000-credits-post-api-v1-verify-single) | $499 monthly, MailValid Plus 500,000 credits | 65.3 | 66 | $1.00 per 1,000 emails | 2026-11-06 |
+| 40 | [MailValid](https://datacircle.dev/validate-email-apis/mailvalid/499-monthly-mailvalid-plus-500000-credits-post-api-v1-verify-single) | $499 monthly, MailValid Plus 500,000 credits | 65.4 | 66 | $1.00 per 1,000 emails | 2026-11-06 |
 | 41 | [Unspam](https://datacircle.dev/validate-email-apis/unspam/252-monthly-custom-plan-over-100000-verifications-a-month-post-email-verification-instant-checks) | $258.40 monthly, Custom plan, over 100,000 verifications a month | 63.5 | 80 | $1.20 per 1,000 emails | 2026-11-24 |
 | 42 | [NexiphorVerifier](https://datacircle.dev/validate-email-apis/nexiphorverifier/389-pack-1000000-credits-post-api-v1-verify-single) | €389 pack, 1,000,000 credits | 63.5 | 58 | $0.44 per 1,000 emails | 2026-11-22 |
 | 43 | [Qualisend](https://datacircle.dev/validate-email-apis/qualisend/480-monthly-pro-250000-credits-a-month-post-verify) | $480 monthly, Pro, 250,000 credits a month | 61.6 | 80 | $1.92 per 1,000 emails | 2026-11-05 |
 | 44 | [BounceShift](https://datacircle.dev/validate-email-apis/bounceshift/199-monthly-scale-post-validate-single) | $199 monthly, Scale | 61.6 | 75 | $1.33 per 1,000 emails | 2026-11-03 |
-| 45 | [PickusMail](https://datacircle.dev/validate-email-apis/pickusmail/449-pack-pro-post-v1-verify) | $449 pack, Pro | 61 | 80 | $1.80 per 1,000 emails | 2026-11-07 |
+| 45 | [PickusMail](https://datacircle.dev/validate-email-apis/pickusmail/99-pack-growth-post-v1-verify) | $99 pack, Growth | 61 | 80 | $1.98 per 1,000 emails | 2026-11-07 |
 | 46 | [ExactVerify](https://datacircle.dev/validate-email-apis/exactverify/375-monthly-monthly-plan-from-250000-emails-get-v1-single) | $375 monthly, Monthly Plan from 250,000 emails | 60.9 | 80 | $1.50 per 1,000 emails | 2026-11-03 |
 | 47 | [OrbiSearch](https://datacircle.dev/validate-email-apis/orbisearch/311-pack-premium-get-v1-verify) | $311 pack, Premium | 60.8 | 80 | $0.31 per 1,000 emails | 2026-11-06 |
 | 48 | [Encrata](https://datacircle.dev/validate-email-apis/encrata/10-pack-50k-credits-post-api-lookup-email-validity) | $10 pack, 50K credits | 60.6 | 72 | $0.20 per 1,000 emails | 2026-11-05 |
 | 49 | [EmailListChecker](https://datacircle.dev/validate-email-apis/emaillistchecker/409-monthly-monthly-250000-credits-post-api-v1-verify) | $409 monthly, Monthly 250,000 credits | 60.5 | 77 | $1.64 per 1,000 emails | 2026-11-09 |
-| 50 | [Signaliz](https://datacircle.dev/validate-email-apis/signaliz/top-up) | top-up | 60.1 | 74 | $0.20 per 1,000 emails | 2026-11-03 |
-| 51 | [ParseAPI](https://datacircle.dev/validate-email-apis/parseapi/30-monthly) | $30 monthly | 60 | 80 | $3.00 per 1,000 emails | 2026-11-11 |
+| 50 | [ParseAPI](https://datacircle.dev/validate-email-apis/parseapi/30-monthly) | $30 monthly | 60.1 | 80 | $3.00 per 1,000 emails | 2026-11-11 |
+| 51 | [Signaliz](https://datacircle.dev/validate-email-apis/signaliz/top-up) | top-up | 60.1 | 74 | $0.20 per 1,000 emails | 2026-11-03 |
 | 52 | [Email List Validation](https://datacircle.dev/validate-email-apis/email-list-validation/399-monthly-200000-emails-monthly-post-api-v1-verify) | $399 monthly, 200,000 emails | 59.7 | 77 | $2.00 per 1,000 emails | 2026-11-06 |
 | 53 | [MailProbe](https://datacircle.dev/validate-email-apis/mailprobe/150-pack) | $150 pack | 59.7 | 77 | $1.50 per 1,000 emails | 2026-11-06 |
 | 54 | [NoBounce](https://datacircle.dev/validate-email-apis/nobounce/249-monthly-volume-1m-plan-get-api-validate) | $249 monthly, Volume 1M Plan | 59.1 | 81 | $0.25 per 1,000 emails | 2026-11-13 |
@@ -70,68 +70,68 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 60 | [BetterEnrich](https://datacircle.dev/validate-email-apis/betterenrich/99-monthly-starter-post-api-v1-verify-normal-email) | $99 monthly, Starter | 58.2 | 80 | $0.99 per 1,000 emails | 2026-11-24 |
 | 61 | [treg](https://datacircle.dev/validate-email-apis/treg/top-up-from-10) | top-up from $10 | 58.2 | 61 | $0.00 per 1,000 emails | 2026-11-06 |
 | 62 | [PingValid](https://datacircle.dev/validate-email-apis/pingvalid/299-monthly-scale-post-v1-validate) | $299 monthly, Scale | 57.3 | 61 | $1.20 per 1,000 emails | 2026-11-05 |
-| 63 | [skink](https://datacircle.dev/validate-email-apis/skink/599-pack-volume-post-v1-verify) | $449 pack, Volume | 57 | 80 | $2.25 per 1,000 emails | 2026-11-15 |
-| 64 | [TryVerifyEmail](https://datacircle.dev/validate-email-apis/tryverifyemail/199-monthly-scale-post-v1-email-verifications) | $199 monthly, Scale | 56.9 | 80 | $0.66 per 1,000 emails | 2026-11-06 |
-| 65 | [NeuralVerge](https://datacircle.dev/validate-email-apis/neuralverge/50-monthly) | $50 monthly | 56.6 | 74 | $1.00 per 1,000 emails | 2026-11-06 |
-| 66 | [Emailable](https://datacircle.dev/validate-email-apis/emailable/357-monthly-monthly-100000-credits-get-v1-verify) | $357 monthly, 100,000 credits | 56.5 | 80 | $3.57 per 1,000 emails | 2026-11-06 |
-| 67 | [Searlo](https://datacircle.dev/validate-email-apis/searlo/199-99-pack) | $199.99 pack | 56.5 | 46 | $1.11 per 1,000 emails | 2026-11-12 |
-| 68 | [InboxVet](https://datacircle.dev/validate-email-apis/inboxvet/300-pack-unlimited-pack-post-api-validate) | $300 pack, Unlimited Pack | 56.3 | 80 | $0.60 per 1,000 emails | 2026-11-06 |
-| 69 | [BounceVerify](https://datacircle.dev/validate-email-apis/bounceverify/150-pack) | $150 pack, Ultimate | 56.2 | 70 | $0.30 per 1,000 emails | 2026-11-03 |
-| 70 | [CleanTalk](https://datacircle.dev/validate-email-apis/cleantalk/11-monthly-50000-checks-a-month-1-month-get-email-check) | $11 monthly, 50,000 checks a month, 1 month | 56.2 | 63 | $0.22 per 1,000 emails | 2026-11-07 |
-| 71 | [QuickEmailVerification](https://datacircle.dev/validate-email-apis/quickemailverification/260-monthly) | $260 monthly, Per Day Credits, 10,000 credits a day | 56.2 | 47 | $0.87 per 1,000 emails | 2026-11-06 |
-| 72 | [MailTester](https://datacircle.dev/validate-email-apis/mailtester/299-monthly) | $299 monthly | 56 | 77 | $0.40 per 1,000 emails | 2026-11-03 |
-| 73 | [ipv4.fr](https://datacircle.dev/validate-email-apis/ipv4-fr/9-monthly-pro-get-api-v1-email-email) | €9 monthly, Pro | 56 | 59 | $0.034 per 1,000 emails | 2026-11-07 |
-| 74 | [APIFreaks](https://datacircle.dev/validate-email-apis/apifreaks/250-monthly-monthly-4500000-credits-post-email-validation-single) | $250 monthly, Monthly 4,500,000 credits | 55.8 | 77 | $1.39 per 1,000 emails | 2026-11-05 |
-| 75 | [Mail7](https://datacircle.dev/validate-email-apis/mail7/149-monthly-business-post-api-validate-single) | $149 monthly, Business | 55.8 | 60 | $1.49 per 1,000 emails | 2026-11-11 |
-| 76 | [Autentify](https://datacircle.dev/validate-email-apis/autentify/r-20-pack-1-000-creditos-post-v1-verify) | R$20 (about $4) pack, 1.000 créditos | 55.6 | 75 | $3.93 per 1,000 emails | 2026-11-16 |
-| 77 | [Neutrino API](https://datacircle.dev/validate-email-apis/neutrino-api/50-monthly-tier-2-get-email-verify) | $50 monthly, Tier 2 | 55.4 | 63 | $0.33 per 1,000 emails | 2026-11-18 |
-| 78 | [OneSimpleAPI](https://datacircle.dev/validate-email-apis/onesimpleapi/99-monthly) | $99 monthly | 55.3 | 67 | $0.66 per 1,000 emails | 2026-11-15 |
-| 79 | [Clearout](https://datacircle.dev/validate-email-apis/clearout/360-monthly) | $360 monthly, Pro 100K Credits | 55.2 | 80 | $3.60 per 1,000 emails | 2026-11-07 |
-| 80 | [API League](https://datacircle.dev/validate-email-apis/api-league/39-monthly) | $39 monthly | 55.1 | 58 | $0.26 per 1,000 emails | 2026-11-03 |
-| 81 | [uChecker](https://datacircle.dev/validate-email-apis/uchecker/25000-pack-500000-addresses-post-api-v1-validate-single) | ₽25,000 (about $298) pack, 500,000 addresses | 55 | 80 | $0.60 per 1,000 emails | 2026-11-05 |
+| 63 | [skink](https://datacircle.dev/validate-email-apis/skink/599-pack-volume-post-v1-verify) | $449 pack, Volume | 57.1 | 80 | $2.25 per 1,000 emails | 2026-11-15 |
+| 64 | [TryVerifyEmail](https://datacircle.dev/validate-email-apis/tryverifyemail/199-monthly-scale-post-v1-email-verifications) | $199 monthly, Scale | 57 | 80 | $0.66 per 1,000 emails | 2026-11-06 |
+| 65 | [Emailable](https://datacircle.dev/validate-email-apis/emailable/357-monthly-monthly-100000-credits-get-v1-verify) | $357 monthly, 100,000 credits | 56.6 | 80 | $3.57 per 1,000 emails | 2026-11-06 |
+| 66 | [NeuralVerge](https://datacircle.dev/validate-email-apis/neuralverge/50-monthly) | $50 monthly | 56.6 | 74 | $1.00 per 1,000 emails | 2026-11-06 |
+| 67 | [Autentify](https://datacircle.dev/validate-email-apis/autentify/r-20-pack-1-000-creditos-post-v1-verify) | R$20 (about $4) pack, 1.000 créditos | 56.6 | 73 | $3.93 per 1,000 emails | 2026-11-28 |
+| 68 | [Searlo](https://datacircle.dev/validate-email-apis/searlo/199-99-pack) | $199.99 pack | 56.6 | 46 | $1.11 per 1,000 emails | 2026-11-12 |
+| 69 | [InboxVet](https://datacircle.dev/validate-email-apis/inboxvet/300-pack-unlimited-pack-post-api-validate) | $300 pack, Unlimited Pack | 56.4 | 80 | $0.60 per 1,000 emails | 2026-11-06 |
+| 70 | [QuickEmailVerification](https://datacircle.dev/validate-email-apis/quickemailverification/260-monthly) | $260 monthly, Per Day Credits, 10,000 credits a day | 56.3 | 47 | $0.87 per 1,000 emails | 2026-11-06 |
+| 71 | [BounceVerify](https://datacircle.dev/validate-email-apis/bounceverify/150-pack) | $150 pack, Ultimate | 56.2 | 70 | $0.30 per 1,000 emails | 2026-11-03 |
+| 72 | [CleanTalk](https://datacircle.dev/validate-email-apis/cleantalk/11-monthly-50000-checks-a-month-1-month-get-email-check) | $11 monthly, 50,000 checks a month, 1 month | 56.2 | 63 | $0.22 per 1,000 emails | 2026-11-07 |
+| 73 | [MailTester](https://datacircle.dev/validate-email-apis/mailtester/299-monthly) | $299 monthly | 56 | 77 | $0.40 per 1,000 emails | 2026-11-03 |
+| 74 | [ipv4.fr](https://datacircle.dev/validate-email-apis/ipv4-fr/9-monthly-pro-get-api-v1-email-email) | €9 monthly, Pro | 56 | 59 | $0.034 per 1,000 emails | 2026-11-07 |
+| 75 | [APIFreaks](https://datacircle.dev/validate-email-apis/apifreaks/250-monthly-monthly-4500000-credits-post-email-validation-single) | $250 monthly, Monthly 4,500,000 credits | 55.8 | 77 | $1.39 per 1,000 emails | 2026-11-05 |
+| 76 | [Mail7](https://datacircle.dev/validate-email-apis/mail7/149-monthly-business-post-api-validate-single) | $149 monthly, Business | 55.8 | 60 | $1.49 per 1,000 emails | 2026-11-11 |
+| 77 | [OneSimpleAPI](https://datacircle.dev/validate-email-apis/onesimpleapi/99-monthly) | $99 monthly | 55.4 | 67 | $0.66 per 1,000 emails | 2026-11-15 |
+| 78 | [Neutrino API](https://datacircle.dev/validate-email-apis/neutrino-api/50-monthly-tier-2-get-email-verify) | $50 monthly, Tier 2 | 55.4 | 63 | $0.33 per 1,000 emails | 2026-11-18 |
+| 79 | [Clearout](https://datacircle.dev/validate-email-apis/clearout/360-monthly) | $360 monthly, Pro 100K Credits | 55.3 | 80 | $3.60 per 1,000 emails | 2026-11-07 |
+| 80 | [uChecker](https://datacircle.dev/validate-email-apis/uchecker/25000-pack-500000-addresses-post-api-v1-validate-single) | ₽25,000 (about $298) pack, 500,000 addresses | 55.1 | 80 | $0.60 per 1,000 emails | 2026-11-05 |
+| 81 | [API League](https://datacircle.dev/validate-email-apis/api-league/7-monthly) | $7 monthly | 55.1 | 58 | $0.47 per 1,000 emails | 2026-11-03 |
 | 82 | [Veille](https://datacircle.dev/validate-email-apis/veille/99-monthly-pro-get-intelligence-emailq) | €99 monthly, Pro | 55 | 77 | $1.11 per 1,000 emails | 2026-11-22 |
 | 83 | [LeadPure](https://datacircle.dev/validate-email-apis/leadpure/100-monthly-giant-post-verify) | $100 monthly, Giant | 55 | 65 | $0.29 per 1,000 emails | 2026-11-06 |
 | 84 | [Sendzovo](https://datacircle.dev/validate-email-apis/sendzovo/370-50-pack-500000-verification-credits-get-verifyemaildetailed) | $370.50 pack, 500,000 Verification Credits | 54.7 | 77 | $0.74 per 1,000 emails | 2026-11-22 |
 | 85 | [CheckInbox](https://datacircle.dev/validate-email-apis/checkinbox/399-pack) | €399 pack | 54.4 | 75 | $1.79 per 1,000 emails | 2026-11-25 |
-| 86 | [Zuhal](https://datacircle.dev/validate-email-apis/zuhal/200-monthly-monthly-500000-credits-post-verify) | $200 monthly, Monthly: 500,000 Credits | 54.2 | 75 | $0.40 per 1,000 emails | 2026-11-03 |
-| 87 | [Bouncer](https://datacircle.dev/validate-email-apis/bouncer/320-monthly-monthly-subscription-100000-credits-get-v1-1-email-verify) | $320 monthly, Monthly Subscription, 100,000 credits | 54.2 | 74 | $3.20 per 1,000 emails | 2026-11-03 |
+| 86 | [Zuhal](https://datacircle.dev/validate-email-apis/zuhal/200-monthly-monthly-500000-credits-post-verify) | $200 monthly, Monthly: 500,000 Credits | 54.3 | 75 | $0.40 per 1,000 emails | 2026-11-03 |
+| 87 | [Bouncer](https://datacircle.dev/validate-email-apis/bouncer/320-monthly-monthly-subscription-100000-credits-get-v1-1-email-verify) | $320 monthly, Monthly Subscription, 100,000 credits | 54.3 | 74 | $3.20 per 1,000 emails | 2026-11-03 |
 | 88 | [OneShot](https://datacircle.dev/validate-email-apis/oneshot/top-up-from-0-01-card-via-stripe-checkout) | top-up from $0.01, Card via Stripe Checkout | 54.2 | 62 | $1.00 per 1,000 emails | 2026-11-06 |
-| 89 | [Layrcake](https://datacircle.dev/validate-email-apis/layrcake/top-up-from-20) | top-up from $20 | 54 | 91 | $12.50 per 1,000 emails | 2026-11-11 |
+| 89 | [Layrcake](https://datacircle.dev/validate-email-apis/layrcake/top-up-from-20) | top-up from $20 | 54.1 | 91 | $12.50 per 1,000 emails | 2026-11-11 |
 | 90 | [No2Bounce](https://datacircle.dev/validate-email-apis/no2bounce/424-monthly) | $424 monthly | 53.8 | 75 | $0.85 per 1,000 emails | 2026-11-06 |
-| 91 | [WizLeads](https://datacircle.dev/validate-email-apis/wizleads/499-monthly-kingpin-get-email-verify-email) | $499 monthly, Kingpin | 53.6 | 70 | $0.83 per 1,000 emails | 2026-11-03 |
-| 92 | [Skrap](https://datacircle.dev/validate-email-apis/skrap/499-monthly-enterprise-250000-credits-post-api-v2-verify-email) | $499 monthly, Enterprise 250,000 credits | 53.6 | 59 | $2.00 per 1,000 emails | 2026-11-11 |
-| 93 | [EndBounce](https://datacircle.dev/validate-email-apis/endbounce/449-pack) | $449 pack | 53.5 | 75 | $0.45 per 1,000 emails | 2026-11-16 |
+| 91 | [EndBounce](https://datacircle.dev/validate-email-apis/endbounce/449-pack) | $449 pack | 53.6 | 75 | $0.45 per 1,000 emails | 2026-11-16 |
+| 92 | [WizLeads](https://datacircle.dev/validate-email-apis/wizleads/499-monthly-kingpin-get-email-verify-email) | $499 monthly, Kingpin | 53.6 | 70 | $0.83 per 1,000 emails | 2026-11-03 |
+| 93 | [Skrap](https://datacircle.dev/validate-email-apis/skrap/499-monthly-enterprise-250000-credits-post-api-v2-verify-email) | $499 monthly, Enterprise 250,000 credits | 53.6 | 59 | $2.00 per 1,000 emails | 2026-11-11 |
 | 94 | [Bouncify](https://datacircle.dev/validate-email-apis/bouncify/479-monthly) | $479 monthly | 53.5 | 74 | $0.48 per 1,000 emails | 2026-11-03 |
 | 95 | [verify-email.app](https://datacircle.dev/validate-email-apis/verify-email-app/20-monthly-basic-get-v1-verify) | $20 monthly, Basic | 53.1 | 59 | $0.13 per 1,000 emails | 2026-11-05 |
 | 96 | [mailfloss](https://datacircle.dev/validate-email-apis/mailfloss/209-monthly-pro-125000-credits-month-get-v1-verify) | $209 monthly, Pro 125,000 credits/month | 53 | 85 | $1.67 per 1,000 emails | 2026-11-23 |
 | 97 | [validTo](https://datacircle.dev/validate-email-apis/validto/320-monthly-500000-verifications-monthly-get-verify) | $320 monthly, 500,000 Verifications (Monthly) | 53 | 74 | $0.64 per 1,000 emails | 2026-11-05 |
 | 98 | [Anymail Finder](https://datacircle.dev/validate-email-apis/anymail-finder/499-monthly) | $499 monthly | 52.8 | 81 | $2.00 per 1,000 emails | 2026-11-27 |
-| 99 | [Skael](https://datacircle.dev/validate-email-apis/skael/top-up) | top-up | 52.8 | 77 | $3.38 per 1,000 emails | 2026-11-25 |
-| 100 | [EnrichmentAPI](https://datacircle.dev/validate-email-apis/enrichmentapi/199-monthly) | $199 monthly | 52.7 | 80 | $1.99 per 1,000 emails | 2026-11-19 |
-| 101 | [CampaignKit](https://datacircle.dev/validate-email-apis/campaignkit/429-pack-onetime-pass-1000000-post-email-validate) | $429 pack, OneTime Pass 1,000,000 | 52.7 | 63 | $0.43 per 1,000 emails | 2026-11-09 |
-| 102 | [EmailMarker](https://datacircle.dev/validate-email-apis/emailmarker/441-pack-500000-credits-get-api-verify) | $441 pack, 500,000 credits | 52.6 | 75 | $0.88 per 1,000 emails | 2026-11-06 |
-| 103 | [emailval](https://datacircle.dev/validate-email-apis/emailval/pay-as-you-go) | pay as you go | 52.5 | 77 | $0.80 per 1,000 emails | 2026-11-23 |
-| 104 | [Warmerly](https://datacircle.dev/validate-email-apis/warmerly/179-monthly-agency-post-verify) | $179 monthly, Agency | 52.5 | 70 | $1.19 per 1,000 emails | 2026-11-14 |
-| 105 | [LeadMagic](https://datacircle.dev/validate-email-apis/leadmagic/499-monthly) | $499 monthly, Professional | 52.1 | 59 | $2.50 per 1,000 emails | 2026-11-06 |
-| 106 | [ListCheckup](https://datacircle.dev/validate-email-apis/listcheckup/149-pack-scale-get-v1-verify) | €149 pack, Scale | 51.9 | 80 | $1.68 per 1,000 emails | 2026-11-05 |
-| 107 | [Mailnjoy](https://datacircle.dev/validate-email-apis/mailnjoy/160-pack-250000-credits-post-v2-unitary-unitary-validation-simple) | €160 pack, 250,000 credits | 51.9 | 72 | $0.72 per 1,000 emails | 2026-11-03 |
-| 108 | [FrostyVerify](https://datacircle.dev/validate-email-apis/frostyverify/7-pack-starter-verify-email) | €7 pack, Starter | 51.9 | 67 | $0.79 per 1,000 emails | 2026-11-12 |
-| 109 | [InboxPolicy](https://datacircle.dev/validate-email-apis/inboxpolicy/19-pack-builder-post-v1-verify) | $19 pack, Builder | 51.5 | 67 | $3.80 per 1,000 emails | 2026-11-06 |
+| 99 | [EnrichmentAPI](https://datacircle.dev/validate-email-apis/enrichmentapi/199-monthly) | $199 monthly | 52.8 | 80 | $1.99 per 1,000 emails | 2026-11-19 |
+| 100 | [Skael](https://datacircle.dev/validate-email-apis/skael/top-up) | top-up | 52.8 | 77 | $3.38 per 1,000 emails | 2026-11-25 |
+| 101 | [CampaignKit](https://datacircle.dev/validate-email-apis/campaignkit/429-pack-onetime-pass-1000000-post-email-validate) | $429 pack, OneTime Pass 1,000,000 | 52.8 | 63 | $0.43 per 1,000 emails | 2026-11-09 |
+| 102 | [emailval](https://datacircle.dev/validate-email-apis/emailval/pay-as-you-go) | pay as you go | 52.6 | 77 | $0.80 per 1,000 emails | 2026-11-23 |
+| 103 | [EmailMarker](https://datacircle.dev/validate-email-apis/emailmarker/441-pack-500000-credits-get-api-verify) | $441 pack, 500,000 credits | 52.6 | 75 | $0.88 per 1,000 emails | 2026-11-06 |
+| 104 | [Warmerly](https://datacircle.dev/validate-email-apis/warmerly/179-monthly-agency-post-verify) | $179 monthly, Agency | 52.6 | 70 | $1.19 per 1,000 emails | 2026-11-14 |
+| 105 | [LeadMagic](https://datacircle.dev/validate-email-apis/leadmagic/499-monthly) | $499 monthly, Professional | 52.2 | 59 | $2.50 per 1,000 emails | 2026-11-06 |
+| 106 | [Mailnjoy](https://datacircle.dev/validate-email-apis/mailnjoy/160-pack-250000-credits-post-v2-unitary-unitary-validation-simple) | €160 pack, 250,000 credits | 52 | 72 | $0.72 per 1,000 emails | 2026-11-03 |
+| 107 | [FrostyVerify](https://datacircle.dev/validate-email-apis/frostyverify/7-pack-starter-verify-email) | €7 pack, Starter | 52 | 67 | $0.79 per 1,000 emails | 2026-11-12 |
+| 108 | [ListCheckup](https://datacircle.dev/validate-email-apis/listcheckup/149-pack-scale-get-v1-verify) | €149 pack, Scale | 51.9 | 80 | $1.68 per 1,000 emails | 2026-11-05 |
+| 109 | [InboxPolicy](https://datacircle.dev/validate-email-apis/inboxpolicy/19-pack-builder-post-v1-verify) | $19 pack, Builder | 51.6 | 67 | $3.80 per 1,000 emails | 2026-11-06 |
 | 110 | [ClearBounce](https://datacircle.dev/validate-email-apis/clearbounce/500-monthly-monthly-subscription-500000-credits-post-verify) | $500 monthly, Monthly Subscription 500,000 credits | 51.2 | 74 | $1.00 per 1,000 emails | 2026-11-06 |
 | 111 | [ZeroBounce](https://datacircle.dev/validate-email-apis/zerobounce/449-monthly-zerobounce-one-100000-credits-a-month-get-v2-validate) | $449 monthly, ZeroBounce ONE, 100,000 credits a month | 51.2 | 72 | $4.49 per 1,000 emails | 2026-11-03 |
 | 112 | [Tuski](https://datacircle.dev/validate-email-apis/tuski/150-monthly) | $150 monthly | 51.1 | 74 | $1.00 per 1,000 emails | 2026-11-24 |
 | 113 | [OrigoID](https://datacircle.dev/validate-email-apis/origoid/mx-800-monthly) | MX$800 (about $44) monthly | 51 | 85 | $72.35 per 1,000 emails | 2026-11-22 |
-| 114 | [Emails Checker](https://datacircle.dev/validate-email-apis/emails-checker/77-pack) | $77 pack | 50.8 | 75 | $0.39 per 1,000 emails | 2026-11-03 |
-| 115 | [FindLeadEmails](https://datacircle.dev/validate-email-apis/findleademails/349-monthly) | $349 monthly | 50.7 | 69 | $3.49 per 1,000 emails | 2026-11-03 |
+| 114 | [Emails Checker](https://datacircle.dev/validate-email-apis/emails-checker/77-pack) | $77 pack | 50.9 | 75 | $0.39 per 1,000 emails | 2026-11-03 |
+| 115 | [FindLeadEmails](https://datacircle.dev/validate-email-apis/findleademails/349-monthly) | $349 monthly | 50.8 | 69 | $3.49 per 1,000 emails | 2026-11-03 |
 | 116 | [Mailerio](https://datacircle.dev/validate-email-apis/mailerio/500-monthly-monthly-1000000-emails-get-v-version-validate) | $500 monthly, Monthly 1,000,000 emails | 50.6 | 62 | $0.50 per 1,000 emails | 2026-11-06 |
 | 117 | [Outsend](https://datacircle.dev/validate-email-apis/outsend/top-up) | top-up | 50.5 | 58 | $1.01 per 1,000 emails | 2026-11-07 |
 | 118 | [Instantly](https://datacircle.dev/validate-email-apis/instantly/500-monthly) | $500 monthly | 50.4 | 83 | $2.78 per 1,000 emails | 2026-11-03 |
-| 119 | [StopBouncing](https://datacircle.dev/validate-email-apis/stopbouncing/180-pack) | €180 pack | 50.1 | 80 | $0.81 per 1,000 emails | 2026-11-08 |
+| 119 | [StopBouncing](https://datacircle.dev/validate-email-apis/stopbouncing/180-pack) | €180 pack | 50.2 | 80 | $0.81 per 1,000 emails | 2026-11-08 |
 | 120 | [ListPlus](https://datacircle.dev/validate-email-apis/listplus/6-pack) | $6 pack | 50 | 77 | $12.00 per 1,000 emails | 2026-11-16 |
 | 121 | [CekEmail](https://datacircle.dev/validate-email-apis/cekemail/10-99-monthly-pro-post-v1-email-check) | $10.99 monthly, Pro | 50 | 69 | $4.40 per 1,000 emails | 2026-11-22 |
-| 122 | [ApiCheck](https://datacircle.dev/validate-email-apis/apicheck/59-95-pack) | €59.95 pack | 49.6 | 70 | $2.70 per 1,000 emails | 2026-11-14 |
-| 123 | [VerifyHQ](https://datacircle.dev/validate-email-apis/verifyhq/19-99-monthly) | $19.99 monthly | 49.5 | 71 | $0.67 per 1,000 emails | 2026-11-06 |
-| 124 | [Sniffmail](https://datacircle.dev/validate-email-apis/sniffmail/79-monthly-pro-post-verify) | $79 monthly, Pro | 49.5 | 52 | $0.79 per 1,000 emails | 2026-11-06 |
+| 122 | [VerifyHQ](https://datacircle.dev/validate-email-apis/verifyhq/19-99-monthly) | $19.99 monthly | 49.6 | 71 | $0.67 per 1,000 emails | 2026-11-06 |
+| 123 | [ApiCheck](https://datacircle.dev/validate-email-apis/apicheck/59-95-pack) | €59.95 pack | 49.6 | 70 | $2.70 per 1,000 emails | 2026-11-14 |
+| 124 | [Sniffmail](https://datacircle.dev/validate-email-apis/sniffmail/79-monthly-pro-post-verify) | $79 monthly, Pro | 49.6 | 52 | $0.79 per 1,000 emails | 2026-11-06 |
 | 125 | [ParheliaWeb](https://datacircle.dev/validate-email-apis/parheliaweb/143-20-monthly-business-post-v1-email-validate) | €143.20 monthly, Business | 48.9 | 75 | $1.61 per 1,000 emails | 2026-11-03 |
 | 126 | [BounceCheck](https://datacircle.dev/validate-email-apis/bouncecheck/29-99-monthly-pro-post-verification-single) | $29.99 monthly, Pro | 48.7 | 66 | $1.50 per 1,000 emails | 2026-11-20 |
 | 127 | [BounceBan](https://datacircle.dev/validate-email-apis/bounceban/255-monthly-100000-credits-monthly-subscription-15-off-get-v1-verify-single-single-email-verification-clay-n8n-and-other-waterfall-services) | $255 monthly, 100,000 Credits, Monthly subscription (15% off) | 48.3 | 74 | $2.55 per 1,000 emails | 2026-11-03 |
@@ -141,23 +141,23 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 131 | [Corenexis](https://datacircle.dev/validate-email-apis/corenexis/9-99-monthly) | $9.99 monthly | 48.1 | 66 | $0.67 per 1,000 emails | 2026-11-21 |
 | 132 | [Lyre Leads](https://datacircle.dev/validate-email-apis/lyre-leads/499-monthly-agency-post-api-verification-verify-batch) | $499 monthly, Agency | 47.8 | 74 |  | 2026-11-25 |
 | 133 | [Enrow](https://datacircle.dev/validate-email-apis/enrow/87-monthly) | $87 monthly, Pro | 47.5 | 66 | $2.18 per 1,000 emails | 2026-11-03 |
-| 134 | [EmailVerifier.io](https://datacircle.dev/validate-email-apis/emailverifier-io/18-pack) | $18 pack | 47.3 | 80 | $1.80 per 1,000 emails | 2026-11-25 |
+| 134 | [EmailVerifier.io](https://datacircle.dev/validate-email-apis/emailverifier-io/18-pack) | $18 pack | 47.4 | 80 | $1.80 per 1,000 emails | 2026-11-25 |
 | 135 | [AnyAPI](https://datacircle.dev/validate-email-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-email-verify) | top-up from $10, Manual top-up | 47.2 | 72 | $6.60 per 1,000 emails | 2026-11-03 |
-| 136 | [Invalid Bounce](https://datacircle.dev/validate-email-apis/invalid-bounce/449-pack) | $449 pack | 46.9 | 69 | $0.45 per 1,000 emails | 2026-11-03 |
-| 137 | [TrekMail](https://datacircle.dev/validate-email-apis/trekmail/179-pack-100000-credits-post-verify-verify-one-address-deep) | $179 pack, 100,000 credits | 46.8 | 80 | $3.58 per 1,000 emails | 2026-11-18 |
+| 136 | [Invalid Bounce](https://datacircle.dev/validate-email-apis/invalid-bounce/449-pack) | $449 pack | 47 | 69 | $0.45 per 1,000 emails | 2026-11-03 |
+| 137 | [TrekMail](https://datacircle.dev/validate-email-apis/trekmail/179-pack-100000-credits-post-verify-verify-one-address-deep) | $179 pack, 100,000 credits | 46.9 | 80 | $3.58 per 1,000 emails | 2026-11-18 |
 | 138 | [OxiBounce](https://datacircle.dev/validate-email-apis/oxibounce/249-pack-100-000-verifications-post-check) | €249 pack, 100 000 vérifications | 46.7 | 77 | $2.80 per 1,000 emails | 2026-11-03 |
 | 139 | [VeriMailX](https://datacircle.dev/validate-email-apis/verimailx/79-pack-tier-1-post-validate) | $79 pack, Tier 1 | 46.5 | 62 | $0.22 per 1,000 emails | 2026-11-11 |
-| 140 | [PureChecker](https://datacircle.dev/validate-email-apis/purechecker/8-monthly-monthly-subscription-500-emails-day-get-api-v1-single-check) | $8 monthly, Monthly Subscription, 500 emails/day | 46.1 | 49 | $0.53 per 1,000 emails | 2026-11-05 |
+| 140 | [PureChecker](https://datacircle.dev/validate-email-apis/purechecker/8-monthly-monthly-subscription-500-emails-day-get-api-v1-single-check) | $8 monthly, Monthly Subscription, 500 emails/day | 46.2 | 49 | $0.53 per 1,000 emails | 2026-11-05 |
 | 141 | [Email2Verify](https://datacircle.dev/validate-email-apis/email2verify/99-monthly) | $99 monthly | 46 | 59 | $0.099 per 1,000 emails | 2026-11-03 |
 | 142 | [Draft and Check](https://datacircle.dev/validate-email-apis/draft-and-check/99-pack-50000-post-verify) | $99 pack, 50,000 | 45.7 | 64 | $1.98 per 1,000 emails | 2026-11-21 |
-| 143 | [MailingAPI](https://datacircle.dev/validate-email-apis/mailingapi/pay-as-you-go-100001-post-v1-validate-single) | pay as you go, 100,001+ | 45.6 | 56 | $1.00 per 1,000 emails | 2026-11-04 |
-| 144 | [RankFabrik](https://datacircle.dev/validate-email-apis/rankfabrik/100-monthly-artisan-get-verifier) | €100 monthly, Artisan | 45.5 | 80 | $4.50 per 1,000 emails | 2026-11-06 |
-| 145 | [ByeBouncer](https://datacircle.dev/validate-email-apis/byebouncer/10-pack-pack-xs-post-api-v1-verify-email) | $10 pack, Pack XS | 45.4 | 66 | $5.00 per 1,000 emails | 2026-11-11 |
+| 143 | [MailingAPI](https://datacircle.dev/validate-email-apis/mailingapi/pay-as-you-go-100001-post-v1-validate-single) | pay as you go, 100,001+ | 45.7 | 56 | $1.00 per 1,000 emails | 2026-11-04 |
+| 144 | [RankFabrik](https://datacircle.dev/validate-email-apis/rankfabrik/100-monthly-artisan-get-verifier) | €100 monthly, Artisan | 45.6 | 80 | $4.50 per 1,000 emails | 2026-11-06 |
+| 145 | [ByeBouncer](https://datacircle.dev/validate-email-apis/byebouncer/10-pack-pack-xs-post-api-v1-verify-email) | $10 pack, Pack XS | 45.5 | 66 | $5.00 per 1,000 emails | 2026-11-11 |
 | 146 | [DebounceAPI](https://datacircle.dev/validate-email-apis/debounceapi/199-99-pack-business-post-verify) | $199.99 pack, Business | 45.4 | 66 | $2.00 per 1,000 emails | 2026-11-12 |
-| 147 | [turboSMTP](https://datacircle.dev/validate-email-apis/turbosmtp/14-95-monthly-basic-15000-emails-a-month-post-emailvalidation-validateemail) | €14.95 monthly, Basic, 15,000 emails a month | 45.3 | 77 | $168.23 per 1,000 emails | 2026-11-07 |
-| 148 | [Wontbounce](https://datacircle.dev/validate-email-apis/wontbounce/99-monthly) | $99 monthly | 45.3 | 65 | $0.99 per 1,000 emails | 2026-11-21 |
-| 149 | [SyncGTM](https://datacircle.dev/validate-email-apis/syncgtm/249-monthly) | $249 monthly | 45.3 | 63 | $4.98 per 1,000 emails | 2026-11-03 |
-| 150 | [VerifySwift](https://datacircle.dev/validate-email-apis/verifyswift/9-99-monthly-daily-credits-600-a-day) | $9.99 monthly, Daily Credits 600 a day | 45.3 | 59 | $0.56 per 1,000 emails | 2026-11-07 |
+| 147 | [Wontbounce](https://datacircle.dev/validate-email-apis/wontbounce/99-monthly) | $99 monthly | 45.4 | 65 | $0.99 per 1,000 emails | 2026-11-21 |
+| 148 | [VerifySwift](https://datacircle.dev/validate-email-apis/verifyswift/9-99-monthly-daily-credits-600-a-day) | $9.99 monthly, Daily Credits 600 a day | 45.4 | 59 | $0.56 per 1,000 emails | 2026-11-07 |
+| 149 | [turboSMTP](https://datacircle.dev/validate-email-apis/turbosmtp/14-95-monthly-basic-15000-emails-a-month-post-emailvalidation-validateemail) | €14.95 monthly, Basic, 15,000 emails a month | 45.3 | 77 | $168.23 per 1,000 emails | 2026-11-07 |
+| 150 | [SyncGTM](https://datacircle.dev/validate-email-apis/syncgtm/249-monthly) | $249 monthly | 45.3 | 63 | $4.98 per 1,000 emails | 2026-11-03 |
 | 151 | [Lakewave](https://datacircle.dev/validate-email-apis/lakewave/19-monthly-sled-solo-post-emails-verify) | $19 monthly, SLED Solo | 45.2 | 80 | $63.33 per 1,000 emails | 2026-11-09 |
 | 152 | [MiN8T](https://datacircle.dev/validate-email-apis/min8t/19-pack) | $19 pack | 45 | 77 | $9.50 per 1,000 emails | 2026-11-18 |
 | 153 | [Postcoder](https://datacircle.dev/validate-email-apis/postcoder/35-pack) | £35 (about $47) pack | 45 | 75 | $56.01 per 1,000 emails | 2026-11-03 |
@@ -168,29 +168,29 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 158 | [Tomba](https://datacircle.dev/validate-email-apis/tomba/199-monthly) | $199 monthly, Pro | 44.4 | 69 | $9.95 per 1,000 emails | 2026-11-06 |
 | 159 | [graph8](https://datacircle.dev/validate-email-apis/graph8/499-monthly) | $499 monthly | 44.2 | 77 |  | 2026-11-06 |
 | 160 | [WhoisXML API](https://datacircle.dev/validate-email-apis/whoisxml-api/449-monthly) | $449 monthly | 44.1 | 46 | $2.53 per 1,000 emails | 2026-11-06 |
-| 161 | [ValidEmail.net](https://datacircle.dev/validate-email-apis/validemail-net/400-pack) | $400 pack | 43.9 | 59 | $0.40 per 1,000 emails | 2026-11-27 |
-| 162 | [Email Verifier API](https://datacircle.dev/validate-email-apis/email-verifier-api/399-95-pack) | $399.95 pack | 43.7 | 70 | $4.00 per 1,000 emails | 2026-11-06 |
-| 163 | [Sorzio](https://datacircle.dev/validate-email-apis/sorzio/39-monthly) | $39 monthly | 43.6 | 67 | $10.00 per 1,000 emails | 2026-11-24 |
+| 161 | [ValidEmail.net](https://datacircle.dev/validate-email-apis/validemail-net/400-pack) | $400 pack | 44 | 59 | $0.40 per 1,000 emails | 2026-11-27 |
+| 162 | [Email Verifier API](https://datacircle.dev/validate-email-apis/email-verifier-api/399-95-pack) | $399.95 pack | 43.8 | 70 | $4.00 per 1,000 emails | 2026-11-06 |
+| 163 | [Sorzio](https://datacircle.dev/validate-email-apis/sorzio/39-monthly) | $39 monthly | 43.7 | 67 | $10.00 per 1,000 emails | 2026-11-24 |
 | 164 | [Verifox](https://datacircle.dev/validate-email-apis/verifox/349-pack-100000-credits-post-email-validation) | $349 pack, 100,000 credits | 43.5 | 66 | $3.49 per 1,000 emails | 2026-11-03 |
-| 165 | [Skrapp](https://datacircle.dev/validate-email-apis/skrapp/349-monthly-enterprise-50k-get-v3-verify) | $349 monthly, Enterprise 50K | 43.2 | 63 | $6.98 per 1,000 emails | 2026-11-06 |
+| 165 | [Skrapp](https://datacircle.dev/validate-email-apis/skrapp/349-monthly-enterprise-50k-get-v3-verify) | $349 monthly, Enterprise 50K | 43.3 | 63 | $6.98 per 1,000 emails | 2026-11-06 |
 | 166 | [CleanMyList](https://datacircle.dev/validate-email-apis/cleanmylist/119-monthly-verify-scale-post-v1-verify) | $119 monthly, Verify Scale | 43.1 | 47 | $0.99 per 1,000 emails | 2026-11-03 |
-| 167 | [Listar](https://datacircle.dev/validate-email-apis/listar/top-up-from-10) | top-up from €10 | 42.7 | 66 | $11.25 per 1,000 emails | 2026-11-03 |
-| 168 | [Alibaba Cloud](https://datacircle.dev/validate-email-apis/alibaba-cloud/500-pack-100000-post-validateemail) | $500 pack, 100,000 | 42.7 | 63 | $5.00 per 1,000 emails | 2026-11-09 |
-| 169 | [EmailAwesome](https://datacircle.dev/validate-email-apis/emailawesome/500-monthly) | $500 monthly | 42.5 | 51 | $2.00 per 1,000 emails | 2026-11-16 |
+| 167 | [Alibaba Cloud](https://datacircle.dev/validate-email-apis/alibaba-cloud/500-pack-100000-post-validateemail) | $500 pack, 100,000 | 42.8 | 63 | $5.00 per 1,000 emails | 2026-11-09 |
+| 168 | [Listar](https://datacircle.dev/validate-email-apis/listar/top-up-from-10) | top-up from €10 | 42.7 | 66 | $11.25 per 1,000 emails | 2026-11-03 |
+| 169 | [EmailAwesome](https://datacircle.dev/validate-email-apis/emailawesome/500-monthly) | $500 monthly | 42.6 | 51 | $2.00 per 1,000 emails | 2026-11-16 |
 | 170 | [Databar](https://datacircle.dev/validate-email-apis/databar/99-monthly) | $99 monthly | 42.4 | 74 | $19.80 per 1,000 emails | 2026-11-14 |
 | 171 | [Vouch](https://datacircle.dev/validate-email-apis/vouch/15-pack-2500-credits-get-v1-verify) | €15 pack, 2,500 credits | 42.4 | 67 | $6.75 per 1,000 emails | 2026-11-11 |
 | 172 | [Webbula](https://datacircle.dev/validate-email-apis/webbula/24-95-monthly-core-post-task-express) | $24.95 monthly, Core | 42.1 | 70 | $9.98 per 1,000 emails | 2026-11-16 |
-| 173 | [Addressfinder](https://datacircle.dev/validate-email-apis/addressfinder/nz-55-monthly) | NZ$55 (about $31) monthly | 41.9 | 75 | $62.30 per 1,000 emails | 2026-11-03 |
+| 173 | [Addressfinder](https://datacircle.dev/validate-email-apis/addressfinder/nz-55-monthly) | NZ$55 (about $31) monthly | 42 | 75 | $62.30 per 1,000 emails | 2026-11-03 |
 | 174 | [FraudNova](https://datacircle.dev/validate-email-apis/fraudnova/40-pack-starter-get-api-v1-check-email) | $40 pack, Starter | 41.7 | 65 | $8.00 per 1,000 emails | 2026-11-14 |
 | 175 | [Catch-all Verifier](https://datacircle.dev/validate-email-apis/catch-all-verifier/49-pack-10000-credits-post-api-v1-verify-single) | $49 pack, 10,000 Credits | 40.4 | 62 | $4.90 per 1,000 emails | 2026-11-05 |
-| 176 | [Ideal Postcodes](https://datacircle.dev/validate-email-apis/ideal-postcodes/9-pack) | £9 (about $12) pack | 40 | 58 | $60.01 per 1,000 emails | 2026-11-24 |
+| 176 | [Ideal Postcodes](https://datacircle.dev/validate-email-apis/ideal-postcodes/9-pack) | £9 (about $12) pack | 40.1 | 58 | $60.01 per 1,000 emails | 2026-11-24 |
 | 177 | [Scrubby](https://datacircle.dev/validate-email-apis/scrubby/40-pack-pay-as-you-go-post-validate-email-quick-verification-validate-instantly-staging) | $40 pack, Pay As You Go | 39.4 | 63 | $8.00 per 1,000 emails | 2026-11-14 |
 | 178 | [Loqate](https://datacircle.dev/validate-email-apis/loqate/50-pack-pay-as-you-go-50-get-emailvalidation-interactive-validate-v2-00-json6-ws) | £50 (about $67) pack, Pay-as-you-go £50 | 39.2 | 47 | $85.34 per 1,000 emails | 2026-11-06 |
 | 179 | [Email Hippo](https://datacircle.dev/validate-email-apis/email-hippo/468-monthly-more-100000-edition-2-monthly) | $468 monthly, MORE 100,000 Edition 2 (Monthly) | 38.5 | 69 | $4.68 per 1,000 emails | 2026-11-18 |
 | 180 | [Fraud Blocker](https://datacircle.dev/validate-email-apis/fraud-blocker/99-monthly) | $99 monthly | 38.4 | 83 | $396.00 per 1,000 emails | 2026-11-23 |
 | 181 | [Email Validation API.net](https://datacircle.dev/validate-email-apis/email-validation-api-net/29-pack-29-deposit-post-validate) | $29 pack, $29 deposit | 38.4 | 49 | $3.90 per 1,000 emails | 2026-11-10 |
 | 182 | [Hopewiser](https://datacircle.dev/validate-email-apis/hopewiser/2-30-pack) | £2.30 (about $3) pack | 37.9 | 77 | $30.67 per 1,000 emails | 2026-11-08 |
-| 183 | [AddressZen](https://datacircle.dev/validate-email-apis/addresszen/49-pack) | $49 pack | 37.7 | 47 | $35.00 per 1,000 emails | 2026-11-11 |
+| 183 | [AddressZen](https://datacircle.dev/validate-email-apis/addresszen/49-pack) | $49 pack | 37.8 | 47 | $35.00 per 1,000 emails | 2026-11-11 |
 | 184 | [ListWise](https://datacircle.dev/validate-email-apis/listwise/462-monthly-monthly-500k-get-clean-deep-php) | $462 monthly, Monthly 500k | 36.6 | 48 | $0.92 per 1,000 emails | 2026-11-27 |
 | 185 | [Foxentry](https://datacircle.dev/validate-email-apis/foxentry/top-up-pay-as-you-go-post-email-validate-validate-email-extended) | top-up, Pay as you go | 36.2 | 47 | $16.20 per 1,000 emails | 2026-11-03 |
 | 186 | [Aidenix](https://datacircle.dev/validate-email-apis/aidenix/39-monthly) | $39 monthly | 36.1 | 67 |  | 2026-11-16 |
@@ -198,17 +198,17 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 188 | [CleanMyDatabase](https://datacircle.dev/validate-email-apis/cleanmydatabase/top-up) | top-up | 35.4 | 74 |  | 2026-11-25 |
 | 189 | [Mail List Shield](https://datacircle.dev/validate-email-apis/mail-list-shield/top-up) | top-up | 34.3 | 64 | $10.00 per 1,000 emails | 2026-11-09 |
 | 190 | [HostSherlock](https://datacircle.dev/validate-email-apis/hostsherlock/29-monthly-starter-post-v1-verify-single) | $29 monthly, Starter | 66 | 42 | $0.0022 per 1,000 emails when you call at the rate limit all month | 2026-11-22 |
-| 191 | [SMTPing](https://datacircle.dev/validate-email-apis/smtping/200-pack-2m-credits-post-verify-single) | $200 pack, 2M credits | 60 | 30 | $0.10 per 1,000 emails | 2026-11-06 |
+| 191 | [SMTPing](https://datacircle.dev/validate-email-apis/smtping/200-pack-2m-credits-post-verify-single) | $200 pack, 2M credits | 59.9 | 30 | $0.10 per 1,000 emails | 2026-11-06 |
 | 192 | [MailSift](https://datacircle.dev/validate-email-apis/mailsift/249-pack-enterprise-get-verify-verify-one-email-with-deep-verification) | $249 pack, Enterprise | 52.3 | 27 | $1.25 per 1,000 emails | 2026-11-06 |
-| 193 | [emailverifier.dev](https://datacircle.dev/validate-email-apis/emailverifier-dev/10-pack) | $10 pack | 45.3 | 45 | $0.50 per 1,000 emails | 2026-11-06 |
+| 193 | [emailverifier.dev](https://datacircle.dev/validate-email-apis/emailverifier-dev/10-pack) | $10 pack | 45.4 | 45 | $0.50 per 1,000 emails | 2026-11-06 |
 | 194 | [SafetyMails](https://datacircle.dev/validate-email-apis/safetymails/416-70-monthly) | $416.70 monthly | 44.6 | 41 | $1.39 per 1,000 emails | 2026-11-13 |
-| 195 | [Status Check](https://datacircle.dev/validate-email-apis/status-check/top-up) | top-up | 44 | 45 | $1.00 per 1,000 emails | 2026-11-16 |
+| 195 | [Status Check](https://datacircle.dev/validate-email-apis/status-check/top-up) | top-up | 44.1 | 45 | $1.00 per 1,000 emails | 2026-11-16 |
 | 196 | [Unisender Go](https://datacircle.dev/validate-email-apis/unisender-go/800-monthly-by-card-6000-emails-a-month-first-100-validations-a-month) | ₽800 (about $10) monthly, By card, 6,000 emails a month, first 100 validations a month | 40.9 | 27 | $0.00 per 1,000 emails | 2026-11-03 |
-| 197 | [Bulk Email Verifier](https://datacircle.dev/validate-email-apis/bulk-email-verifier/400-pack-500000-requests-post-api-single) | $400 pack, ≥ 500,000 requests | 39.9 | 42 | $0.80 per 1,000 emails | 2026-11-10 |
+| 197 | [Bulk Email Verifier](https://datacircle.dev/validate-email-apis/bulk-email-verifier/400-pack-500000-requests-post-api-single) | $400 pack, ≥ 500,000 requests | 40 | 42 | $0.80 per 1,000 emails | 2026-11-10 |
 | 198 | [ProWebLook](https://datacircle.dev/validate-email-apis/proweblook/279-20-monthly) | $279.20 monthly | 39.1 | 45 | $0.28 per 1,000 emails | 2026-11-06 |
-| 199 | [Heybounce](https://datacircle.dev/validate-email-apis/heybounce/351-monthly-monthly-100000-credits-get-validate) | $351 monthly, Monthly 100,000 credits | 38.6 | 40 | $3.51 per 1,000 emails | 2026-11-06 |
+| 199 | [Heybounce](https://datacircle.dev/validate-email-apis/heybounce/351-monthly-monthly-100000-credits-get-validate) | $351 monthly, Monthly 100,000 credits | 38.7 | 40 | $3.51 per 1,000 emails | 2026-11-06 |
 | 200 | [SimpleCold](https://datacircle.dev/validate-email-apis/simplecold/375-pack-250000-credits-get-api-validation-single) | $375 pack, 250,000 credits | 38.2 | 36 | $1.50 per 1,000 emails | 2026-11-23 |
-| 201 | [OXYGEN](https://datacircle.dev/validate-email-apis/oxygen/top-up) | top-up | 37.7 | 35 | $2.93 per 1,000 emails | 2026-11-25 |
+| 201 | [OXYGEN](https://datacircle.dev/validate-email-apis/oxygen/49-monthly) | $49 monthly | 37.7 | 35 | $2.25 per 1,000 emails | 2026-11-25 |
 | 202 | [Trumailo](https://datacircle.dev/validate-email-apis/trumailo/19-monthly) | $19 monthly | 37.3 | 36 | $0.38 per 1,000 emails | 2026-11-03 |
 | 203 | [MailRambo](https://datacircle.dev/validate-email-apis/mailrambo/149-monthly-enterprise-post-v1-verify) | $149 monthly, Enterprise | 34 | 37 | $1.99 per 1,000 emails | 2026-11-06 |
 | 204 | [Textmagic](https://datacircle.dev/validate-email-apis/textmagic/20-pack) | $20 pack | 33.8 | 45 | $40.00 per 1,000 emails | 2026-11-24 |
@@ -220,22 +220,22 @@ Every plan below is on our ranking page, [Email verification API: best providers
 | 210 | [Sealch](https://datacircle.dev/validate-email-apis/sealch/33-monthly-monthly-up-to-100000-mo-post-api-verify) | $33 monthly, Monthly up to 100,000 / mo | 70.6 | 63 | $0.33 per 1,000 emails | 2026-10-26 |
 | 211 | [RouterGrowth](https://datacircle.dev/validate-email-apis/routergrowth/499-monthly) | $499 monthly | 61.7 | 69 | $1.49 per 1,000 emails | 2026-10-26 |
 | 212 | [Emelia](https://datacircle.dev/validate-email-apis/emelia/499-monthly) | $499 monthly | 56.4 | 87 | $1.25 per 1,000 emails | 2026-10-23 |
-| 213 | [Hunter](https://datacircle.dev/validate-email-apis/hunter/299-monthly-scale-get-email-verifier) | $299 monthly, Scale | 51.8 | 79 | $5.98 per 1,000 emails | 2026-10-21 |
+| 213 | [Hunter](https://datacircle.dev/validate-email-apis/hunter/299-monthly-scale-get-email-verifier) | $299 monthly, Scale | 51.9 | 79 | $5.98 per 1,000 emails | 2026-10-21 |
 | 214 | [Generect](https://datacircle.dev/validate-email-apis/generect/top-up-from-20) | top-up from $20 | 51.5 | 81 | $5.00 per 1,000 emails | 2026-10-20 |
-| 215 | [Fiber AI](https://datacircle.dev/validate-email-apis/fiber-ai/top-up-from-3) | top-up from $3 | 49.8 | 87 | $30.00 per 1,000 emails | 2026-10-20 |
+| 215 | [Fiber AI](https://datacircle.dev/validate-email-apis/fiber-ai/top-up-from-3) | top-up from $3 | 49.9 | 87 | $30.00 per 1,000 emails | 2026-10-20 |
 | 216 | [Anysite](https://datacircle.dev/validate-email-apis/anysite/49-monthly) | $49 monthly | 49.2 | 87 | $130.67 per 1,000 emails | 2026-10-25 |
-| 217 | [Snov.io](https://datacircle.dev/validate-email-apis/snov-io/369-monthly) | $369 monthly | 46 | 71 |  | 2026-10-29 |
+| 217 | [Snov.io](https://datacircle.dev/validate-email-apis/snov-io/369-monthly) | $369 monthly | 46.1 | 71 |  | 2026-10-29 |
 | 218 | [Mails.so](https://datacircle.dev/validate-email-apis/mails-so/98-monthly-business-get-validate) | €98 monthly, Business | 43.2 | 58 | $2.21 per 1,000 emails | 2026-10-23 |
-| 219 | [SendPulse](https://datacircle.dev/validate-email-apis/sendpulse/458-monthly-subscription-250000-monthly-post-verifier-service-send-single-to-verify) | $458 monthly, Subscription 250000 | 41.9 | 59 | $1.83 per 1,000 emails | 2026-10-31 |
+| 219 | [SendPulse](https://datacircle.dev/validate-email-apis/sendpulse/458-monthly-subscription-250000-monthly-post-verifier-service-send-single-to-verify) | $458 monthly, Subscription 250000 | 41.8 | 58 | $1.83 per 1,000 emails | 2026-10-31 |
 | 220 | [Findymail](https://datacircle.dev/validate-email-apis/findymail/99-monthly) | $99 monthly | 41.2 | 74 | $19.80 per 1,000 emails | 2026-10-21 |
 | 221 | [MailerCheck](https://datacircle.dev/validate-email-apis/mailercheck/top-up-from-500-pay-as-you-go-100000-credits-post-check-single) | top-up from $500, Pay as you go, 100,000 credits | 39.7 | 47 | $5.00 per 1,000 emails | 2026-10-26 |
-| 222 | [Data8](https://datacircle.dev/validate-email-apis/data8/25-pack-1000-credits-post-emailvalidation-isvalid-json) | £25 (about $33) pack, 1,000 credits | 37.2 | 63 | $33.34 per 1,000 emails | 2026-10-26 |
-| 223 | [VerificarEmails](https://datacircle.dev/validate-email-apis/verificaremails/345-pack) | €345 pack | 35.5 | 47 | $3.88 per 1,000 emails | 2026-10-23 |
+| 222 | [Data8](https://datacircle.dev/validate-email-apis/data8/25-pack-1000-credits-post-emailvalidation-isvalid-json) | £25 (about $33) pack, 1,000 credits | 37.3 | 63 | $33.34 per 1,000 emails | 2026-10-26 |
+| 223 | [VerificarEmails](https://datacircle.dev/validate-email-apis/verificaremails/345-pack) | €345 pack | 35.6 | 47 | $3.88 per 1,000 emails | 2026-10-23 |
 | 224 | [Data247](https://datacircle.dev/validate-email-apis/data247/12-pack) | $12 pack | 42.2 | 41 |  | 2026-10-29 |
 | 225 | [Gamalogic](https://datacircle.dev/validate-email-apis/gamalogic/400-monthly-monthly-500000-credits-month-get-emailvrf) | $400 monthly, 500,000 Credits /Month | 38.1 | 30 | $0.80 per 1,000 emails | 2026-10-21 |
 | 226 | [Sixtyfour](https://datacircle.dev/validate-email-apis/sixtyfour/top-up-from-50) | top-up from $50 | 29.9 | 36 |  | 2026-10-27 |
 | 227 | [AeroLeads](https://datacircle.dev/validate-email-apis/aeroleads/49-pack) | $49 pack | 28.8 | 41 |  | 2026-10-21 |
-| 228 | [Argorant](https://datacircle.dev/validate-email-apis/argorant/449-monthly) | $449 monthly | 25.7 | 30 | $2.25 per 1,000 emails | 2026-10-28 |
+| 228 | [Argorant](https://datacircle.dev/validate-email-apis/argorant/449-monthly) | $449 monthly | 25.8 | 30 | $2.25 per 1,000 emails | 2026-10-28 |
 | 229 | [NeverBounce](https://datacircle.dev/validate-email-apis/neverbounce/249-monthly-growth-up-to-250000-get-single-check) | $249 monthly, Growth, up to 250,000 | 34.8 | 22 | $1.00 per 1,000 emails | 2026-10-28 |
 | 230 | [2s.io](https://datacircle.dev/validate-email-apis/2s-io/pay-as-you-go) | pay as you go | 0 | 0 | $2.50 per 1,000 emails | 2026-11-09 |
 | 231 | [Agent Extraction API](https://datacircle.dev/validate-email-apis/agent-extraction-api/pay-as-you-go-x402-pay-per-call-get-api-email-verify-batch) | pay as you go, x402 pay per call | 0 | 0 | $0.25 per 1,000 emails | 2026-11-09 |

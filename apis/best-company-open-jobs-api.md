@@ -1,6 +1,6 @@
 # Company job openings API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
 OpenKrill ranks first in our benchmark, with an Overall score of 73.3 out of 100. OpenKrill scores 55 out of 100 for accuracy. OpenKrill's plan "free" costs $0.00 per 1,000 jobs. We rank 45 providers. We last tested them on 2026-11-28.
 

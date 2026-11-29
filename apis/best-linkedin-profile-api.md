@@ -1,6 +1,6 @@
 # LinkedIn profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,595 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
 
 Reverse Contact ranks first in our benchmark, with an Overall score of 77.2 out of 100. Reverse Contact scores 64 out of 100 for accuracy. Reverse Contact's plan "$449 monthly" costs $0.15 per 1,000 profiles. We rank 131 providers. We last tested them on 2026-11-25.
 
