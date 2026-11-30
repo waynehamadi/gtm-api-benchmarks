@@ -1,6 +1,6 @@
 # Douyin profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 SocQ ranks first in our benchmark, with an Overall score of 71.6 out of 100. SocQ scores 98 out of 100 for accuracy. SocQ's plan "top-up from $5" costs $0.50 per 1,000 profiles. We rank 6 providers. We last tested them on 2026-11-26.
 
@@ -9,11 +9,11 @@ Every plan below is on our ranking page, [Douyin profile API: best providers in 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [SocQ](https://datacircle.dev/douyin-profile-apis/socq/top-up-from-5) | top-up from $5 | 71.6 | 98 | $0.50 per 1,000 profiles | 2026-11-15 |
-| 2 | [Finewisdom](https://datacircle.dev/douyin-profile-apis/finewisdom/top-up) | top-up | 64.5 | 98 | $14.96 per 1,000 profiles | 2026-11-26 |
+| 2 | [Finewisdom](https://datacircle.dev/douyin-profile-apis/finewisdom/top-up) | top-up | 64.2 | 98 | $14.96 per 1,000 profiles | 2026-11-26 |
 | 3 | [JustOneAPI](https://datacircle.dev/douyin-profile-apis/justoneapi/top-up) | top-up | 62.9 | 100 |  | 2026-11-15 |
-| 4 | [EveryInfra](https://datacircle.dev/douyin-profile-apis/everyinfra/10-pack) | $10 pack | 73.3 | 45 | $0.56 per 1,000 profiles | 2026-11-15 |
+| 4 | [EveryInfra](https://datacircle.dev/douyin-profile-apis/everyinfra/10-pack) | $10 pack | 73.4 | 45 | $0.56 per 1,000 profiles | 2026-11-15 |
 | 5 | [FetchLayer](https://datacircle.dev/douyin-profile-apis/fetchlayer/500-monthly) | $500 monthly | 70.1 | 43 | $0.50 per 1,000 profiles | 2026-11-15 |
-| 6 | [AnyAPI](https://datacircle.dev/douyin-profile-apis/anyapi/top-up-from-10) | top-up from $10 | 53.1 | 41 | $1.20 per 1,000 profiles | 2026-11-01 |
+| 6 | [AnyAPI](https://datacircle.dev/douyin-profile-apis/anyapi/top-up-from-10) | top-up from $10 | 53.2 | 41 | $1.20 per 1,000 profiles | 2026-11-01 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

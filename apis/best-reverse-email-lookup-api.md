@@ -1,6 +1,6 @@
 # Reverse email lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 85.6 out of 100. GetProspect scores 94 out of 100 for accuracy. GetProspect's plan "$399 monthly, Growth 50k" costs $7.98 per 1,000 people. We rank 45 providers. We last tested them on 2026-11-24.
 
@@ -18,10 +18,10 @@ Every plan below is on our ranking page, [Reverse email lookup API: best provide
 | 8 | [Fiber AI](https://datacircle.dev/reverse-email-lookup-apis/fiber-ai/300-monthly-prospector-post-v1-email-to-person-single-lite) | $300 monthly, Prospector | 63.8 | 73 | $20.00 per 1,000 people | 2026-10-25 |
 | 9 | [Pipecorn](https://datacircle.dev/reverse-email-lookup-apis/pipecorn/49-monthly) | $49 monthly | 63.5 | 56 | $16.33 per 1,000 people | 2026-10-26 |
 | 10 | [IntelBase](https://datacircle.dev/reverse-email-lookup-apis/intelbase/29-99-monthly) | $29.99 monthly | 56.5 | 76 | $2.50 per 1,000 people | 2026-11-19 |
-| 11 | [BetterEnrich](https://datacircle.dev/reverse-email-lookup-apis/betterenrich/99-monthly) | $99 monthly | 56 | 78 |  | 2026-10-22 |
+| 11 | [BetterEnrich](https://datacircle.dev/reverse-email-lookup-apis/betterenrich/99-monthly) | $99 monthly | 56 | 78 | $74.30 per 1,000 people | 2026-10-22 |
 | 12 | [EnrichmentAPI](https://datacircle.dev/reverse-email-lookup-apis/enrichmentapi/99-monthly) | $99 monthly | 54.7 | 67 | $4.95 per 1,000 people | 2026-11-18 |
 | 13 | [LeadBoxer](https://datacircle.dev/reverse-email-lookup-apis/leadboxer/249-monthly-growth-billed-monthly-get-v1-email-lookup) | €249 monthly, Growth, billed monthly | 50.8 | 56 | $56.04 per 1,000 people | 2026-10-28 |
-| 14 | [Databar](https://datacircle.dev/reverse-email-lookup-apis/databar/495-monthly) | $495 monthly | 46.3 | 78 |  | 2026-11-08 |
+| 14 | [Databar](https://datacircle.dev/reverse-email-lookup-apis/databar/495-monthly) | $495 monthly | 46.3 | 78 | $198.00 per 1,000 people | 2026-11-08 |
 | 15 | [KingMinos](https://datacircle.dev/reverse-email-lookup-apis/kingminos/pay-as-you-go) | pay as you go | 46 | 67 | $300.00 per 1,000 people | 2026-11-22 |
 | 16 | [EmailOSINT](https://datacircle.dev/reverse-email-lookup-apis/emailosint/149-monthly) | $149 monthly | 43.7 | 76 | $29.80 per 1,000 people | 2026-11-21 |
 | 17 | [Anysite](https://datacircle.dev/reverse-email-lookup-apis/anysite/200-monthly-growth-post-api-people-by-email) | $200 monthly, Growth | 42.5 | 63 | $160.00 per 1,000 people | 2026-10-25 |
@@ -50,7 +50,7 @@ Every plan below is on our ranking page, [Reverse email lookup API: best provide
 | 40 | [Swordfish](https://datacircle.dev/reverse-email-lookup-apis/swordfish/299-monthly) | $299 monthly | 8.6 | 11 |  | 2026-11-16 |
 | 41 | [Clearout](https://datacircle.dev/reverse-email-lookup-apis/clearout/23-monthly) | $23 monthly | 0 | 0 | $30.67 per 1,000 people | 2026-10-26 |
 | 42 | [Datagalactica](https://datacircle.dev/reverse-email-lookup-apis/datagalactica/500-pack) | ₹500 (about $5) pack | 0 | 0 | $4.21 per 1,000 people | 2026-11-14 |
-| 43 | [Minerva](https://datacircle.dev/reverse-email-lookup-apis/minerva/400-monthly) | $400 monthly | 0 | 0 |  | 2026-11-05 |
+| 43 | [Minerva](https://datacircle.dev/reverse-email-lookup-apis/minerva/400-monthly) | $400 monthly | 0 | 0 | $0.00 per 1,000 people | 2026-11-05 |
 | 44 | [Osint](https://datacircle.dev/reverse-email-lookup-apis/osint/4-20-pack) | $4.20 pack | 0 | 0 | $84.00 per 1,000 people | 2026-11-14 |
 | 45 | [Whitepages](https://datacircle.dev/reverse-email-lookup-apis/whitepages/35-pack) | $35 pack | 0 | 0 | $350.00 per 1,000 people | 2026-11-05 |
 

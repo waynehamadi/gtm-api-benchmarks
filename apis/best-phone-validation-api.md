@@ -1,40 +1,40 @@
 # Phone validation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
-Trestle ranks first in our benchmark, with an Overall score of 61.1 out of 100. Trestle scores 93 out of 100 for accuracy. Trestle's plan "top-up from $10, Self-Serve, pay as you go" costs $15.00 per 1,000 numbers. We rank 76 providers. We last tested them on 2026-11-27.
+Signal House ranks first in our benchmark, with an Overall score of 62.9 out of 100. Signal House scores 100 out of 100 for accuracy. Signal House's plan "top-up from $10" costs $5.00 per 1,000 numbers. We rank 76 providers. We last tested them on 2026-11-29.
 
 Every plan below is on our ranking page, [Phone validation API: best providers in 2026](https://datacircle.dev/best-phone-validation-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Trestle](https://datacircle.dev/validate-phone-apis/trestle/top-up-from-10-self-serve-pay-as-you-go-get-3-0-phone-intel-phone-validation-api) | top-up from $10, Self-Serve, pay as you go | 61.1 | 93 | $15.00 per 1,000 numbers | 2026-11-07 |
-| 2 | [Signal House](https://datacircle.dev/validate-phone-apis/signal-house/top-up-from-10) | top-up from $10 | 59.8 | 93 | $5.00 per 1,000 numbers | 2026-11-19 |
-| 3 | [Data247](https://datacircle.dev/validate-phone-apis/data247/12-pack-membership-get-v3-0-verify247-phone) | $12 pack, Membership | 59.4 | 88 |  | 2026-10-29 |
-| 4 | [Abstract API](https://datacircle.dev/validate-phone-apis/abstract-api/19-monthly-starter-5000-requests-month) | $19 monthly, Starter, 5,000 requests / month | 56.2 | 86 | $3.80 per 1,000 numbers | 2026-11-19 |
-| 5 | [Foxentry](https://datacircle.dev/validate-phone-apis/foxentry/top-up-pay-as-you-go-post-phone-validate-validate-phone-number-extended) | top-up, Pay as you go | 55.2 | 93 | $26.00 per 1,000 numbers | 2026-11-03 |
-| 6 | [HLR Lookups](https://datacircle.dev/validate-phone-apis/hlr-lookups/top-up-1-1m-post-hlr-lookup) | top-up, 1 - 1M | 54.1 | 79 | $11.25 per 1,000 numbers | 2026-11-19 |
-| 7 | [Wavix](https://datacircle.dev/validate-phone-apis/wavix/250-monthly-flex-pro-get-v1-validation) | $250 monthly, Flex Pro | 51.5 | 93 | $7.00 per 1,000 numbers | 2026-11-19 |
-| 8 | [Verify550](https://datacircle.dev/validate-phone-apis/verify550/190-pack-100000-credits-get-api-singlephone) | $190 pack, 100,000 Credits | 51.4 | 89 | $19.00 per 1,000 numbers | 2026-11-19 |
-| 9 | [RealPhoneValidation](https://datacircle.dev/validate-phone-apis/realphonevalidation/top-up-from-25) | top-up from $25 | 51.1 | 89 | $60.00 per 1,000 numbers | 2026-11-23 |
-| 10 | [seven.io](https://datacircle.dev/validate-phone-apis/seven-io/top-up-prepaid-balance-get-api-lookup-hlr) | top-up, Prepaid balance | 50.8 | 79 | $11.25 per 1,000 numbers | 2026-11-19 |
-| 11 | [Zadarma](https://datacircle.dev/validate-phone-apis/zadarma/top-up) | top-up | 49.8 | 79 | $7.00 per 1,000 numbers | 2026-11-19 |
-| 12 | [TPSClear](https://datacircle.dev/validate-phone-apis/tpsclear/1-pack) | £1 (about $1) pack | 49.7 | 100 | $13.34 per 1,000 numbers | 2026-11-19 |
-| 13 | [HLR Lookup](https://datacircle.dev/validate-phone-apis/hlr-lookup/370-pack-100000-lookups-post-apiv2-hlr) | £370 (about $493) pack, 100,000 lookups | 49.2 | 58 | $4.93 per 1,000 numbers | 2026-11-19 |
-| 14 | [NeuralVerge](https://datacircle.dev/validate-phone-apis/neuralverge/50-monthly) | $50 monthly | 49.1 | 89 |  | 2026-11-19 |
-| 15 | [Postio](https://datacircle.dev/validate-phone-apis/postio/top-up-from-10) | top-up from £10 (about $13) | 48.4 | 57 | $13.34 per 1,000 numbers | 2026-11-19 |
-| 16 | [Data8](https://datacircle.dev/validate-phone-apis/data8/60-pack) | £60 (about $80) pack, 1,000 credits | 47.1 | 89 | $80.01 per 1,000 numbers | 2026-11-19 |
-| 17 | [CallerAPI](https://datacircle.dev/validate-phone-apis/callerapi/25-monthly-basic-get-api-network-lookup-phone) | $25 monthly, Basic | 47.1 | 66 | $5.00 per 1,000 numbers | 2026-11-19 |
+| 1 | [Signal House](https://datacircle.dev/validate-phone-apis/signal-house/top-up-from-10) | top-up from $10 | 62.9 | 100 | $5.00 per 1,000 numbers | 2026-11-29 |
+| 2 | [Trestle](https://datacircle.dev/validate-phone-apis/trestle/top-up-from-10-self-serve-pay-as-you-go-get-3-0-phone-intel-phone-validation-api) | top-up from $10, Self-Serve, pay as you go | 60.9 | 93 | $15.00 per 1,000 numbers | 2026-11-07 |
+| 3 | [Data247](https://datacircle.dev/validate-phone-apis/data247/12-pack-membership-get-v3-0-verify247-phone) | $12 pack, Membership | 59.2 | 88 | $5.00 per 1,000 numbers | 2026-10-29 |
+| 4 | [Abstract API](https://datacircle.dev/validate-phone-apis/abstract-api/19-monthly-starter-5000-requests-month) | $19 monthly, Starter, 5,000 requests / month | 55.9 | 86 | $3.80 per 1,000 numbers | 2026-11-19 |
+| 5 | [Foxentry](https://datacircle.dev/validate-phone-apis/foxentry/top-up-pay-as-you-go-post-phone-validate-validate-phone-number-extended) | top-up, Pay as you go | 55 | 93 | $26.00 per 1,000 numbers | 2026-11-03 |
+| 6 | [HLR Lookups](https://datacircle.dev/validate-phone-apis/hlr-lookups/top-up-1-1m-post-hlr-lookup) | top-up, 1 - 1M | 53.5 | 79 | $11.25 per 1,000 numbers | 2026-11-19 |
+| 7 | [Verify550](https://datacircle.dev/validate-phone-apis/verify550/190-pack-100000-credits-get-api-singlephone) | $190 pack, 100,000 Credits | 51.3 | 90 | $19.00 per 1,000 numbers | 2026-11-19 |
+| 8 | [Wavix](https://datacircle.dev/validate-phone-apis/wavix/250-monthly-flex-pro-get-v1-validation) | $250 monthly, Flex Pro | 51.2 | 93 | $7.00 per 1,000 numbers | 2026-11-19 |
+| 9 | [RealPhoneValidation](https://datacircle.dev/validate-phone-apis/realphonevalidation/top-up-from-25) | top-up from $25 | 51.2 | 90 | $60.00 per 1,000 numbers | 2026-11-23 |
+| 10 | [seven.io](https://datacircle.dev/validate-phone-apis/seven-io/top-up-prepaid-balance-get-api-lookup-hlr) | top-up, Prepaid balance | 50.5 | 79 | $11.25 per 1,000 numbers | 2026-11-19 |
+| 11 | [Zadarma](https://datacircle.dev/validate-phone-apis/zadarma/top-up) | top-up | 49.5 | 79 | $7.00 per 1,000 numbers | 2026-11-19 |
+| 12 | [TPSClear](https://datacircle.dev/validate-phone-apis/tpsclear/1-pack) | £1 (about $1) pack | 49.4 | 100 | $13.34 per 1,000 numbers | 2026-11-19 |
+| 13 | [NeuralVerge](https://datacircle.dev/validate-phone-apis/neuralverge/50-monthly) | $50 monthly | 49.2 | 89 | $100.00 per 1,000 numbers | 2026-11-19 |
+| 14 | [HLR Lookup](https://datacircle.dev/validate-phone-apis/hlr-lookup/370-pack-100000-lookups-post-apiv2-hlr) | £370 (about $493) pack, 100,000 lookups | 48.8 | 58 | $4.93 per 1,000 numbers | 2026-11-19 |
+| 15 | [Postio](https://datacircle.dev/validate-phone-apis/postio/top-up-from-10) | top-up from £10 (about $13) | 48.1 | 57 | $13.34 per 1,000 numbers | 2026-11-19 |
+| 16 | [Data8](https://datacircle.dev/validate-phone-apis/data8/60-pack) | £60 (about $80) pack, 1,000 credits | 47 | 89 | $80.01 per 1,000 numbers | 2026-11-19 |
+| 17 | [CallerAPI](https://datacircle.dev/validate-phone-apis/callerapi/25-monthly-basic-get-api-network-lookup-phone) | $25 monthly, Basic | 46.9 | 66 | $5.00 per 1,000 numbers | 2026-11-19 |
 | 18 | [EasySendSMS](https://datacircle.dev/validate-phone-apis/easysendsms/top-up-prepaid-credits-post-v1-rest-hlr-query) | top-up, Prepaid credits | 46.1 | 93 |  | 2026-11-18 |
 | 19 | [Singula](https://datacircle.dev/validate-phone-apis/singula/top-up-from-mx-200-top-up-post-app-phone-lookup) | top-up from MX$200 (about $11) | 42.2 | 57 | $65.28 per 1,000 numbers | 2026-11-27 |
-| 20 | [FraudNova](https://datacircle.dev/validate-phone-apis/fraudnova/40-pack-starter-get-api-v1-check-phone) | $40 pack, Starter | 41.4 | 57 | $8.00 per 1,000 numbers | 2026-11-25 |
-| 21 | [Dexatel](https://datacircle.dev/validate-phone-apis/dexatel/pay-as-you-go-up-to-500k-lookups) | pay as you go, Up to 500K lookups | 41.2 | 53 | $6.00 per 1,000 numbers | 2026-10-29 |
-| 22 | [Loqate](https://datacircle.dev/validate-phone-apis/loqate/100-pack) | $100 pack | 38.9 | 57 | $50.00 per 1,000 numbers | 2026-11-19 |
-| 23 | [Addressfinder](https://datacircle.dev/validate-phone-apis/addressfinder/nz-55-monthly) | NZ$55 (about $31) monthly | 36.4 | 57 | $62.30 per 1,000 numbers | 2026-11-19 |
-| 24 | [Lead Identity Check](https://datacircle.dev/validate-phone-apis/lead-identity-check/pay-as-you-go) | pay as you go | 39.1 | 35 | $1.50 per 1,000 numbers | 2026-11-17 |
-| 25 | [Number Portability Lookup](https://datacircle.dev/validate-phone-apis/number-portability-lookup/top-up) | top-up | 33.9 | 45 | $2.50 per 1,000 numbers | 2026-11-14 |
-| 26 | [Mocean](https://datacircle.dev/validate-phone-apis/mocean/top-up) | top-up | 28.6 | 31 | $3.94 per 1,000 numbers | 2026-11-19 |
-| 27 | [QuietPass](https://datacircle.dev/validate-phone-apis/quietpass/5-pack-5-top-up-post-v1-phone-lookup-run-a-lookup-without-a-separate-quote-full) | $5 pack, $5 top-up | 24.1 | 24 | $50.00 per 1,000 numbers | 2026-11-22 |
+| 20 | [FraudNova](https://datacircle.dev/validate-phone-apis/fraudnova/40-pack-starter-get-api-v1-check-phone) | $40 pack, Starter | 41.2 | 57 | $8.00 per 1,000 numbers | 2026-11-25 |
+| 21 | [Dexatel](https://datacircle.dev/validate-phone-apis/dexatel/pay-as-you-go-up-to-500k-lookups) | pay as you go, Up to 500K lookups | 40.8 | 53 | $6.00 per 1,000 numbers | 2026-10-29 |
+| 22 | [Loqate](https://datacircle.dev/validate-phone-apis/loqate/100-pack) | $100 pack | 38.8 | 57 | $50.00 per 1,000 numbers | 2026-11-19 |
+| 23 | [Addressfinder](https://datacircle.dev/validate-phone-apis/addressfinder/nz-55-monthly) | NZ$55 (about $31) monthly | 36.3 | 57 | $62.30 per 1,000 numbers | 2026-11-19 |
+| 24 | [Lead Identity Check](https://datacircle.dev/validate-phone-apis/lead-identity-check/pay-as-you-go) | pay as you go | 38.7 | 35 | $1.50 per 1,000 numbers | 2026-11-17 |
+| 25 | [Number Portability Lookup](https://datacircle.dev/validate-phone-apis/number-portability-lookup/top-up) | top-up | 33.6 | 45 | $2.50 per 1,000 numbers | 2026-11-14 |
+| 26 | [Mocean](https://datacircle.dev/validate-phone-apis/mocean/top-up) | top-up | 28.3 | 31 | $3.94 per 1,000 numbers | 2026-11-19 |
+| 27 | [QuietPass](https://datacircle.dev/validate-phone-apis/quietpass/5-pack-5-top-up-post-v1-phone-lookup-run-a-lookup-without-a-separate-quote-full) | $5 pack, $5 top-up | 23.9 | 24 | $50.00 per 1,000 numbers | 2026-11-22 |
 | 28 | [LabsMobile](https://datacircle.dev/validate-phone-apis/labsmobile/top-up-from-9) | top-up from €9 | 16.3 | 19 |  | 2026-11-19 |
 | 29 | [AgentPhone](https://datacircle.dev/validate-phone-apis/agentphone/top-up) | top-up | 0 | 0 | $9.00 per 1,000 numbers | 2026-11-06 |
 | 30 | [Antideo](https://datacircle.dev/validate-phone-apis/antideo/5-monthly-50-requests-hour-get-phone-phone-number) | $5 monthly, 50 requests/hour | 0 | 0 | $0.14 per 1,000 numbers when you call at the rate limit all month | 2026-10-29 |
@@ -49,7 +49,7 @@ Every plan below is on our ranking page, [Phone validation API: best providers i
 | 39 | [ContactLint](https://datacircle.dev/validate-phone-apis/contactlint/9-pack) | $9 pack | 0 | 0 | $1.80 per 1,000 numbers | 2026-10-27 |
 | 40 | [DaData](https://datacircle.dev/validate-phone-apis/dadata/top-up) | top-up | 0 | 0 | $2.39 per 1,000 numbers | 2026-11-03 |
 | 41 | [Databar](https://datacircle.dev/validate-phone-apis/databar/99-monthly) | $99 monthly | 0 | 0 | $29.70 per 1,000 numbers | 2026-11-08 |
-| 42 | [Didit](https://datacircle.dev/validate-phone-apis/didit/top-up-from-50) | top-up from $50 | 0 | 0 |  | 2026-10-26 |
+| 42 | [Didit](https://datacircle.dev/validate-phone-apis/didit/top-up-from-50) | top-up from $50 | 0 | 0 | $40.00 per 1,000 numbers | 2026-10-26 |
 | 43 | [DomScan](https://datacircle.dev/validate-phone-apis/domscan/6-monthly-starter-post-v1-phone-validate) | $6 monthly, Starter | 0 | 0 | $0.24 per 1,000 numbers | 2026-11-06 |
 | 44 | [Dymo API](https://datacircle.dev/validate-phone-apis/dymo-api/14-99-monthly-standard-500-credits-post-private-secure-verify-phone-validation) | $14.99 monthly, Standard, 500 credits | 0 | 0 | $3.00 per 1,000 numbers | 2026-11-14 |
 | 45 | [Geoscape](https://datacircle.dev/validate-phone-apis/geoscape/a-100-monthly) | A$100 (about $70) monthly | 0 | 0 | $13.92 per 1,000 numbers | 2026-11-17 |
@@ -58,7 +58,7 @@ Every plan below is on our ranking page, [Phone validation API: best providers i
 | 48 | [IsValid](https://datacircle.dev/validate-phone-apis/isvalid/9-monthly) | €9 monthly | 0 | 0 | $0.034 per 1,000 numbers | 2026-11-06 |
 | 49 | [Kiprio](https://datacircle.dev/validate-phone-apis/kiprio/9-monthly) | $9 monthly | 0 | 0 | $0.03 per 1,000 numbers | 2026-11-03 |
 | 50 | [LeadFuze](https://datacircle.dev/validate-phone-apis/leadfuze/250-monthly-starter-post-phone-validation-validate) | $250 monthly, Starter | 0 | 0 |  | 2026-11-03 |
-| 51 | [Linq](https://datacircle.dev/validate-phone-apis/linq/260-monthly-pro-post-v3-capability-check-imessage) | $260 monthly, Pro | 0 | 0 |  | 2026-11-11 |
+| 51 | [Linq](https://datacircle.dev/validate-phone-apis/linq/260-monthly-pro-post-v3-capability-check-imessage) | $260 monthly, Pro | 0 | 0 | $0.00 per 1,000 numbers | 2026-11-11 |
 | 52 | [Lookify](https://datacircle.dev/validate-phone-apis/lookify/199-monthly) | $199 monthly | 0 | 0 | $49.75 per 1,000 numbers | 2026-11-12 |
 | 53 | [Neutrino API](https://datacircle.dev/validate-phone-apis/neutrino-api/pay-as-you-go-on-demand) | pay as you go, On-Demand | 0 | 0 | $0.08 per 1,000 numbers | 2026-10-23 |
 | 54 | [NumberVerifyAPI](https://datacircle.dev/validate-phone-apis/numberverifyapi/9-99-pack) | $9.99 pack | 0 | 0 | $2.00 per 1,000 numbers | 2026-11-14 |

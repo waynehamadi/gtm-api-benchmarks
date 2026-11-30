@@ -1,8 +1,8 @@
 # App Store review API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
-EveryInfra ranks first in our benchmark, with an Overall score of 79.5 out of 100. EveryInfra scores 65 out of 100 for accuracy. EveryInfra's plan "$10 pack" costs $0.0028 per 1,000 reviews. We rank 19 providers. We last tested them on 2026-11-26.
+EveryInfra ranks first in our benchmark, with an Overall score of 79.5 out of 100. EveryInfra scores 65 out of 100 for accuracy. EveryInfra's plan "$10 pack" costs $0.0028 per 1,000 reviews. We rank 19 providers. We last tested them on 2026-11-29.
 
 Every plan below is on our ranking page, [App Store review API: best providers in 2026](https://datacircle.dev/best-app-store-review-api).
 
@@ -13,7 +13,7 @@ Every plan below is on our ranking page, [App Store review API: best providers i
 | 3 | [AppGoat](https://datacircle.dev/app-store-review-apis/appgoat/147-monthly) | $147 monthly | 66.4 | 65 | $0.02 per 1,000 reviews | 2026-11-24 |
 | 4 | [Zapi](https://datacircle.dev/app-store-review-apis/zapi/rp129000-monthly) | Rp129,000 (about $7) monthly | 66.3 | 79 | $0.00072 per 1,000 reviews | 2026-11-07 |
 | 5 | [ScraperCompany](https://datacircle.dev/app-store-review-apis/scrapercompany/399-monthly) | $299 monthly | 63.1 | 63 | $0.06 per 1,000 reviews | 2026-11-16 |
-| 6 | [ASORadar](https://datacircle.dev/app-store-review-apis/asoradar/top-up-developer) | top-up, Developer | 57.9 | 57 | $0.001 per 1,000 reviews | 2026-11-26 |
+| 6 | [ASORadar](https://datacircle.dev/app-store-review-apis/asoradar/top-up-developer) | top-up, Developer | 57.9 | 57 | $0.001 per 1,000 reviews | 2026-11-29 |
 | 7 | [SandBase](https://datacircle.dev/app-store-review-apis/sandbase/top-up) | top-up | 57.8 | 65 | $0.006 per 1,000 reviews | 2026-11-24 |
 | 8 | [AppSigma](https://datacircle.dev/app-store-review-apis/appsigma/49-99-monthly) | $49.99 monthly | 51.5 | 71 | $0.20 per 1,000 reviews | 2026-10-30 |
 | 9 | [Sonar](https://datacircle.dev/app-store-review-apis/sonar/29-monthly) | $29 monthly | 48.3 | 50 | $0.019 per 1,000 reviews when you use all 1,000 calls a day, each returning 50 reviews | 2026-10-30 |

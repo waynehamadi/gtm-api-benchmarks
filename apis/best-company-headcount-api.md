@@ -1,6 +1,6 @@
 # Company headcount API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 86.9 out of 100. Scrappa scores 95 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 companies. We rank 20 providers. We last tested them on 2026-11-24.
 
@@ -25,7 +25,7 @@ Every plan below is on our ranking page, [Company headcount API: best providers 
 | 15 | [HarvestAPI](https://datacircle.dev/company-headcount-apis/harvestapi/20-pack-starter-get-linkedin-account-insights) | $20 pack, Starter | 56.5 | 98 | $100.00 per 1,000 companies | 2026-10-27 |
 | 16 | [Datamagnet](https://datacircle.dev/company-headcount-apis/datamagnet/199-monthly-scale-post-company-company-profile) | $199 monthly, Scale | 54.5 | 80 | $7.96 per 1,000 companies | 2026-11-05 |
 | 17 | [The Swarm](https://datacircle.dev/company-headcount-apis/the-swarm/500-monthly) | $500 monthly | 53.7 | 45 | $10.00 per 1,000 companies | 2026-10-20 |
-| 18 | [ZenRows](https://datacircle.dev/company-headcount-apis/zenrows/top-up-from-5) | top-up from $5 | 48.2 | 40 |  | 2026-10-27 |
+| 18 | [ZenRows](https://datacircle.dev/company-headcount-apis/zenrows/top-up-from-5) | top-up from $5 | 48.2 | 40 | $0.50 per 1,000 companies | 2026-10-27 |
 | 19 | [Anysite](https://datacircle.dev/company-headcount-apis/anysite/49-monthly) | $49 monthly | 0 | 0 | $3.27 per 1,000 companies | 2026-10-25 |
 | 20 | [Fokals](https://datacircle.dev/company-headcount-apis/fokals/pay-as-you-go-past-10000-companies-a-month) | pay as you go, Past 10,000 companies a month | 0 | 0 | $20.00 per 1,000 companies | 2026-11-15 |
 

@@ -1,31 +1,31 @@
 # Bluesky post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
-ProLevelMax ranks first in our benchmark, with an Overall score of 75.5 out of 100. ProLevelMax scores 61 out of 100 for accuracy. ProLevelMax's plan "top-up" costs $0.003 per 1,000 posts. We rank 19 providers. We last tested them on 2026-11-27.
+ProLevelMax ranks first in our benchmark, with an Overall score of 75.7 out of 100. ProLevelMax scores 61 out of 100 for accuracy. ProLevelMax's plan "top-up" costs $0.003 per 1,000 posts. We rank 19 providers. We last tested them on 2026-11-27.
 
 Every plan below is on our ranking page, [Bluesky post API: best providers in 2026](https://datacircle.dev/best-bluesky-post-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ProLevelMax](https://datacircle.dev/bluesky-post-apis/prolevelmax/top-up) | top-up | 75.5 | 61 | $0.003 per 1,000 posts | 2026-11-18 |
+| 1 | [ProLevelMax](https://datacircle.dev/bluesky-post-apis/prolevelmax/top-up) | top-up | 75.7 | 61 | $0.003 per 1,000 posts | 2026-11-18 |
 | 2 | [Bluesky](https://datacircle.dev/bluesky-post-apis/bluesky/free) | free | 75.1 | 63 | $0.00 per 1,000 posts | 2026-11-03 |
-| 3 | [Crawlora](https://datacircle.dev/bluesky-post-apis/crawlora/79-monthly) | $79 monthly | 72 | 60 | $0.004 per 1,000 posts | 2026-11-04 |
+| 3 | [Crawlora](https://datacircle.dev/bluesky-post-apis/crawlora/29-monthly) | $29 monthly | 72.2 | 60 | $0.0058 per 1,000 posts | 2026-11-04 |
 | 4 | [CarryFeed](https://datacircle.dev/bluesky-post-apis/carryfeed/free) | free | 71.5 | 47 | $0.00 per 1,000 posts | 2026-11-10 |
-| 5 | [EveryInfra](https://datacircle.dev/bluesky-post-apis/everyinfra/10-pack) | $10 pack | 70.6 | 58 | $0.0069 per 1,000 posts | 2026-11-16 |
-| 6 | [ScrapeAtlas](https://datacircle.dev/bluesky-post-apis/scrapeatlas/249-pack) | $249 pack | 68.9 | 73 | $0.013 per 1,000 posts | 2026-11-03 |
-| 7 | [LurkAPI](https://datacircle.dev/bluesky-post-apis/lurkapi/59-pack) | $295 pack | 59.5 | 70 | $0.012 per 1,000 posts | 2026-11-27 |
+| 5 | [EveryInfra](https://datacircle.dev/bluesky-post-apis/everyinfra/10-pack) | $10 pack | 71 | 58 | $0.0069 per 1,000 posts | 2026-11-16 |
+| 6 | [ScrapeAtlas](https://datacircle.dev/bluesky-post-apis/scrapeatlas/249-pack) | $249 pack | 69.8 | 73 | $0.013 per 1,000 posts | 2026-11-03 |
+| 7 | [LurkAPI](https://datacircle.dev/bluesky-post-apis/lurkapi/59-pack) | $295 pack | 59.9 | 70 | $0.012 per 1,000 posts | 2026-11-27 |
 | 8 | [Zapi](https://datacircle.dev/bluesky-post-apis/zapi/rp129000-monthly) | Rp129,000 (about $7) monthly | 59.3 | 60 | $0.0018 per 1,000 posts | 2026-11-10 |
-| 9 | [ScrapingIsNotACrime](https://datacircle.dev/bluesky-post-apis/scrapingisnotacrime/199-pack) | $199 pack | 55.7 | 46 | $0.017 per 1,000 posts | 2026-10-31 |
+| 9 | [ScrapingIsNotACrime](https://datacircle.dev/bluesky-post-apis/scrapingisnotacrime/199-pack) | $199 pack | 56.8 | 46 | $0.017 per 1,000 posts | 2026-10-31 |
 | 10 | [API Direct](https://datacircle.dev/bluesky-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-bluesky-user-posts-bluesky-user-posts) | pay as you go, Pay per request | 53.7 | 69 | $0.06 per 1,000 posts | 2026-10-31 |
-| 11 | [AxioAPI](https://datacircle.dev/bluesky-post-apis/axioapi/5-monthly) | $5 monthly | 53.3 | 37 | $0.0071 per 1,000 posts | 2026-11-17 |
-| 12 | [ScrapingDaddy](https://datacircle.dev/bluesky-post-apis/scrapingdaddy/90-monthly) | $90 monthly | 52.6 | 74 | $0.03 per 1,000 posts | 2026-11-14 |
-| 13 | [Upscrape](https://datacircle.dev/bluesky-post-apis/upscrape/499-pack) | $499 pack | 48.1 | 53 | $0.037 per 1,000 posts | 2026-11-03 |
+| 11 | [AxioAPI](https://datacircle.dev/bluesky-post-apis/axioapi/5-monthly) | $5 monthly | 53.5 | 37 | $0.0071 per 1,000 posts | 2026-11-17 |
+| 12 | [ScrapingDaddy](https://datacircle.dev/bluesky-post-apis/scrapingdaddy/90-monthly) | $90 monthly | 52.8 | 74 | $0.03 per 1,000 posts | 2026-11-14 |
+| 13 | [Upscrape](https://datacircle.dev/bluesky-post-apis/upscrape/499-pack) | $499 pack | 49 | 53 | $0.037 per 1,000 posts | 2026-11-03 |
 | 14 | [FetchGoblin](https://datacircle.dev/bluesky-post-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 44 | 70 |  | 2026-11-10 |
 | 15 | [SocQ](https://datacircle.dev/bluesky-post-apis/socq/top-up-from-5) | top-up from $5 | 43.6 | 72 |  | 2026-11-16 |
 | 16 | [ScrapeCreators](https://datacircle.dev/bluesky-post-apis/scrapecreators/47-pack) | $47 pack | 43.5 | 70 |  | 2026-11-03 |
 | 17 | [TrueScrape](https://datacircle.dev/bluesky-post-apis/truescrape/25-pack) | $25 pack | 42.5 | 47 |  | 2026-11-10 |
-| 18 | [Bright Data](https://datacircle.dev/bluesky-post-apis/bright-data/top-up) | top-up | 37.2 | 60 | $1.50 per 1,000 posts | 2026-10-31 |
+| 18 | [Bright Data](https://datacircle.dev/bluesky-post-apis/bright-data/top-up) | top-up | 37 | 60 | $1.50 per 1,000 posts | 2026-10-31 |
 | 19 | [Atproto MCP](https://datacircle.dev/bluesky-post-apis/atproto-mcp/free) | free | 63.2 | 36 | $0.00 per 1,000 posts | 2026-11-10 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.

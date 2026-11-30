@@ -1,6 +1,6 @@
 # IP company lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 IPLogs ranks first in our benchmark, with an Overall score of 97.3 out of 100. IPLogs scores 99 out of 100 for accuracy. IPLogs's plan "free" costs $0.00 per 1,000 IP addresses. We rank 92 providers. We last tested them on 2026-11-24.
 
@@ -37,7 +37,7 @@ Every plan below is on our ranking page, [IP company lookup API: best providers 
 | 27 | [IPGuardian](https://datacircle.dev/ip-company-lookup-apis/ipguardian/free) | free | 72.7 | 50 | $0.00 per 1,000 IP addresses | 2026-11-08 |
 | 28 | [KeyCDN](https://datacircle.dev/ip-company-lookup-apis/keycdn/free) | free | 72.7 | 50 | $0.00 per 1,000 IP addresses | 2026-11-08 |
 | 29 | [Country.is](https://datacircle.dev/ip-company-lookup-apis/country-is/free-get-ip) | free | 72.5 | 50 | $0.00 per 1,000 IP addresses | 2026-11-08 |
-| 30 | [IPScanner](https://datacircle.dev/ip-company-lookup-apis/ipscanner/5-pack-pay-as-you-go-5-get-asn-ip) | $5 pack, Pay as you go $5 | 72.1 | 50 |  | 2026-11-11 |
+| 30 | [IPScanner](https://datacircle.dev/ip-company-lookup-apis/ipscanner/5-pack-pay-as-you-go-5-get-asn-ip) | $5 pack, Pay as you go $5 | 72.1 | 50 | $0.00 per 1,000 IP addresses | 2026-11-11 |
 | 31 | [VPNDetection](https://datacircle.dev/ip-company-lookup-apis/vpndetection/19-monthly-starter-get-ip) | $19 monthly, Starter | 71.2 | 100 | $0.076 per 1,000 IP addresses | 2026-11-24 |
 | 32 | [ipdata](https://datacircle.dev/ip-company-lookup-apis/ipdata/50-monthly-startup-get-ip-asn) | $50 monthly, Startup | 71.2 | 94 | $0.033 per 1,000 IP addresses | 2026-11-05 |
 | 33 | [Pushbuild](https://datacircle.dev/ip-company-lookup-apis/pushbuild/top-up) | top-up | 69.9 | 100 | $0.32 per 1,000 IP addresses | 2026-11-05 |
@@ -55,7 +55,7 @@ Every plan below is on our ranking page, [IP company lookup API: best providers 
 | 45 | [Tanod](https://datacircle.dev/ip-company-lookup-apis/tanod/1-pack) | $1 pack | 60.2 | 85 | $1.00 per 1,000 IP addresses | 2026-11-15 |
 | 46 | [apiip](https://datacircle.dev/ip-company-lookup-apis/apiip/49-99-monthly-professional-get-api-check-standard-ip-lookup) | €49.99 monthly, Professional | 60.2 | 70 | $0.056 per 1,000 IP addresses | 2026-11-14 |
 | 47 | [Netlas](https://datacircle.dev/ip-company-lookup-apis/netlas/249-monthly) | $249 monthly | 59.9 | 95 | $0.83 per 1,000 IP addresses | 2026-11-05 |
-| 48 | [IPinfo](https://datacircle.dev/ip-company-lookup-apis/ipinfo/31-monthly-ipinfo-core-get-lite-ip) | $31 monthly, IPinfo Core | 58.9 | 74 |  | 2026-11-08 |
+| 48 | [IPinfo](https://datacircle.dev/ip-company-lookup-apis/ipinfo/31-monthly-ipinfo-core-get-lite-ip) | $31 monthly, IPinfo Core | 58.9 | 74 | $0.21 per 1,000 IP addresses | 2026-11-08 |
 | 49 | [IPWho.org](https://datacircle.dev/ip-company-lookup-apis/ipwho-org/14-monthly-startup-get-ip-ip) | $14 monthly, Startup | 58.7 | 53 | $0.0019 per 1,000 IP addresses | 2026-11-08 |
 | 50 | [Veille](https://datacircle.dev/ip-company-lookup-apis/veille/99-monthly) | €99 monthly | 58.6 | 99 | $0.45 per 1,000 IP addresses | 2026-11-17 |
 | 51 | [HackerTarget](https://datacircle.dev/ip-company-lookup-apis/hackertarget/250-pack) | $250 pack | 58.6 | 98 | $2.50 per 1,000 IP addresses | 2026-11-05 |

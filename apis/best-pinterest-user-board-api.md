@@ -1,16 +1,16 @@
 # Pinterest user board API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
-ScrapeAtlas ranks first in our benchmark, with an Overall score of 86.7 out of 100. ScrapeAtlas scores 93 out of 100 for accuracy. ScrapeAtlas's plan "$249 pack" costs $0.031 per 1,000 boards. We rank 7 providers. We last tested them on 2026-11-23.
+ScrapeAtlas ranks first in our benchmark, with an Overall score of 86.9 out of 100. ScrapeAtlas scores 93 out of 100 for accuracy. ScrapeAtlas's plan "$249 pack" costs $0.031 per 1,000 boards. We rank 7 providers. We last tested them on 2026-11-23.
 
 Every plan below is on our ranking page, [Pinterest user board API: best providers in 2026](https://datacircle.dev/best-pinterest-user-board-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ScrapeAtlas](https://datacircle.dev/pinterest-user-board-apis/scrapeatlas/249-pack) | $249 pack | 86.7 | 93 | $0.031 per 1,000 boards | 2026-11-16 |
-| 2 | [ScrapeCreators](https://datacircle.dev/pinterest-user-board-apis/scrapecreators/497-pack) | $497 pack | 65.5 | 97 | $0.11 per 1,000 boards | 2026-10-31 |
-| 3 | [FetchGoblin](https://datacircle.dev/pinterest-user-board-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 63.8 | 97 | $0.16 per 1,000 boards | 2026-11-09 |
+| 1 | [ScrapeAtlas](https://datacircle.dev/pinterest-user-board-apis/scrapeatlas/249-pack) | $249 pack | 86.9 | 93 | $0.031 per 1,000 boards | 2026-11-16 |
+| 2 | [ScrapeCreators](https://datacircle.dev/pinterest-user-board-apis/scrapecreators/497-pack) | $497 pack | 65.6 | 97 | $0.11 per 1,000 boards | 2026-10-31 |
+| 3 | [FetchGoblin](https://datacircle.dev/pinterest-user-board-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 63.7 | 97 | $0.16 per 1,000 boards | 2026-11-09 |
 | 4 | [Social Fetch](https://datacircle.dev/pinterest-user-board-apis/social-fetch/29-monthly) | $29 monthly | 49 | 60 | $0.18 per 1,000 boards | 2026-11-09 |
 | 5 | [InsightSocial](https://datacircle.dev/pinterest-user-board-apis/insightsocial/2-pack) | $2 pack | 38.4 | 49 |  | 2026-11-23 |
 | 6 | [Scrappa](https://datacircle.dev/pinterest-user-board-apis/scrappa/500-pack) | $500 pack | 70.6 | 28 | $0.0046 per 1,000 boards | 2026-11-09 |

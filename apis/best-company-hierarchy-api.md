@@ -1,6 +1,6 @@
 # Company hierarchy API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 DiscoLike ranks first in our benchmark, with an Overall score of 63.4 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 14 providers. We last tested them on 2026-11-17.
 
@@ -9,7 +9,7 @@ Every plan below is on our ranking page, [Company hierarchy API: best providers 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [DiscoLike](https://datacircle.dev/company-hierarchy-apis/discolike/99-monthly) | $99 monthly | 63.4 | 100 | $3.50 per 1,000 companies | 2026-11-15 |
-| 2 | [Bigdata.com](https://datacircle.dev/company-hierarchy-apis/bigdata-com/50-monthly) | $50 monthly | 55.5 | 67 |  | 2026-11-15 |
+| 2 | [Bigdata.com](https://datacircle.dev/company-hierarchy-apis/bigdata-com/50-monthly) | $50 monthly | 55.5 | 67 | $5.50 per 1,000 companies | 2026-11-15 |
 | 3 | [Magellan Data](https://datacircle.dev/company-hierarchy-apis/magellan-data/375-pack-25000-credits-post-v1-corporate-families) | $375 pack, 25,000 credits | 50.3 | 83 | $300.00 per 1,000 companies | 2026-11-15 |
 | 4 | [SEC API](https://datacircle.dev/company-hierarchy-apis/sec-api/239-monthly) | $239 monthly | 27.9 | 14 |  | 2026-11-15 |
 | 5 | [Charity Commission](https://datacircle.dev/company-hierarchy-apis/charity-commission/free-register-of-charities-get-linkedcharities-registerednumber-suffix) | free, Register of Charities | 90.9 | 100 | $0.00 per 1,000 companies | 2026-11-09 |

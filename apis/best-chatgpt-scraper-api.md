@@ -1,6 +1,6 @@
 # ChatGPT scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 75.1 out of 100. Scrappa scores 51 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 answers. We rank 21 providers. We last tested them on 2026-11-24.
 
@@ -16,17 +16,17 @@ Every plan below is on our ranking page, [ChatGPT scraper API: best providers in
 | 6 | [cloro](https://datacircle.dev/chatgpt-scraper-apis/cloro/100-monthly-hobby-post-v1-async-task-create-async-task-chatgpt) | $100 monthly, Hobby | 46.1 | 48 | $2.00 per 1,000 answers | 2026-11-08 |
 | 7 | [Rankshift](https://datacircle.dev/chatgpt-scraper-apis/rankshift/77-monthly) | €77 monthly | 45.7 | 45 | $18.24 per 1,000 answers | 2026-11-16 |
 | 8 | [ScrapeLLM](https://datacircle.dev/chatgpt-scraper-apis/scrapellm/499-monthly) | $499 monthly | 40.6 | 29 | $1.50 per 1,000 answers | 2026-11-08 |
-| 9 | [Seomator](https://datacircle.dev/chatgpt-scraper-apis/seomator/49-monthly-starter-get-v1-projects-id-answers-answerid) | $49 monthly, Starter | 36.6 | 49 |  | 2026-11-22 |
+| 9 | [Seomator](https://datacircle.dev/chatgpt-scraper-apis/seomator/49-monthly-starter-get-v1-projects-id-answers-answerid) | $49 monthly, Starter | 36.6 | 49 | $1,225.00 per 1,000 answers | 2026-11-22 |
 | 10 | [AI Peekaboo](https://datacircle.dev/chatgpt-scraper-apis/ai-peekaboo/30-monthly-the-only-plan-1-brand-40-prompts-3-ai-models-every-2-days-get-brands-brandid-prompts-promptid) | $30 monthly, The Only Plan (1 brand, 40 prompts, 3 AI models, every 2 days) | 48.3 | 21 | $3.33 per 1,000 answers | 2026-11-24 |
-| 11 | [Novada](https://datacircle.dev/chatgpt-scraper-apis/novada/20-monthly) | $20 monthly | 39.4 | 23 |  | 2026-11-08 |
+| 11 | [Novada](https://datacircle.dev/chatgpt-scraper-apis/novada/20-monthly) | $20 monthly | 39.4 | 23 | $1.60 per 1,000 answers | 2026-11-08 |
 | 12 | [Nimble](https://datacircle.dev/chatgpt-scraper-apis/nimble/pay-as-you-go-post-v2-extract-templates-run) | pay as you go | 31.3 | 28 | $3.00 per 1,000 answers | 2026-11-08 |
 | 13 | [MentionsAPI](https://datacircle.dev/chatgpt-scraper-apis/mentionsapi/3-pack) | $3 pack | 31.1 | 21 | $105.00 per 1,000 answers | 2026-11-08 |
 | 14 | [Otterly.ai](https://datacircle.dev/chatgpt-scraper-apis/otterly-ai/189-monthly) | $189 monthly | 28.8 | 20 | $94.50 per 1,000 answers | 2026-10-30 |
 | 15 | [OpenWeb Ninja](https://datacircle.dev/chatgpt-scraper-apis/openweb-ninja/150-monthly-mega-post-chat) | $150 monthly, Mega | 27.6 | 21 | $2.00 per 1,000 answers | 2026-11-24 |
 | 16 | [AdsCrawl](https://datacircle.dev/chatgpt-scraper-apis/adscrawl/9-monthly) | $9 monthly | 25.9 | 24 |  | 2026-11-24 |
-| 17 | [AIclicks](https://datacircle.dev/chatgpt-scraper-apis/aiclicks/189-monthly-pro-get-api-v1-answers) | $189 monthly, Pro | 25.5 | 22 |  | 2026-11-08 |
-| 18 | [Omnia](https://datacircle.dev/chatgpt-scraper-apis/omnia/79-monthly-growth-25-prompts-get-api-v1-ai-answers-ai-answer) | €79 monthly, Growth (25 prompts) | 23.7 | 19 |  | 2026-10-30 |
-| 19 | [Sellm](https://datacircle.dev/chatgpt-scraper-apis/sellm/89-monthly-essential-post-async-analysis) | $89 monthly, Essential | 18.6 | 17 |  | 2026-11-08 |
+| 17 | [AIclicks](https://datacircle.dev/chatgpt-scraper-apis/aiclicks/189-monthly-pro-get-api-v1-answers) | $189 monthly, Pro | 25.5 | 22 | $1,260.00 per 1,000 answers | 2026-11-08 |
+| 18 | [Omnia](https://datacircle.dev/chatgpt-scraper-apis/omnia/79-monthly-growth-25-prompts-get-api-v1-ai-answers-ai-answer) | €79 monthly, Growth (25 prompts) | 23.7 | 19 | $3,555.90 per 1,000 answers | 2026-10-30 |
+| 19 | [Sellm](https://datacircle.dev/chatgpt-scraper-apis/sellm/89-monthly-essential-post-async-analysis) | $89 monthly, Essential | 18.6 | 17 | $445.00 per 1,000 answers | 2026-11-08 |
 | 20 | [ScrapeUnblocker](https://datacircle.dev/chatgpt-scraper-apis/scrapeunblocker/29-monthly) | €29 monthly | 55.2 | 13 | $0.96 per 1,000 answers | 2026-11-08 |
 | 21 | [SEMPITE](https://datacircle.dev/chatgpt-scraper-apis/sempite/29-monthly) | $29 monthly | 29.4 | 10 | $116.00 per 1,000 answers | 2026-11-08 |
 

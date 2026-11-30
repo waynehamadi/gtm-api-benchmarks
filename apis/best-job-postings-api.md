@@ -1,6 +1,6 @@
 # Job postings API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,594 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
 
 Rezifi ranks first in our benchmark, with an Overall score of 92.7 out of 100. Rezifi scores 87 out of 100 for accuracy. Rezifi's plan "free" costs $0.00 per 1,000 jobs. We rank 76 providers. We last tested them on 2026-11-28.
 
@@ -19,22 +19,22 @@ Every plan below is on our ranking page, [Job postings API: best providers in 20
 | 9 | [Dev Global Jobs](https://datacircle.dev/job-posting-apis/dev-global-jobs/free) | free | 82 | 76 | $0.00 per 1,000 jobs | 2026-11-11 |
 | 10 | [AnywhereRoles](https://datacircle.dev/job-posting-apis/anywhereroles/free) | free | 81.6 | 74 | $0.00 per 1,000 jobs | 2026-11-10 |
 | 11 | [JobDataAPI](https://datacircle.dev/job-posting-apis/jobdataapi/free) | free | 80.3 | 94 | $0.00 per 1,000 jobs | 2026-11-04 |
-| 12 | [SalesJobs.Now](https://datacircle.dev/job-posting-apis/salesjobs-now/free-get-api-v1-jobs) | free | 72.8 | 50 | $0.00 per 1,000 jobs | 2026-11-08 |
-| 13 | [Hydrafetch](https://datacircle.dev/job-posting-apis/hydrafetch/99-monthly) | $99 monthly | 72.7 | 90 | $0.05 per 1,000 jobs | 2026-11-13 |
-| 14 | [Jobo](https://datacircle.dev/job-posting-apis/jobo/299-monthly-scale-get-api-jobs) | $299 monthly, Scale | 70 | 98 | $0.30 per 1,000 jobs | 2026-11-10 |
+| 12 | [Hydrafetch](https://datacircle.dev/job-posting-apis/hydrafetch/99-monthly) | $99 monthly | 72.8 | 90 | $0.05 per 1,000 jobs | 2026-11-13 |
+| 13 | [SalesJobs.Now](https://datacircle.dev/job-posting-apis/salesjobs-now/free-get-api-v1-jobs) | free | 72.8 | 50 | $0.00 per 1,000 jobs | 2026-11-08 |
+| 14 | [Jobo](https://datacircle.dev/job-posting-apis/jobo/299-monthly-scale-get-api-jobs) | $299 monthly, Scale | 70.1 | 98 | $0.30 per 1,000 jobs | 2026-11-10 |
 | 15 | [YubHub](https://datacircle.dev/job-posting-apis/yubhub/free) | free | 69.8 | 64 | $0.00 per 1,000 jobs | 2026-11-07 |
 | 16 | [Tapline](https://datacircle.dev/job-posting-apis/tapline/499-monthly) | $499 monthly | 66.4 | 78 | $0.05 per 1,000 jobs | 2026-11-16 |
-| 17 | [Job Opportunities API](https://datacircle.dev/job-posting-apis/job-opportunities-api/299-monthly-signal-get-v1-jobs) | €299 monthly, Signal | 64.9 | 93 | $0.84 per 1,000 jobs | 2026-11-10 |
+| 17 | [Job Opportunities API](https://datacircle.dev/job-posting-apis/job-opportunities-api/299-monthly-signal-get-v1-jobs) | €299 monthly, Signal | 64.8 | 93 | $0.84 per 1,000 jobs | 2026-11-10 |
 | 18 | [ScrapeUnblocker](https://datacircle.dev/job-posting-apis/scrapeunblocker/pay-as-you-go-pay-as-you-go-post-jobs-wellfound) | pay as you go | 64.1 | 50 | $0.019 per 1,000 jobs | 2026-11-28 |
-| 19 | [JobPostingsAPI](https://datacircle.dev/job-posting-apis/jobpostingsapi/199-monthly-scale-get-v1-jobs-search) | $199 monthly, Scale | 63.3 | 73 | $0.20 per 1,000 jobs | 2026-11-15 |
+| 19 | [JobPostingsAPI](https://datacircle.dev/job-posting-apis/jobpostingsapi/199-monthly-scale-get-v1-jobs-search) | $199 monthly, Scale | 63.4 | 73 | $0.20 per 1,000 jobs | 2026-11-15 |
 | 20 | [Fantastic.jobs](https://datacircle.dev/job-posting-apis/fantastic-jobs/500-monthly-pro-250k-get-v1-active-ats) | $500 monthly, Pro-250k | 59.3 | 95 | $2.00 per 1,000 jobs | 2026-10-25 |
 | 21 | [Litescrape](https://datacircle.dev/job-posting-apis/litescrape/top-up-from-10-usage-based-get-api-indeed-search) | top-up from $10, Usage-based | 59.2 | 70 | $0.0015 per 1,000 jobs | 2026-10-27 |
 | 22 | [JobsPipe](https://datacircle.dev/job-posting-apis/jobspipe/9-80-pack-credit-pack-without-an-account-post-v1-jobs-agentic-search) | top-up from $9.80, Credit pack without an account | 58.1 | 88 | $1.96 per 1,000 jobs | 2026-10-25 |
-| 23 | [Hirebase](https://datacircle.dev/job-posting-apis/hirebase/249-monthly-growth-post-v2-jobs-search) | $249 monthly, Growth | 58.1 | 82 | $1.00 per 1,000 jobs | 2026-11-03 |
+| 23 | [Hirebase](https://datacircle.dev/job-posting-apis/hirebase/249-monthly-growth-post-v2-jobs-search) | $249 monthly, Growth | 58 | 82 | $1.00 per 1,000 jobs | 2026-11-03 |
 | 24 | [TheirStack](https://datacircle.dev/job-posting-apis/theirstack/600-monthly) | $225 monthly | 57.4 | 94 | $2.25 per 1,000 jobs | 2026-11-03 |
-| 25 | [JobDataLake](https://datacircle.dev/job-posting-apis/jobdatalake/50-pack) | $50 pack, Starter | 56.6 | 53 | $0.005 per 1,000 jobs | 2026-10-27 |
-| 26 | [RankFabrik](https://datacircle.dev/job-posting-apis/rankfabrik/62-50-monthly-artisan-get-offres) | €62.50 monthly, Artisan | 54.8 | 85 | $2.81 per 1,000 jobs | 2026-10-27 |
-| 27 | [Exende](https://datacircle.dev/job-posting-apis/exende/149-monthly-scale-get-v1-jobs-search) | €149 monthly, Scale | 54.8 | 72 | $0.56 per 1,000 jobs | 2026-11-07 |
+| 25 | [JobDataLake](https://datacircle.dev/job-posting-apis/jobdatalake/50-pack) | $50 pack, Starter | 56.6 | 53 | $0.005 per 1,000 jobs | 2026-11-19 |
+| 26 | [Exende](https://datacircle.dev/job-posting-apis/exende/149-monthly-scale-get-v1-jobs-search) | €149 monthly, Scale | 54.8 | 72 | $0.56 per 1,000 jobs | 2026-11-07 |
+| 27 | [RankFabrik](https://datacircle.dev/job-posting-apis/rankfabrik/62-50-monthly-artisan-get-offres) | €62.50 monthly, Artisan | 54.7 | 85 | $2.81 per 1,000 jobs | 2026-10-27 |
 | 28 | [Jobven](https://datacircle.dev/job-posting-apis/jobven/499-monthly) | $499 monthly | 53.9 | 94 | $3.33 per 1,000 jobs | 2026-11-13 |
 | 29 | [Fokals](https://datacircle.dev/job-posting-apis/fokals/pay-as-you-go-past-10000-companies-a-month) | pay as you go, Past 10,000 companies a month | 53.8 | 92 |  | 2026-11-16 |
 | 30 | [Bloomberry](https://datacircle.dev/job-posting-apis/bloomberry/299-monthly) | $299 monthly | 51.3 | 92 | $4.60 per 1,000 jobs | 2026-10-25 |
@@ -57,14 +57,14 @@ Every plan below is on our ranking page, [Job postings API: best providers in 20
 | 47 | [Reed](https://datacircle.dev/job-posting-apis/reed/free) | free | 58.6 | 36 | $0.00 per 1,000 jobs | 2026-10-28 |
 | 48 | [Trudvsem](https://datacircle.dev/job-posting-apis/trudvsem/free) | free | 58.5 | 36 | $0.00 per 1,000 jobs | 2026-11-08 |
 | 49 | [Arihaan](https://datacircle.dev/job-posting-apis/arihaan/top-up-from-20) | top-up from $20, Pay per job | 55.8 | 35 | $0.016 per 1,000 jobs | 2026-11-08 |
-| 50 | [LeadMagic](https://datacircle.dev/job-posting-apis/leadmagic/499-monthly-professional-post-v3-jobs-search) | $499 monthly, Professional | 54.6 | 48 | $0.05 per 1,000 jobs | 2026-10-20 |
-| 51 | [DataForSEO](https://datacircle.dev/job-posting-apis/dataforseo/top-up-from-50-pay-as-you-go-post-v3-serp-google-jobs-task-post-setting-google-jobs-tasks-standard-queue) | top-up from $50, Pay as you go | 40.2 | 36 | $0.06 per 1,000 jobs | 2026-11-04 |
+| 50 | [LeadMagic](https://datacircle.dev/job-posting-apis/leadmagic/499-monthly-professional-post-v3-jobs-search) | $499 monthly, Professional | 54.7 | 48 | $0.05 per 1,000 jobs | 2026-10-20 |
+| 51 | [DataForSEO](https://datacircle.dev/job-posting-apis/dataforseo/top-up-from-50-pay-as-you-go-post-v3-serp-google-jobs-task-post-setting-google-jobs-tasks-standard-queue) | top-up from $50, Pay as you go | 40.3 | 36 | $0.06 per 1,000 jobs | 2026-11-04 |
 | 52 | [Ujeebu](https://datacircle.dev/job-posting-apis/ujeebu/12-pack) | $12 pack | 38.7 | 33 | $0.12 per 1,000 jobs | 2026-10-28 |
-| 53 | [2s.io](https://datacircle.dev/job-posting-apis/2s-io/pay-as-you-go-x402-pay-per-call-get-api-gov-usajobs) | pay as you go, x402 pay per call | 38 | 28 | $0.05 per 1,000 jobs | 2026-11-10 |
-| 54 | [Thordata](https://datacircle.dev/job-posting-apis/thordata/500-pack-750000-credits-post-builder-glassdoor-scrape-job-postings-by-keywords) | $500 pack, 750,000 Credits | 35.2 | 40 | $0.67 per 1,000 jobs | 2026-11-04 |
+| 53 | [2s.io](https://datacircle.dev/job-posting-apis/2s-io/pay-as-you-go-x402-pay-per-call-get-api-gov-usajobs) | pay as you go, x402 pay per call | 38.1 | 28 | $0.05 per 1,000 jobs | 2026-11-10 |
+| 54 | [Thordata](https://datacircle.dev/job-posting-apis/thordata/125-pack-150000-credits-post-builder-glassdoor-scrape-job-postings-by-keywords) | $125 pack, 150,000 Credits | 35.1 | 40 | $0.83 per 1,000 jobs | 2026-11-04 |
 | 55 | [Manifold](https://datacircle.dev/job-posting-apis/manifold/49-monthly) | $49 monthly | 34.4 | 31 | $0.82 per 1,000 jobs | 2026-11-26 |
 | 56 | [upAPI](https://datacircle.dev/job-posting-apis/upapi/29-monthly-starter-post-wellfound-browse-jobs-post) | $29 monthly, Starter | 34.2 | 44 |  | 2026-11-07 |
-| 57 | [PredictLeads](https://datacircle.dev/job-posting-apis/predictleads/pay-as-you-go-10001-100000-api-calls) | pay as you go, 10,001-100,000 API Calls | 32 | 27 | $10.00 per 1,000 jobs | 2026-11-04 |
+| 57 | [PredictLeads](https://datacircle.dev/job-posting-apis/predictleads/pay-as-you-go-10001-100000-api-calls) | pay as you go, 10,001-100,000 API Calls | 31.9 | 27 | $10.00 per 1,000 jobs | 2026-11-04 |
 | 58 | [AIDevBoard](https://datacircle.dev/job-posting-apis/aidevboard/free) | free | 66.8 | 11 | $0.00 per 1,000 jobs | 2026-11-07 |
 | 59 | [Artificial Intelligence Jobs](https://datacircle.dev/job-posting-apis/artificial-intelligence-jobs/free) | free | 63 | 23 | $0.00 per 1,000 jobs | 2026-11-10 |
 | 60 | [Jobicy](https://datacircle.dev/job-posting-apis/jobicy/top-up) | top-up | 54 | 21 | $0.00 per 1,000 jobs | 2026-11-04 |
