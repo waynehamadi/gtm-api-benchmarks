@@ -1,8 +1,8 @@
 # Twitch video API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 87.3 out of 100. Scrappa scores 100 out of 100 for accuracy. Scrappa's plan "$500 pack" costs $0.0048 per 1,000 videos. We rank 10 providers. We last tested them on 2026-11-27.
+Scrappa ranks first in our benchmark, with an Overall score of 87.3 out of 100. Scrappa scores 100 out of 100 for accuracy. Scrappa's plan "$500 pack" costs $0.0048 per 1,000 videos. We rank 11 providers. We last tested them on 2026-11-30.
 
 Every plan below is on our ranking page, [Twitch video API: best providers in 2026](https://datacircle.dev/best-twitch-video-api).
 
@@ -18,6 +18,7 @@ Every plan below is on our ranking page, [Twitch video API: best providers in 20
 | 8 | [Scrape Everything](https://datacircle.dev/twitch-video-apis/scrape-everything/449-pack) | $449 pack | 49.4 | 60 | $0.018 per 1,000 videos | 2026-11-09 |
 | 9 | [TrueScrape](https://datacircle.dev/twitch-video-apis/truescrape/500-pack) | $500 pack | 63.2 | 40 | $0.008 per 1,000 videos | 2026-11-09 |
 | 10 | [Scavio](https://datacircle.dev/twitch-video-apis/scavio/500-monthly) | $500 monthly | 43.6 | 28 | $0.01 per 1,000 videos | 2026-10-30 |
+| 11 | [HandlesAPI](https://datacircle.dev/twitch-video-apis/handlesapi/299-monthly) | $299 monthly | 42.7 | 46 | $0.066 per 1,000 videos | 2026-11-30 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

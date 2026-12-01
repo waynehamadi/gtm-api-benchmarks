@@ -1,6 +1,6 @@
 # Facebook Ad Library API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 79.9 out of 100. Scrappa scores 57 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.03 per 1,000 ads. We rank 22 providers. We last tested them on 2026-11-24.
 
@@ -13,7 +13,7 @@ Every plan below is on our ranking page, [Facebook Ad Library API: best provider
 | 3 | [LurkAPI](https://datacircle.dev/facebook-ad-apis/lurkapi/39-pack) | $39 pack | 64.6 | 62 | $0.031 per 1,000 ads | 2026-11-24 |
 | 4 | [AdLibAPI](https://datacircle.dev/facebook-ad-apis/adlibapi/299-monthly) | $299 monthly | 64.1 | 57 | $0.10 per 1,000 ads | 2026-11-06 |
 | 5 | [Zapi](https://datacircle.dev/facebook-ad-apis/zapi/rp129000-monthly) | Rp129,000 (about $7) monthly | 58.1 | 52 | $0.0012 per 1,000 ads | 2026-11-09 |
-| 6 | [Metapi](https://datacircle.dev/facebook-ad-apis/metapi/299-monthly-scale-post-v1-tasks-from-url) | $299 monthly, Scale | 57.8 | 59 | $0.15 per 1,000 ads | 2026-10-30 |
+| 6 | [Metapi](https://datacircle.dev/facebook-ad-apis/metapi/299-monthly-scale-post-v1-tasks-from-url) | $299 monthly, Scale, Create Task from URL | 57.8 | 59 | $0.15 per 1,000 ads | 2026-10-30 |
 | 7 | [Scrape.ly](https://datacircle.dev/facebook-ad-apis/scrape-ly/199-monthly) | $199 monthly | 54 | 78 | $3.57 per 1,000 ads | 2026-11-09 |
 | 8 | [ScrapeUnblocker](https://datacircle.dev/facebook-ad-apis/scrapeunblocker/pay-as-you-go) | pay as you go | 53.9 | 49 | $0.0023 per 1,000 ads | 2026-11-16 |
 | 9 | [Vexqo](https://datacircle.dev/facebook-ad-apis/vexqo/49-pack-starter-get-facebook-ads) | $49 pack, Starter | 50.2 | 67 | $0.25 per 1,000 ads | 2026-11-24 |

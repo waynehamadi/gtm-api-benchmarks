@@ -1,6 +1,6 @@
 # Do-not-call check API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
 TPSCheck ranks first in our benchmark, with an Overall score of 71.6 out of 100. TPSCheck scores 100 out of 100 for accuracy. TPSCheck's plan "£199 (about $265) monthly, Business" costs $0.53 per 1,000 numbers. We rank 5 providers. We last tested them on 2026-11-17.
 
@@ -9,7 +9,7 @@ Every plan below is on our ranking page, [Do-not-call check API: best providers 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [TPSCheck](https://datacircle.dev/do-not-call-check-apis/tpscheck/199-monthly-business-post-check) | £199 (about $265) monthly, Business | 71.6 | 100 | $0.53 per 1,000 numbers | 2026-11-14 |
-| 2 | [tpsmydata](https://datacircle.dev/do-not-call-check-apis/tpsmydata/200-pack-100000-credits-get-tps-multi-check) | £200 (about $267) pack, 100,000 credits | 71.5 | 100 | $2.67 per 1,000 numbers | 2026-11-14 |
+| 2 | [tpsmydata](https://datacircle.dev/do-not-call-check-apis/tpsmydata/200-pack-100000-credits-get-tps-multi-check) | £200 (about $267) pack, 100,000 credits, Multiple Number Check | 71.5 | 100 | $2.67 per 1,000 numbers | 2026-11-14 |
 | 3 | [121prodata](https://datacircle.dev/do-not-call-check-apis/121prodata/245-pack-100000-199999-tel-numbers-get-api) | £245 (about $327) pack, 100,000-199,999 tel. numbers | 70.9 | 100 | $3.27 per 1,000 numbers | 2026-11-17 |
 | 4 | [TPS API](https://datacircle.dev/do-not-call-check-apis/tps-api/255-pack) | £255 (about $340) pack | 67.1 | 100 | $2.62 per 1,000 numbers | 2026-11-14 |
 | 5 | [TPS Checker](https://datacircle.dev/do-not-call-check-apis/tps-checker/255-pack) | £255 (about $340) pack | 61.8 | 100 | $2.62 per 1,000 numbers | 2026-11-16 |

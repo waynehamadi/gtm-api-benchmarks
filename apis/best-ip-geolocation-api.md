@@ -1,8 +1,8 @@
 # IP geolocation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
-Apixies ranks first in our benchmark, with an Overall score of 89.6 out of 100. Apixies scores 72 out of 100 for accuracy. Apixies's plan "free, Sandbox (no account)" costs $0.00 per 1,000 IP addresses. We rank 106 providers. We last tested them on 2026-11-26.
+Apixies ranks first in our benchmark, with an Overall score of 89.6 out of 100. Apixies scores 72 out of 100 for accuracy. Apixies's plan "free, Sandbox (no account)" costs $0.00 per 1,000 IP addresses. We rank 106 providers. We last tested them on 2026-11-30.
 
 Every plan below is on our ranking page, [IP geolocation API: best providers in 2026](https://datacircle.dev/best-ip-geolocation-api).
 
@@ -11,8 +11,8 @@ Every plan below is on our ranking page, [IP geolocation API: best providers in 
 | 1 | [Apixies](https://datacircle.dev/ip-geolocation-apis/apixies/free-sandbox-no-account) | free, Sandbox (no account) | 89.6 | 72 | $0.00 per 1,000 IP addresses | 2026-11-14 |
 | 2 | [IPKit](https://datacircle.dev/ip-geolocation-apis/ipkit/free) | free | 85.9 | 74 | $0.00 per 1,000 IP addresses | 2026-11-23 |
 | 3 | [IP-API.com](https://datacircle.dev/ip-geolocation-apis/ip-api-com/45-quarterly-pro-3-months-get-json-query) | €45 quarterly, Pro, 3 months | 85.5 | 83 | $0 extra per 1,000. The €45 quarterly price covers any number of IP addresses | 2026-11-23 |
-| 4 | [IPIPAI](https://datacircle.dev/ip-geolocation-apis/ipipai/free-get-api-detect-ip) | free | 85.2 | 84 | $0.00 per 1,000 IP addresses | 2026-11-20 |
-| 5 | [IP.LS](https://datacircle.dev/ip-geolocation-apis/ip-ls/free-get-ip) | free | 84.7 | 63 | $0.00 per 1,000 IP addresses | 2026-11-15 |
+| 4 | [IPIPAI](https://datacircle.dev/ip-geolocation-apis/ipipai/free-get-api-detect-ip) | free, IP Detection | 85.2 | 84 | $0.00 per 1,000 IP addresses | 2026-11-20 |
+| 5 | [IP.LS](https://datacircle.dev/ip-geolocation-apis/ip-ls/free-get-ip) | free, Lookup any IP as JSON | 84.7 | 63 | $0.00 per 1,000 IP addresses | 2026-11-15 |
 | 6 | [ipquery.io](https://datacircle.dev/ip-geolocation-apis/ipquery-io/free) | free | 84.2 | 82 | $0.00 per 1,000 IP addresses | 2026-11-23 |
 | 7 | [CheckIP.me](https://datacircle.dev/ip-geolocation-apis/checkip-me/free-get-ip-simple-api-look-up-any-ip-address) | free | 83.7 | 79 | $0.00 per 1,000 IP addresses | 2026-11-23 |
 | 8 | [getmyip.pro](https://datacircle.dev/ip-geolocation-apis/getmyip-pro/free-getmyip-get-v1-ip) | free | 83.3 | 63 | $0.00 per 1,000 IP addresses | 2026-11-14 |
@@ -33,7 +33,7 @@ Every plan below is on our ranking page, [IP geolocation API: best providers in 
 | 23 | [ip.guide](https://datacircle.dev/ip-geolocation-apis/ip-guide/free) | free | 74 | 54 | $0.00 per 1,000 IP addresses | 2026-11-08 |
 | 24 | [IPLogs](https://datacircle.dev/ip-geolocation-apis/iplogs/free-post-v1-check) | free | 73.3 | 57 | $0.00 per 1,000 IP addresses | 2026-11-25 |
 | 25 | [ProofTell](https://datacircle.dev/ip-geolocation-apis/prooftell/pay-as-you-go-volume-above-1000000-checks-a-month-post-v1-ip) | pay as you go, Volume, above 1,000,000 checks a month | 72.9 | 72 | $0.10 per 1,000 IP addresses | 2026-11-22 |
-| 26 | [IPLocate](https://datacircle.dev/ip-geolocation-apis/iplocate/499-monthly-5000000-requests-per-month-get-lookup-ip) | $499 monthly, 5,000,000 requests per month | 72.2 | 79 | $0.10 per 1,000 IP addresses | 2026-11-23 |
+| 26 | [IPLocate](https://datacircle.dev/ip-geolocation-apis/iplocate/499-monthly-5000000-requests-per-month-get-lookup-ip) | $499 monthly, 5,000,000 requests per month | 72.3 | 79 | $0.10 per 1,000 IP addresses | 2026-11-23 |
 | 27 | [FernTool](https://datacircle.dev/ip-geolocation-apis/ferntool/free) | free | 72.2 | 54 | $0.00 per 1,000 IP addresses | 2026-11-25 |
 | 28 | [Api.co.id](https://datacircle.dev/ip-geolocation-apis/api-co-id/rp300000-monthly) | Rp300,000 (about $17) monthly | 71.8 | 45 | $0 extra per 1,000. The Rp300,000 monthly price covers any number of IP addresses | 2026-11-13 |
 | 29 | [ipdata.info](https://datacircle.dev/ip-geolocation-apis/ipdata-info/79-monthly) | $79 monthly | 70.5 | 81 | $0.00053 per 1,000 IP addresses | 2026-11-23 |
@@ -52,22 +52,22 @@ Every plan below is on our ranking page, [IP geolocation API: best providers in 
 | 42 | [IP2Location.io](https://datacircle.dev/ip-geolocation-apis/ip2location-io/49-monthly-starter-get) | $49 monthly, Starter | 61.1 | 84 | $0.33 per 1,000 IP addresses | 2026-11-23 |
 | 43 | [BigDataCloud](https://datacircle.dev/ip-geolocation-apis/bigdatacloud/29-95-monthly-bronze-get-data-ip-geolocation) | $29.95 monthly, Bronze | 59.8 | 75 | $0.30 per 1,000 IP addresses | 2026-11-08 |
 | 44 | [IPGeo](https://datacircle.dev/ip-geolocation-apis/ipgeo/29-monthly-pro-get-v1-ip-ip) | $29 monthly, Pro | 58.5 | 63 | $0.058 per 1,000 IP addresses | 2026-11-24 |
-| 45 | [vpnapi.io](https://datacircle.dev/ip-geolocation-apis/vpnapi-io/29-monthly) | $29 monthly | 58.3 | 73 | $0.019 per 1,000 IP addresses | 2026-11-23 |
-| 46 | [Pipeworx](https://datacircle.dev/ip-geolocation-apis/pipeworx/99-monthly-99-month-post-ipquery-mcp) | $99 monthly | 58.2 | 87 | $1.00 per 1,000 IP addresses | 2026-11-23 |
+| 45 | [vpnapi.io](https://datacircle.dev/ip-geolocation-apis/vpnapi-io/29-monthly) | $29 monthly | 58.4 | 73 | $0.019 per 1,000 IP addresses | 2026-11-23 |
+| 46 | [Pipeworx](https://datacircle.dev/ip-geolocation-apis/pipeworx/99-monthly-99-month-post-ipquery-mcp) | $99 monthly | 58.1 | 87 | $1.00 per 1,000 IP addresses | 2026-11-23 |
 | 47 | [IP2GeoAPI](https://datacircle.dev/ip-geolocation-apis/ip2geoapi/49-pack) | $49 pack | 58 | 74 | $0.033 per 1,000 IP addresses | 2026-11-25 |
 | 48 | [ipapi.co](https://datacircle.dev/ip-geolocation-apis/ipapi-co/399-monthly) | $399 monthly | 57.6 | 77 | $0.027 per 1,000 IP addresses | 2026-11-23 |
 | 49 | [apiip](https://datacircle.dev/ip-geolocation-apis/apiip/49-99-monthly-professional-get-api-check-standard-ip-lookup) | €49.99 monthly, Professional | 57.3 | 61 | $0.056 per 1,000 IP addresses | 2026-11-14 |
 | 50 | [VanMoose](https://datacircle.dev/ip-geolocation-apis/vanmoose/199-monthly-mega-get-v1-lookup) | $199 monthly, Mega | 56.9 | 83 | $0.20 per 1,000 IP addresses | 2026-11-26 |
 | 51 | [Enterno](https://datacircle.dev/ip-geolocation-apis/enterno/3990-monthly) | ₽3,990 (about $48) monthly | 56.6 | 68 | $0.016 per 1,000 IP addresses | 2026-11-26 |
 | 52 | [IPScanner](https://datacircle.dev/ip-geolocation-apis/ipscanner/5-pack) | $5 pack | 55.8 | 73 | $2.00 per 1,000 IP addresses | 2026-11-26 |
-| 53 | [ipify](https://datacircle.dev/ip-geolocation-apis/ipify/399-monthly-monthly-subscription-10000000-credits-per-month-get-api-v2-country-city) | $399 monthly, Monthly subscription: 10,000,000 Credits per month | 55.5 | 70 | $0.08 per 1,000 IP addresses | 2026-11-14 |
+| 53 | [ipify](https://datacircle.dev/ip-geolocation-apis/ipify/399-monthly-monthly-subscription-10000000-credits-per-month-get-api-v2-country-city) | $399 monthly, Monthly subscription: 10,000,000 Credits per month, Country + City | 55.5 | 70 | $0.08 per 1,000 IP addresses | 2026-11-14 |
 | 54 | [VPNDetection](https://datacircle.dev/ip-geolocation-apis/vpndetection/99-monthly-scale-get-ip) | $99 monthly, Scale | 55.5 | 55 | $0.05 per 1,000 IP addresses | 2026-11-08 |
 | 55 | [WhoisFreaks](https://datacircle.dev/ip-geolocation-apis/whoisfreaks/10-monthly-monthly-subscription-5000-api-credits-get-v1-0-geolocation) | $10 monthly, Monthly Subscription, 5,000 API Credits | 54.4 | 67 | $2.00 per 1,000 IP addresses | 2026-11-20 |
 | 56 | [Scamalytics](https://datacircle.dev/ip-geolocation-apis/scamalytics/500-monthly) | $500 monthly | 53.5 | 79 | $0.13 per 1,000 IP addresses | 2026-11-26 |
-| 57 | [NetLoc8](https://datacircle.dev/ip-geolocation-apis/netloc8/79-monthly) | $79 monthly | 53.4 | 88 | $0.79 per 1,000 IP addresses | 2026-11-21 |
-| 58 | [FraudCheck API](https://datacircle.dev/ip-geolocation-apis/fraudcheck-api/19-99-monthly-basic-get-v1-geo-ip) | $19.99 monthly, Basic | 53.4 | 65 | $0.80 per 1,000 IP addresses | 2026-11-25 |
+| 57 | [FraudCheck API](https://datacircle.dev/ip-geolocation-apis/fraudcheck-api/19-99-monthly-basic-get-v1-geo-ip) | $19.99 monthly, Basic | 53.4 | 65 | $0.80 per 1,000 IP addresses | 2026-11-25 |
+| 58 | [NetLoc8](https://datacircle.dev/ip-geolocation-apis/netloc8/79-monthly) | $79 monthly | 53.3 | 88 | $0.79 per 1,000 IP addresses | 2026-11-21 |
 | 59 | [IP99](https://datacircle.dev/ip-geolocation-apis/ip99/29-monthly) | $29 monthly | 53.1 | 60 | $0.028 per 1,000 IP addresses | 2026-11-25 |
-| 60 | [Veille](https://datacircle.dev/ip-geolocation-apis/veille/99-monthly) | €99 monthly | 52.8 | 84 | $0.45 per 1,000 IP addresses | 2026-11-17 |
+| 60 | [Veille](https://datacircle.dev/ip-geolocation-apis/veille/99-monthly) | €99 monthly | 52.7 | 84 | $0.45 per 1,000 IP addresses | 2026-11-17 |
 | 61 | [Cleariflow](https://datacircle.dev/ip-geolocation-apis/cleariflow/24-monthly) | €24 monthly | 52.5 | 74 | $0.18 per 1,000 IP addresses | 2026-11-26 |
 | 62 | [GeoIPHub](https://datacircle.dev/ip-geolocation-apis/geoiphub/99-monthly) | $99 monthly | 52.5 | 71 | $0.066 per 1,000 IP addresses | 2026-11-09 |
 | 63 | [Censys](https://datacircle.dev/ip-geolocation-apis/censys/79-monthly-censys-starter-get-v3-global-asset-host-host-id) | $79 monthly, Censys Starter | 52 | 79 | $158.00 per 1,000 IP addresses | 2026-11-26 |
@@ -77,9 +77,9 @@ Every plan below is on our ranking page, [IP geolocation API: best providers in 
 | 67 | [IP Trust](https://datacircle.dev/ip-geolocation-apis/ip-trust/199-monthly-anonymization-2m-requests-a-month) | €199 monthly, Anonymization, 2M requests a month | 50 | 65 | $0.11 per 1,000 IP addresses | 2026-11-25 |
 | 68 | [TrustLookup](https://datacircle.dev/ip-geolocation-apis/trustlookup/19-monthly) | $19 monthly | 48.6 | 63 | $2.53 per 1,000 IP addresses | 2026-11-26 |
 | 69 | [ProxyRadar](https://datacircle.dev/ip-geolocation-apis/proxyradar/14-99-monthly) | $14.99 monthly | 47.9 | 61 | $0.01 per 1,000 IP addresses | 2026-11-08 |
-| 70 | [DataAndAPIs](https://datacircle.dev/ip-geolocation-apis/dataandapis/99-99-monthly-ultra-get-v1-ip-address) | $99.99 monthly, Ultra | 47.5 | 44 | $0.10 per 1,000 IP addresses | 2026-11-14 |
-| 71 | [LayerCall](https://datacircle.dev/ip-geolocation-apis/layercall/49-monthly-starter-get-v1-score-ip) | $49 monthly, Starter | 46.7 | 50 | $2.45 per 1,000 IP addresses | 2026-11-26 |
-| 72 | [IP-Info.app](https://datacircle.dev/ip-geolocation-apis/ip-info-app/11-monthly) | $11 monthly | 45.3 | 55 | $0.28 per 1,000 IP addresses | 2026-11-20 |
+| 70 | [IP-Info.app](https://datacircle.dev/ip-geolocation-apis/ip-info-app/11-monthly) | $11 monthly | 47.5 | 61 | $0.28 per 1,000 IP addresses | 2026-11-30 |
+| 71 | [DataAndAPIs](https://datacircle.dev/ip-geolocation-apis/dataandapis/99-99-monthly-ultra-get-v1-ip-address) | $99.99 monthly, Ultra | 47.5 | 44 | $0.10 per 1,000 IP addresses | 2026-11-14 |
+| 72 | [LayerCall](https://datacircle.dev/ip-geolocation-apis/layercall/49-monthly-starter-get-v1-score-ip) | $49 monthly, Starter | 46.7 | 50 | $2.45 per 1,000 IP addresses | 2026-11-26 |
 | 73 | [Focsec](https://datacircle.dev/ip-geolocation-apis/focsec/89-monthly) | $89 monthly | 44 | 49 | $0.12 per 1,000 IP addresses | 2026-11-25 |
 | 74 | [NetRiskScan](https://datacircle.dev/ip-geolocation-apis/netriskscan/299-monthly) | $299 monthly | 43.9 | 79 | $0.30 per 1,000 IP addresses | 2026-11-20 |
 | 75 | [HTMLWeb](https://datacircle.dev/ip-geolocation-apis/htmlweb/7800-pack) | ₽7,800 (about $93) pack | 43.3 | 49 | $0.93 per 1,000 IP addresses | 2026-11-25 |
@@ -109,8 +109,8 @@ Every plan below is on our ranking page, [IP geolocation API: best providers in 
 | 99 | [Elioplus](https://datacircle.dev/ip-geolocation-apis/elioplus/99-monthly) | $99 monthly | 18.3 | 28 | $39.60 per 1,000 IP addresses | 2026-11-09 |
 | 100 | [Suyanw](https://datacircle.dev/ip-geolocation-apis/suyanw/free) | free | 59.6 | 18 | $0.00 per 1,000 IP addresses | 2026-11-25 |
 | 101 | [BusinessMCP](https://datacircle.dev/ip-geolocation-apis/businessmcp/free) | free | 57.2 | 21 | $0.00 per 1,000 IP addresses | 2026-11-25 |
-| 102 | [EUVatAPI](https://datacircle.dev/ip-geolocation-apis/euvatapi/24-99-monthly) | €24.99 monthly | 31.6 | 11 | $2.81 per 1,000 IP addresses | 2026-11-22 |
-| 103 | [Azure Maps](https://datacircle.dev/ip-geolocation-apis/azure-maps/pay-as-you-go) | pay as you go | 24.9 | 11 | $4.50 per 1,000 IP addresses | 2026-11-09 |
+| 102 | [EUVatAPI](https://datacircle.dev/ip-geolocation-apis/euvatapi/119-99-monthly) | €119.99 monthly | 31.6 | 11 | $1.35 per 1,000 IP addresses | 2026-11-22 |
+| 103 | [Azure Maps](https://datacircle.dev/ip-geolocation-apis/azure-maps/pay-as-you-go) | pay as you go | 24.8 | 11 | $4.50 per 1,000 IP addresses | 2026-11-09 |
 | 104 | [XXAPI](https://datacircle.dev/ip-geolocation-apis/xxapi/free) | free | 55.8 | 3 | $0.00 per 1,000 IP addresses | 2026-11-16 |
 | 105 | [ipinsights.io](https://datacircle.dev/ip-geolocation-apis/ipinsights-io/free-community-get-api-v1-lookup) | free, Community | 0 | 0 | $0.00 per 1,000 IP addresses | 2026-11-25 |
 | 106 | [Pulsedive](https://datacircle.dev/ip-geolocation-apis/pulsedive/300-monthly) | $300 monthly | 0 | 0 | $12.00 per 1,000 IP addresses | 2026-11-25 |

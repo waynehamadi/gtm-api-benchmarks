@@ -1,6 +1,6 @@
 # Bluesky post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
 ProLevelMax ranks first in our benchmark, with an Overall score of 75.7 out of 100. ProLevelMax scores 61 out of 100 for accuracy. ProLevelMax's plan "top-up" costs $0.003 per 1,000 posts. We rank 19 providers. We last tested them on 2026-11-27.
 
@@ -17,7 +17,7 @@ Every plan below is on our ranking page, [Bluesky post API: best providers in 20
 | 7 | [LurkAPI](https://datacircle.dev/bluesky-post-apis/lurkapi/59-pack) | $295 pack | 59.9 | 70 | $0.012 per 1,000 posts | 2026-11-27 |
 | 8 | [Zapi](https://datacircle.dev/bluesky-post-apis/zapi/rp129000-monthly) | Rp129,000 (about $7) monthly | 59.3 | 60 | $0.0018 per 1,000 posts | 2026-11-10 |
 | 9 | [ScrapingIsNotACrime](https://datacircle.dev/bluesky-post-apis/scrapingisnotacrime/199-pack) | $199 pack | 56.8 | 46 | $0.017 per 1,000 posts | 2026-10-31 |
-| 10 | [API Direct](https://datacircle.dev/bluesky-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-bluesky-user-posts-bluesky-user-posts) | pay as you go, Pay per request | 53.7 | 69 | $0.06 per 1,000 posts | 2026-10-31 |
+| 10 | [API Direct](https://datacircle.dev/bluesky-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-bluesky-user-posts-bluesky-user-posts) | pay as you go, Pay per request, Bluesky User Posts | 53.7 | 69 | $0.06 per 1,000 posts | 2026-10-31 |
 | 11 | [AxioAPI](https://datacircle.dev/bluesky-post-apis/axioapi/5-monthly) | $5 monthly | 53.5 | 37 | $0.0071 per 1,000 posts | 2026-11-17 |
 | 12 | [ScrapingDaddy](https://datacircle.dev/bluesky-post-apis/scrapingdaddy/90-monthly) | $90 monthly | 52.8 | 74 | $0.03 per 1,000 posts | 2026-11-14 |
 | 13 | [Upscrape](https://datacircle.dev/bluesky-post-apis/upscrape/499-pack) | $499 pack | 49 | 53 | $0.037 per 1,000 posts | 2026-11-03 |

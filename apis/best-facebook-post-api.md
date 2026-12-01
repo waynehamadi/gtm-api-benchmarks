@@ -1,6 +1,6 @@
 # Facebook post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
 EveryInfra ranks first in our benchmark, with an Overall score of 70.4 out of 100. EveryInfra scores 65 out of 100 for accuracy. EveryInfra's plan "$10 pack" costs $0.056 per 1,000 posts. We rank 20 providers. We last tested them on 2026-11-23.
 
@@ -18,7 +18,7 @@ Every plan below is on our ranking page, [Facebook post API: best providers in 2
 | 8 | [Refetcher](https://datacircle.dev/facebook-post-apis/refetcher/top-up) | top-up | 46.9 | 12 | $0.30 per 1,000 posts | 2026-11-08 |
 | 9 | [ScrapeCreators](https://datacircle.dev/facebook-post-apis/scrapecreators/497-pack) | $497 pack | 37.9 | 19 | $0.33 per 1,000 posts | 2026-10-29 |
 | 10 | [SociaVault](https://datacircle.dev/facebook-post-apis/sociavault/399-pack) | $399 pack | 34.1 | 19 | $0.67 per 1,000 posts | 2026-10-30 |
-| 11 | [API Direct](https://datacircle.dev/facebook-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-facebook-page-posts-facebook-page-posts) | pay as you go, Pay per request | 29.6 | 17 |  | 2026-10-29 |
+| 11 | [API Direct](https://datacircle.dev/facebook-post-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-facebook-page-posts-facebook-page-posts) | pay as you go, Pay per request, Facebook Page Posts | 29.6 | 17 |  | 2026-10-29 |
 | 12 | [Stophy](https://datacircle.dev/facebook-post-apis/stophy/top-up-from-10) | top-up from $10 | 29 | 18 |  | 2026-11-08 |
 | 13 | [FetchGoblin](https://datacircle.dev/facebook-post-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 28.4 | 19 |  | 2026-11-08 |
 | 14 | [AnyAPI](https://datacircle.dev/facebook-post-apis/anyapi/top-up-from-10) | top-up from $10 | 26.3 | 15 |  | 2026-10-30 |

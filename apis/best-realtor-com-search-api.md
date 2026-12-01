@@ -1,17 +1,17 @@
 # Realtor.com search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
-ReefAPI ranks first in our benchmark, with an Overall score of 70.5 out of 100. ReefAPI scores 53 out of 100 for accuracy. ReefAPI's plan "$450 quarterly" costs $1.00 per 1,000 searches. We rank 7 providers. We last tested them on 2026-11-24.
+PerceptLayer ranks first in our benchmark, with an Overall score of 67.1 out of 100. PerceptLayer scores 38 out of 100 for accuracy. PerceptLayer's plan "$399 pack" costs $0.80 per 1,000 searches. We rank 7 providers. We last tested them on 2026-11-24.
 
 Every plan below is on our ranking page, [Realtor.com search API: best providers in 2026](https://datacircle.dev/best-realtor-com-search-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ReefAPI](https://datacircle.dev/realtor-com-search-apis/reefapi/450-quarterly) | $450 quarterly | 70.5 | 53 | $1.00 per 1,000 searches | 2026-11-15 |
-| 2 | [PerceptLayer](https://datacircle.dev/realtor-com-search-apis/perceptlayer/399-pack) | $399 pack | 67.1 | 38 | $0.80 per 1,000 searches | 2026-11-24 |
-| 3 | [RealtyAPI](https://datacircle.dev/realtor-com-search-apis/realtyapi/399-monthly-mega-get-search-bylocation) | $399 monthly, MEGA | 60.1 | 60 | $0.80 per 1,000 searches | 2026-10-31 |
-| 4 | [Scrappa](https://datacircle.dev/realtor-com-search-apis/scrappa/10-pack) | $10 pack | 59.2 | 48 | $0.30 per 1,000 searches | 2026-11-15 |
+| 1 | [PerceptLayer](https://datacircle.dev/realtor-com-search-apis/perceptlayer/399-pack) | $399 pack | 67.1 | 38 | $0.80 per 1,000 searches | 2026-11-24 |
+| 2 | [RealtyAPI](https://datacircle.dev/realtor-com-search-apis/realtyapi/399-monthly-mega-get-search-bylocation) | $399 monthly, MEGA, search/bylocation | 60.1 | 60 | $0.80 per 1,000 searches | 2026-10-31 |
+| 3 | [Scrappa](https://datacircle.dev/realtor-com-search-apis/scrappa/10-pack) | $10 pack | 59.2 | 48 | $0.30 per 1,000 searches | 2026-11-15 |
+| 4 | [ReefAPI](https://datacircle.dev/realtor-com-search-apis/reefapi/15-monthly) | $15 monthly | 56.9 | 53 | $3.00 per 1,000 searches | 2026-11-15 |
 | 5 | [Scavio](https://datacircle.dev/realtor-com-search-apis/scavio/500-monthly) | $500 monthly | 56.8 | 66 | $1.00 per 1,000 searches | 2026-10-31 |
 | 6 | [Listingrail](https://datacircle.dev/realtor-com-search-apis/listingrail/99-monthly) | $99 monthly | 44.1 | 68 | $990.00 per 1,000 searches | 2026-11-17 |
 | 7 | [AnyAPI](https://datacircle.dev/realtor-com-search-apis/anyapi/top-up-from-10) | top-up from $10 | 40.4 | 57 | $46.80 per 1,000 searches | 2026-10-31 |

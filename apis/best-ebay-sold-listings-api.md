@@ -1,6 +1,6 @@
 # eBay sold listings API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
 Trawl ranks first in our benchmark, with an Overall score of 70 out of 100. Trawl scores 56 out of 100 for accuracy. Trawl's plan "$250 monthly, Scale" costs $1.25 per 1,000 searches. We rank 6 providers. We last tested them on 2026-11-17.
 
@@ -9,7 +9,7 @@ Every plan below is on our ranking page, [eBay sold listings API: best providers
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Trawl](https://datacircle.dev/ebay-sold-listings-apis/trawl/250-monthly) | $250 monthly, Scale | 70 | 56 | $1.25 per 1,000 searches | 2026-11-10 |
-| 2 | [CompsAPI](https://datacircle.dev/ebay-sold-listings-apis/compsapi/199-monthly-business-get-v1-sold) | $199 monthly, Business | 64.1 | 69 | $0.66 per 1,000 searches | 2026-11-08 |
+| 2 | [CompsAPI](https://datacircle.dev/ebay-sold-listings-apis/compsapi/199-monthly-business-get-v1-sold) | $199 monthly, Business, Sold listings | 64.1 | 69 | $0.66 per 1,000 searches | 2026-11-08 |
 | 3 | [CompSniper](https://datacircle.dev/ebay-sold-listings-apis/compsniper/179-monthly-150k-get-v1-research-sold) | $179 monthly, 150K | 61.6 | 61 | $1.19 per 1,000 searches | 2026-11-10 |
 | 4 | [Soldgraph](https://datacircle.dev/ebay-sold-listings-apis/soldgraph/149-monthly-business-get-v1-ebay-sold) | $149 monthly, Business | 59.2 | 67 | $1.49 per 1,000 searches | 2026-11-15 |
 | 5 | [SoldComps.io](https://datacircle.dev/ebay-sold-listings-apis/soldcomps-io/5-monthly) | $5 monthly | 28.2 | 46 | $22.00 per 1,000 searches | 2026-11-16 |

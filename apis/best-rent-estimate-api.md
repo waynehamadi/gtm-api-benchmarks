@@ -1,14 +1,14 @@
 # Rent estimate API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,596 providers of 170 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
 
-Zillapi ranks first in our benchmark, with an Overall score of 83.9 out of 100. Zillapi scores 70 out of 100 for accuracy. Zillapi's plan "$5 monthly" costs $5.00 per 1,000 addresses. We rank 4 providers. We last tested them on 2026-11-22.
+Zillapi ranks first in our benchmark, with an Overall score of 65.2 out of 100. Zillapi scores 70 out of 100 for accuracy. Zillapi's plan "$5 monthly" costs $5.00 per 1,000 addresses. We rank 4 providers. We last tested them on 2026-11-22.
 
 Every plan below is on our ranking page, [Rent estimate API: best providers in 2026](https://datacircle.dev/best-rent-estimate-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Zillapi](https://datacircle.dev/rent-estimate-apis/zillapi/5-monthly-monthly-get-v1-properties-zpid-zestimate) | $5 monthly | 83.9 | 70 | $5.00 per 1,000 addresses | 2026-11-19 |
+| 1 | [Zillapi](https://datacircle.dev/rent-estimate-apis/zillapi/5-monthly-monthly-get-v1-properties-zpid-zestimate) | $5 monthly | 65.2 | 70 | $5.00 per 1,000 addresses | 2026-11-19 |
 | 2 | [RentCast](https://datacircle.dev/rent-estimate-apis/rentcast/449-monthly) | $449 monthly | 59.6 | 40 | $17.96 per 1,000 addresses | 2026-11-19 |
 | 3 | [RentEst](https://datacircle.dev/rent-estimate-apis/rentest/29-pack) | $29 pack | 47 | 60 | $29.00 per 1,000 addresses | 2026-11-19 |
 | 4 | [Mashvisor](https://datacircle.dev/rent-estimate-apis/mashvisor/249-monthly-professional-get-v1-1-client-property-estimates-pid) | $249 monthly, Professional | 21.6 | 8 | $249.00 per 1,000 addresses | 2026-11-22 |
