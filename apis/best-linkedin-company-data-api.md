@@ -1,8 +1,8 @@
 # LinkedIn company data API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-DataForB2B ranks first in our benchmark, with an Overall score of 85.1 out of 100. DataForB2B scores 74 out of 100 for accuracy. DataForB2B's plan "$499 monthly" costs $0.10 per 1,000 companies. We rank 99 providers. We last tested them on 2026-11-30.
+DataForB2B ranks first in our benchmark, with an Overall score of 85.1 out of 100. DataForB2B scores 74 out of 100 for accuracy. On accuracy alone, Vayne and Edges score highest, with 85 out of 100 each. DataForB2B's plan "$499 monthly" costs $0.10 per 1,000 companies. We rank 99 providers. We last tested them on 2026-11-30.
 
 Every plan below is on our ranking page, [LinkedIn company data API: best providers in 2026](https://datacircle.dev/best-linkedin-company-data-api).
 
@@ -18,7 +18,7 @@ Every plan below is on our ranking page, [LinkedIn company data API: best provid
 | 8 | [EnrichGrid](https://datacircle.dev/linkedin-company-profile-apis/enrichgrid/299-monthly) | $299 monthly | 69.8 | 74 | $1.20 per 1,000 companies | 2026-11-26 |
 | 9 | [lobstr.io](https://datacircle.dev/linkedin-company-profile-apis/lobstr-io/500-monthly) | $500 monthly | 69.1 | 52 | $0.50 per 1,000 companies | 2026-10-24 |
 | 10 | [Upscrape](https://datacircle.dev/linkedin-company-profile-apis/upscrape/499-pack) | $499 pack | 66.4 | 55 | $1.25 per 1,000 companies | 2026-11-03 |
-| 11 | [Baseloop](https://datacircle.dev/linkedin-company-profile-apis/baseloop/149-monthly) | €149 monthly | 66.4 | 51 | $0.56 per 1,000 companies | 2026-11-29 |
+| 11 | [Baseloop](https://datacircle.dev/linkedin-company-profile-apis/baseloop/149-monthly) | €149 monthly | 66.4 | 51 | $0 extra per 1,000 companies. Baseloop adds no charge per call to the €149 monthly price | 2026-11-29 |
 | 12 | [CompanyEnrich](https://datacircle.dev/linkedin-company-profile-apis/companyenrich/149-monthly-pro-post-companies-enrich-enrich-by-properties) | $149 monthly, Pro | 66.2 | 54 | $2.98 per 1,000 companies | 2026-11-30 |
 | 13 | [Icypeas](https://datacircle.dev/linkedin-company-profile-apis/icypeas/499-monthly-hypergrowth-100000-credits-a-month-get-scrape-company) | $499 monthly, Hypergrowth, 100,000 credits a month | 65.8 | 78 | $2.50 per 1,000 companies | 2026-10-23 |
 | 14 | [ScrapeField](https://datacircle.dev/linkedin-company-profile-apis/scrapefield/149-pack) | $149 pack | 62.3 | 54 | $1.80 per 1,000 companies | 2026-11-07 |

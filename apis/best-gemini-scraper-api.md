@@ -1,8 +1,8 @@
 # Gemini scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 84.4 out of 100. Scrappa scores 68 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 answers. We rank 12 providers. We last tested them on 2026-11-24.
+Scrappa ranks first in our benchmark, with an Overall score of 84.4 out of 100. Scrappa scores 68 out of 100 for accuracy. On accuracy alone, Decodo scores highest: 88 out of 100. Scrappa's plan "$10 pack" costs $0.30 per 1,000 answers. We rank 12 providers. We last tested them on 2026-11-24. Our price sheet lists 98 Gemini scraper API providers: [Gemini scraper API pricing](https://datacircle.dev/gemini-scraper-api-pricing).
 
 Every plan below is on our ranking page, [Gemini scraper API: best providers in 2026](https://datacircle.dev/best-gemini-scraper-api).
 
@@ -15,7 +15,7 @@ Every plan below is on our ranking page, [Gemini scraper API: best providers in 
 | 5 | [DataForSEO](https://datacircle.dev/gemini-scraper-apis/dataforseo/top-up-from-50-pay-as-you-go-post-v3-ai-optimization-gemini-llm-scraper-live-advanced) | top-up from $50, Pay as you go | 53.3 | 65 | $4.00 per 1,000 answers | 2026-10-31 |
 | 6 | [Seomator](https://datacircle.dev/gemini-scraper-apis/seomator/49-monthly-starter-get-v1-projects-id-answers-answerid) | $49 monthly, Starter, One answer | 41 | 59 | $1,225.00 per 1,000 answers | 2026-11-08 |
 | 7 | [Sellm](https://datacircle.dev/gemini-scraper-apis/sellm/89-monthly-essential-post-async-analysis) | $89 monthly, Essential | 31.1 | 51 | $445.00 per 1,000 answers | 2026-11-08 |
-| 8 | [AI Peekaboo](https://datacircle.dev/gemini-scraper-apis/ai-peekaboo/30-monthly-the-only-plan-1-brand-40-prompts-3-ai-models-every-2-days-get-brands-brandid-prompts-promptid) | $30 monthly, The Only Plan (1 brand, 40 prompts, 3 AI models, every 2 days) | 48 | 23 | $3.33 per 1,000 answers | 2026-11-24 |
+| 8 | [AI Peekaboo](https://datacircle.dev/gemini-scraper-apis/ai-peekaboo/30-monthly-the-only-plan-1-brand-40-prompts-3-ai-models-every-2-days-get-brands-brandid-prompts-promptid) | $30 monthly, The Only Plan (1 brand, 40 prompts, 3 AI models, every 2 days) | 48 | 23 | $0 extra per 1,000 answers. AI Peekaboo adds no charge per call to the $30 monthly price | 2026-11-24 |
 | 9 | [ScrapeLLM](https://datacircle.dev/gemini-scraper-apis/scrapellm/499-monthly) | $499 monthly | 45.1 | 33 | $1.50 per 1,000 answers | 2026-11-06 |
 | 10 | [OpenWeb Ninja](https://datacircle.dev/gemini-scraper-apis/openweb-ninja/150-monthly-mega-post-chat) | $150 monthly, Mega | 38.2 | 32 | $2.00 per 1,000 answers | 2026-11-18 |
 | 11 | [AdsCrawl](https://datacircle.dev/gemini-scraper-apis/adscrawl/9-monthly) | $9 monthly | 31.3 | 39 |  | 2026-11-22 |

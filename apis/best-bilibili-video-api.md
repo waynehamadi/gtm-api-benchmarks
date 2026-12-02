@@ -1,8 +1,8 @@
 # Bilibili video API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 65 out of 100. Scrappa scores 63 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 videos. We rank 5 providers. We last tested them on 2026-11-15.
+Scrappa ranks first in our benchmark, with an Overall score of 65 out of 100. Scrappa scores 63 out of 100 for accuracy. On accuracy alone, Bright Data and JustOneAPI score highest, with 83 out of 100 each. Scrappa's plan "$10 pack" costs $0.30 per 1,000 videos. We rank 5 providers. We last tested them on 2026-11-15. Our price sheet lists 30 Bilibili video API providers: [Bilibili video API pricing](https://datacircle.dev/bilibili-video-api-pricing).
 
 Every plan below is on our ranking page, [Bilibili video API: best providers in 2026](https://datacircle.dev/best-bilibili-video-api).
 

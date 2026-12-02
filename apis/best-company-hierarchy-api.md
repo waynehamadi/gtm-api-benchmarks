@@ -1,8 +1,8 @@
 # Company hierarchy API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-DiscoLike ranks first in our benchmark, with an Overall score of 63.5 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 15 providers. We last tested them on 2026-11-23.
+DiscoLike ranks first in our benchmark, with an Overall score of 63.5 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 15 providers. We last tested them on 2026-11-23. Our price sheet lists 124 company hierarchy API providers: [Company hierarchy API pricing](https://datacircle.dev/company-hierarchy-api-pricing).
 
 Every plan below is on our ranking page, [Company hierarchy API: best providers in 2026](https://datacircle.dev/best-company-hierarchy-api).
 

@@ -1,15 +1,15 @@
 # Similar companies API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-ScrapeAtlas ranks first in our benchmark, with an Overall score of 65.5 out of 100. ScrapeAtlas scores 41 out of 100 for accuracy. ScrapeAtlas's plan "$19 pack" costs $0.019 per 1,000 companies. We rank 24 providers. We last tested them on 2026-11-21.
+ScrapeAtlas ranks first in our benchmark, with an Overall score of 65.5 out of 100. ScrapeAtlas scores 41 out of 100 for accuracy. On accuracy alone, LeadMagic scores highest: 43 out of 100. ScrapeAtlas's plan "$19 pack" costs $0.019 per 1,000 companies when each call returns 100 companies. We rank 24 providers. We last tested them on 2026-11-21. Our price sheet lists 113 similar companies API providers: [Similar companies API pricing](https://datacircle.dev/similar-companies-api-pricing).
 
 Every plan below is on our ranking page, [Similar companies API: best providers in 2026](https://datacircle.dev/best-similar-companies-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ScrapeAtlas](https://datacircle.dev/similar-company-apis/scrapeatlas/19-pack) | $19 pack | 65.5 | 41 | $0.019 per 1,000 companies | 2026-11-06 |
-| 2 | [LeadMagic](https://datacircle.dev/similar-company-apis/leadmagic/499-monthly-professional-post-v3-companies-lookalike) | $499 monthly, Professional, Find Lookalike Companies | 51.7 | 43 | $0.50 per 1,000 companies | 2026-10-20 |
+| 1 | [ScrapeAtlas](https://datacircle.dev/similar-company-apis/scrapeatlas/19-pack) | $19 pack | 65.5 | 41 | $0.019 per 1,000 companies when each call returns 100 companies | 2026-11-06 |
+| 2 | [LeadMagic](https://datacircle.dev/similar-company-apis/leadmagic/499-monthly-professional-post-v3-companies-lookalike) | $499 monthly, Professional, Find Lookalike Companies | 51.7 | 43 | $0.50 per 1,000 companies when each call returns 100 companies | 2026-10-20 |
 | 3 | [AI Ark](https://datacircle.dev/similar-company-apis/ai-ark/399-monthly) | $399 monthly | 49.6 | 32 | $0.33 per 1,000 companies | 2026-11-21 |
 | 4 | [Findymail](https://datacircle.dev/similar-company-apis/findymail/249-monthly) | $249 monthly | 43.5 | 36 | $1.66 per 1,000 companies | 2026-11-06 |
 | 5 | [Omkar Cloud](https://datacircle.dev/similar-company-apis/omkar-cloud/16-monthly) | $16 monthly | 35.8 | 41 |  | 2026-11-06 |
@@ -24,14 +24,14 @@ Every plan below is on our ranking page, [Similar companies API: best providers 
 | 14 | [ZenRows](https://datacircle.dev/similar-company-apis/zenrows/top-up-from-5) | top-up from $5, Fetch a page | 31.6 | 39 |  | 2026-10-27 |
 | 15 | [API Direct](https://datacircle.dev/similar-company-apis/api-direct/pay-as-you-go) | pay as you go | 30.5 | 28 |  | 2026-11-06 |
 | 16 | [Bytemine](https://datacircle.dev/similar-company-apis/bytemine/top-up-from-0-50) | top-up from $0.50 | 29.3 | 33 |  | 2026-10-30 |
-| 17 | [Extruct](https://datacircle.dev/similar-company-apis/extruct/149-monthly-pro-post-v1-companies-company-identifier-similar) | $149 monthly, Pro | 49.4 | 13 | $0.037 per 1,000 companies | 2026-10-25 |
-| 18 | [Seonio](https://datacircle.dev/similar-company-apis/seonio/30-monthly-pro-post-api-v1-website-similar) | $30 monthly, Pro | 38.3 | 18 | $0.032 per 1,000 companies | 2026-11-07 |
-| 19 | [Tomba](https://datacircle.dev/similar-company-apis/tomba/449-monthly) | $449 monthly | 49 | 7 | $0.36 per 1,000 companies | 2026-10-30 |
+| 17 | [Extruct](https://datacircle.dev/similar-company-apis/extruct/149-monthly-pro-post-v1-companies-company-identifier-similar) | $149 monthly, Pro | 49.4 | 13 | $0.037 per 1,000 companies when each call returns 2,000 companies | 2026-10-25 |
+| 18 | [Seonio](https://datacircle.dev/similar-company-apis/seonio/30-monthly-pro-post-api-v1-website-similar) | $30 monthly, Pro | 38.3 | 18 | $0.032 per 1,000 companies when each call returns 25 companies | 2026-11-07 |
+| 19 | [Tomba](https://datacircle.dev/similar-company-apis/tomba/449-monthly) | $449 monthly | 49 | 7 | $0.36 per 1,000 companies when each call returns 25 companies | 2026-10-30 |
 | 20 | [Bridgly](https://datacircle.dev/similar-company-apis/bridgly/top-up-from-5) | top-up from $5 | 25.1 | 5 |  | 2026-11-06 |
-| 21 | [Scrappa](https://datacircle.dev/similar-company-apis/scrappa/10-pack) | $10 pack | 59.7 | 1 | $0.01 per 1,000 companies | 2026-11-06 |
-| 22 | [PublicWWW](https://datacircle.dev/similar-company-apis/publicwww/49-pack) | $49 pack | 32.5 | 2 | $0.0049 per 1,000 companies | 2026-11-04 |
+| 21 | [Scrappa](https://datacircle.dev/similar-company-apis/scrappa/10-pack) | $10 pack | 59.7 | 1 | $0.01 per 1,000 companies when each call returns 30 companies | 2026-11-06 |
+| 22 | [PublicWWW](https://datacircle.dev/similar-company-apis/publicwww/49-pack) | $49 pack | 32.5 | 2 | $0.0049 per 1,000 companies when each call returns 100,000 companies | 2026-11-04 |
 | 23 | [The Companies API](https://datacircle.dev/similar-company-apis/the-companies-api/295-monthly) | $295 monthly | 31.3 | 2 | $1.18 per 1,000 companies | 2026-10-27 |
-| 24 | [LinkCensus](https://datacircle.dev/similar-company-apis/linkcensus/79-pack) | $79 pack | 0 | 0 | $0.033 per 1,000 companies | 2026-11-07 |
+| 24 | [LinkCensus](https://datacircle.dev/similar-company-apis/linkcensus/79-pack) | $79 pack | 0 | 0 | $0.033 per 1,000 companies when each call returns 100 companies | 2026-11-07 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

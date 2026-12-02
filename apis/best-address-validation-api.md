@@ -1,8 +1,8 @@
 # Address validation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-PostGrid ranks first in our benchmark, with an Overall score of 63.6 out of 100. PostGrid scores 69 out of 100 for accuracy. PostGrid's plan "$45 monthly, Standard Business" costs $4.50 per 1,000 addresses. We rank 11 providers. We last tested them on 2026-12-01.
+PostGrid ranks first in our benchmark, with an Overall score of 63.6 out of 100. PostGrid scores 69 out of 100 for accuracy. On accuracy alone, Loqate scores highest: 90 out of 100. PostGrid's plan "$45 monthly, Standard Business" costs $4.50 per 1,000 addresses. We rank 11 providers. We last tested them on 2026-12-01. Our price sheet lists 32 address validation API providers: [Address validation API pricing](https://datacircle.dev/address-validation-api-pricing).
 
 Every plan below is on our ranking page, [Address validation API: best providers in 2026](https://datacircle.dev/best-address-validation-api).
 

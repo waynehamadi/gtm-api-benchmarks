@@ -1,8 +1,8 @@
 # TikTok Shop search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-SocialTap ranks first in our benchmark, with an Overall score of 61.6 out of 100. SocialTap scores 28 out of 100 for accuracy. SocialTap's plan "$225 monthly" costs $1.13 per 1,000 searches. We rank 14 providers. We last tested them on 2026-11-28.
+SocialTap ranks first in our benchmark, with an Overall score of 61.6 out of 100. SocialTap scores 28 out of 100 for accuracy. On accuracy alone, SocQ scores highest: 40 out of 100. SocialTap's plan "$225 monthly" costs $1.13 per 1,000 searches. We rank 14 providers. We last tested them on 2026-11-28. Our price sheet lists 44 TikTok Shop search API providers: [TikTok Shop search API pricing](https://datacircle.dev/tiktok-shop-search-api-pricing).
 
 Every plan below is on our ranking page, [TikTok Shop search API: best providers in 2026](https://datacircle.dev/best-tiktok-shop-search-api).
 
@@ -21,7 +21,7 @@ Every plan below is on our ranking page, [TikTok Shop search API: best providers
 | 11 | [JustOneAPI](https://datacircle.dev/tiktok-shop-search-apis/justoneapi/top-up) | top-up | 27.3 | 22 |  | 2026-11-16 |
 | 12 | [SandBase](https://datacircle.dev/tiktok-shop-search-apis/sandbase/top-up) | top-up | 42.5 | 19 | $0.90 per 1,000 searches | 2026-11-24 |
 | 13 | [FastMoss](https://datacircle.dev/tiktok-shop-search-apis/fastmoss/top-up) | top-up | 29.7 | 12 | $10.00 per 1,000 searches | 2026-11-24 |
-| 14 | [SoldCount](https://datacircle.dev/tiktok-shop-search-apis/soldcount/39-monthly) | $39 monthly | 21.3 | 12 | $260.00 per 1,000 searches | 2026-11-28 |
+| 14 | [SoldCount](https://datacircle.dev/tiktok-shop-search-apis/soldcount/39-monthly) | $39 monthly | 21.3 | 12 | $0 extra per 1,000 searches. SoldCount adds no charge per call to the $39 monthly price | 2026-11-28 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

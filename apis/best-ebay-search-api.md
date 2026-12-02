@@ -1,8 +1,8 @@
 # eBay search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-ebaysoldlistingsAPI ranks first in our benchmark, with an Overall score of 65.2 out of 100. ebaysoldlistingsAPI scores 21 out of 100 for accuracy. ebaysoldlistingsAPI's plan "$299 monthly, Unlimited, Sold search" costs $0 extra per 1,000 searches. ebaysoldlistingsAPI adds no charge per call to the $299 monthly price. We rank 17 providers. We last tested them on 2026-11-27.
+ebaysoldlistingsAPI ranks first in our benchmark, with an Overall score of 65.2 out of 100. ebaysoldlistingsAPI scores 21 out of 100 for accuracy. On accuracy alone, Spidra scores highest: 39 out of 100. ebaysoldlistingsAPI's plan "$299 monthly, Unlimited, Sold search" costs $0 extra per 1,000 searches. ebaysoldlistingsAPI adds no charge per call to the $299 monthly price. We rank 17 providers. We last tested them on 2026-11-27. Our price sheet lists 67 eBay search API providers: [eBay search API pricing](https://datacircle.dev/ebay-search-api-pricing).
 
 Every plan below is on our ranking page, [eBay search API: best providers in 2026](https://datacircle.dev/best-ebay-search-api).
 

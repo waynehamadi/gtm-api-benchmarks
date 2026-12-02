@@ -1,8 +1,8 @@
 # Company funding API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-CompanyEnrich ranks first in our benchmark, with an Overall score of 73.7 out of 100. CompanyEnrich scores 57 out of 100 for accuracy. CompanyEnrich's plan "$149 monthly" costs $2.98 per 1,000 companies. We rank 31 providers. We last tested them on 2026-11-30.
+CompanyEnrich ranks first in our benchmark, with an Overall score of 73.7 out of 100. CompanyEnrich scores 57 out of 100 for accuracy. On accuracy alone, Ysaere scores highest: 67 out of 100. CompanyEnrich's plan "$149 monthly" costs $2.98 per 1,000 companies. We rank 31 providers. We last tested them on 2026-11-30. Our price sheet lists 112 company funding API providers: [Company funding API pricing](https://datacircle.dev/company-funding-api-pricing).
 
 Every plan below is on our ranking page, [Company funding API: best providers in 2026](https://datacircle.dev/best-company-funding-api).
 

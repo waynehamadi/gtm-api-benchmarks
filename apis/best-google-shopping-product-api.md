@@ -1,8 +1,8 @@
 # Google Shopping product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Litescrape ranks first in our benchmark, with an Overall score of 71.9 out of 100. Litescrape scores 46 out of 100 for accuracy. Litescrape's plan "top-up from $10" costs $0.15 per 1,000 products. We rank 8 providers. We last tested them on 2026-11-26.
+Litescrape ranks first in our benchmark, with an Overall score of 71.9 out of 100. Litescrape scores 46 out of 100 for accuracy. On accuracy alone, kwery scores highest: 64 out of 100. Litescrape's plan "top-up from $10" costs $0.15 per 1,000 products. We rank 8 providers. We last tested them on 2026-11-26. Our price sheet lists 32 Google Shopping product API providers: [Google Shopping product API pricing](https://datacircle.dev/google-shopping-product-api-pricing).
 
 Every plan below is on our ranking page, [Google Shopping product API: best providers in 2026](https://datacircle.dev/best-google-shopping-product-api).
 

@@ -1,8 +1,8 @@
 # Address autocomplete API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-PostGrid ranks first in our benchmark, with an Overall score of 87.2 out of 100. PostGrid scores 77 out of 100 for accuracy. PostGrid's plan "$84 monthly, International Essential" costs $0 extra per 1,000 searches. The $84 monthly price covers any number of searches. We rank 30 providers. We last tested them on 2026-11-24.
+PostGrid ranks first in our benchmark, with an Overall score of 87.2 out of 100. PostGrid scores 77 out of 100 for accuracy. On accuracy alone, OpenGeocoding scores highest: 78 out of 100. PostGrid's plan "$84 monthly, International Essential" costs $0 extra per 1,000 searches. The $84 monthly price covers any number of searches. We rank 30 providers. We last tested them on 2026-11-24. Our price sheet lists 80 address autocomplete API providers: [Address autocomplete API pricing](https://datacircle.dev/address-autocomplete-api-pricing).
 
 Every plan below is on our ranking page, [Address autocomplete API: best providers in 2026](https://datacircle.dev/best-address-autocomplete-api).
 
@@ -14,7 +14,7 @@ Every plan below is on our ranking page, [Address autocomplete API: best provide
 | 4 | [companydata.dk](https://datacircle.dev/address-autocomplete-apis/companydata-dk/free-no-key) | free, No key | 76.8 | 61 | $0.00 per 1,000 searches | 2026-11-14 |
 | 5 | [HERE](https://datacircle.dev/address-autocomplete-apis/here/pay-as-you-go-base-plan-0-to-30000-requests-a-month) | pay as you go, Base plan, 0 to 30,000 requests a month | 72.3 | 49 | $0.00 per 1,000 searches | 2026-11-09 |
 | 6 | [2GIS](https://datacircle.dev/address-autocomplete-apis/2gis/30000-monthly) | ₽30,000 (about $358) monthly | 70.5 | 73 | $0.36 per 1,000 searches | 2026-11-09 |
-| 7 | [Moradas](https://datacircle.dev/address-autocomplete-apis/moradas/free) | free | 70.3 | 47 | $0.00 per 1,000 searches | 2026-11-10 |
+| 7 | [Moradas](https://datacircle.dev/address-autocomplete-apis/moradas/free) | free | 70.3 | 47 | $0.00 per 1,000 searches |  |
 | 8 | [Acuris](https://datacircle.dev/address-autocomplete-apis/acuris/249-monthly-north-america-pro) | $249 monthly, North America Pro | 67.9 | 75 | $2.49 per 1,000 searches | 2026-11-13 |
 | 9 | [PickPoint](https://datacircle.dev/address-autocomplete-apis/pickpoint/50-monthly) | $50 monthly | 67.3 | 74 | $0.033 per 1,000 searches | 2026-11-13 |
 | 10 | [Addressable](https://datacircle.dev/address-autocomplete-apis/addressable/47-monthly) | $47 monthly | 59.3 | 66 | $0.31 per 1,000 searches | 2026-11-13 |

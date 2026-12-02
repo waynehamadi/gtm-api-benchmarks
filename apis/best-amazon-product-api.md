@@ -1,8 +1,8 @@
 # Amazon product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Logimu ranks first in our benchmark, with an Overall score of 71.5 out of 100. Logimu scores 51 out of 100 for accuracy. Logimu's plan "$125 monthly, Growth, Product from the warehouse" costs $0.16 per 1,000 products. We rank 50 providers. We last tested them on 2026-11-24.
+Logimu ranks first in our benchmark, with an Overall score of 71.5 out of 100. Logimu scores 51 out of 100 for accuracy. On accuracy alone, kwery scores highest: 70 out of 100. Logimu's plan "$125 monthly, Growth, Product from the warehouse" costs $0.16 per 1,000 products. We rank 50 providers. We last tested them on 2026-11-24.
 
 Every plan below is on our ranking page, [Amazon product API: best providers in 2026](https://datacircle.dev/best-amazon-product-api).
 

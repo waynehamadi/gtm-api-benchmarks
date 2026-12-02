@@ -1,8 +1,8 @@
 # Do-not-call check API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-TPSCheck ranks first in our benchmark, with an Overall score of 71.6 out of 100. TPSCheck scores 100 out of 100 for accuracy. TPSCheck's plan "£199 (about $265) monthly, Business" costs $0.53 per 1,000 numbers. We rank 5 providers. We last tested them on 2026-11-17.
+TPSCheck ranks first in our benchmark, with an Overall score of 71.6 out of 100. TPSCheck scores 100 out of 100 for accuracy. TPSCheck's plan "£199 (about $265) monthly, Business" costs $0.53 per 1,000 numbers. We rank 5 providers. We last tested them on 2026-11-17. Our price sheet lists 37 do-not-call check API providers: [Do-not-call check API pricing](https://datacircle.dev/do-not-call-check-api-pricing).
 
 Every plan below is on our ranking page, [Do-not-call check API: best providers in 2026](https://datacircle.dev/best-do-not-call-check-api).
 

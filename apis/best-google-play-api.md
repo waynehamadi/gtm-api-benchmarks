@@ -1,8 +1,8 @@
 # Google Play API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-AppSkyline ranks first in our benchmark, with an Overall score of 82.9 out of 100. AppSkyline scores 81 out of 100 for accuracy. AppSkyline's plan "free" costs $0.00 per 1,000 apps. We rank 14 providers. We last tested them on 2026-12-02.
+AppSkyline ranks first in our benchmark, with an Overall score of 82.9 out of 100. AppSkyline scores 81 out of 100 for accuracy. On accuracy alone, Zembra scores highest: 88 out of 100. AppSkyline's plan "free" costs nothing. We rank 14 providers. We last tested them on 2026-12-02. Our price sheet lists 70 Google Play API providers: [Google Play API pricing](https://datacircle.dev/google-play-api-pricing).
 
 Every plan below is on our ranking page, [Google Play API: best providers in 2026](https://datacircle.dev/best-google-play-api).
 
@@ -12,7 +12,7 @@ Every plan below is on our ranking page, [Google Play API: best providers in 202
 | 2 | [Scrappa](https://datacircle.dev/google-play-apis/scrappa/10-pack) | $10 pack | 79.7 | 64 | $0.30 per 1,000 apps | 2026-11-08 |
 | 3 | [Stophy](https://datacircle.dev/google-play-apis/stophy/top-up-from-500) | top-up from $500 | 74.3 | 76 | $1.20 per 1,000 apps | 2026-11-08 |
 | 4 | [apiapk](https://datacircle.dev/google-play-apis/apiapk/29-monthly-starter-get-app) | $29 monthly, Starter | 69.5 | 76 | $0.19 per 1,000 apps | 2026-11-08 |
-| 5 | [ASORadar](https://datacircle.dev/google-play-apis/asoradar/top-up-developer) | top-up, Developer | 60.9 | 85 | $1.00 per 1,000 apps | 2026-12-02 |
+| 5 | [ASORadar](https://datacircle.dev/google-play-apis/asoradar/top-up-developer) | top-up, Developer | 62.1 | 87 | $1.00 per 1,000 apps | 2026-12-02 |
 | 6 | [ScraperCompany](https://datacircle.dev/google-play-apis/scrapercompany/20-pack) | $20 pack | 57.7 | 78 | $4.00 per 1,000 apps | 2026-11-16 |
 | 7 | [DataForSEO](https://datacircle.dev/google-play-apis/dataforseo/top-up-from-50-pay-as-you-go-post-v3-app-data-google-app-info-task-post-setting-google-app-info-tasks-standard-queue) | top-up from $50, Pay as you go, Setting Google App Info Tasks (standard queue) | 54 | 63 | $0.60 per 1,000 apps | 2026-10-30 |
 | 8 | [Zembra](https://datacircle.dev/google-play-apis/zembra/top-up-from-12) | top-up from $12 | 53.2 | 88 | $50.00 per 1,000 apps | 2026-10-30 |

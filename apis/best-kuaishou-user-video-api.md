@@ -1,8 +1,8 @@
 # Kuaishou user video API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Finewisdom ranks first in our benchmark, with an Overall score of 49.9 out of 100. Finewisdom scores 84 out of 100 for accuracy. We rank 3 providers. We last tested them on 2026-11-26.
+Finewisdom ranks first in our benchmark, with an Overall score of 49.9 out of 100. Finewisdom scores 84 out of 100 for accuracy. We rank 3 providers. We last tested them on 2026-11-26. Our price sheet lists 21 Kuaishou user video API providers: [Kuaishou user video API pricing](https://datacircle.dev/kuaishou-user-video-api-pricing).
 
 Every plan below is on our ranking page, [Kuaishou user video API: best providers in 2026](https://datacircle.dev/best-kuaishou-user-video-api).
 

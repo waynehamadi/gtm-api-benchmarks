@@ -1,8 +1,8 @@
 # Twitch clip API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 78.7 out of 100. Scrappa scores 69 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 clips. We rank 6 providers. We last tested them on 2026-11-24.
+Scrappa ranks first in our benchmark, with an Overall score of 78.7 out of 100. Scrappa scores 69 out of 100 for accuracy. On accuracy alone, ScrapeCreators and SociaVault score highest, with 100 out of 100 each. Scrappa's plan "$10 pack" costs $0.30 per 1,000 clips. We rank 6 providers. We last tested them on 2026-11-24. Our price sheet lists 24 Twitch clip API providers: [Twitch clip API pricing](https://datacircle.dev/twitch-clip-api-pricing).
 
 Every plan below is on our ranking page, [Twitch clip API: best providers in 2026](https://datacircle.dev/best-twitch-clip-api).
 

@@ -1,8 +1,8 @@
 # Zhihu profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-AnyAPI ranks first in our benchmark, with an Overall score of 77.1 out of 100. AnyAPI scores 98 out of 100 for accuracy. AnyAPI's plan "top-up from $10" costs $1.20 per 1,000 profiles. We rank 3 providers. We last tested them on 2026-11-16.
+AnyAPI ranks first in our benchmark, with an Overall score of 77.1 out of 100. AnyAPI scores 98 out of 100 for accuracy. AnyAPI's plan "top-up from $10" costs $1.20 per 1,000 profiles. We rank 3 providers. We last tested them on 2026-11-16. Our price sheet lists 18 Zhihu profile API providers: [Zhihu profile API pricing](https://datacircle.dev/zhihu-profile-api-pricing).
 
 Every plan below is on our ranking page, [Zhihu profile API: best providers in 2026](https://datacircle.dev/best-zhihu-profile-api).
 

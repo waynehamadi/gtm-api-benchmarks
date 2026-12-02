@@ -1,8 +1,8 @@
 # App Store API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Apple ranks first in our benchmark, with an Overall score of 82.4 out of 100. Apple scores 64 out of 100 for accuracy. Apple's plan "free" costs $0.00 per 1,000 apps. We rank 23 providers. We last tested them on 2026-12-01.
+Apple ranks first in our benchmark, with an Overall score of 82.4 out of 100. Apple scores 64 out of 100 for accuracy. On accuracy alone, AppSigma's "Get a single iOS application by App Store ID, full" call scores highest: 79 out of 100. Apple's plan "free" costs nothing. We rank 23 providers. We last tested them on 2026-12-01. Our price sheet lists 78 App Store API providers: [App Store API pricing](https://datacircle.dev/app-store-api-pricing).
 
 Every plan below is on our ranking page, [App Store API: best providers in 2026](https://datacircle.dev/best-app-store-api).
 

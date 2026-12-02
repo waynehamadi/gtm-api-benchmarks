@@ -1,8 +1,8 @@
 # Xiaohongshu note API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-EveryInfra ranks first in our benchmark, with an Overall score of 86.7 out of 100. EveryInfra scores 89 out of 100 for accuracy. EveryInfra's plan "$10 pack" costs $5.56 per 1,000 notes. We rank 7 providers. We last tested them on 2026-11-26.
+EveryInfra ranks first in our benchmark, with an Overall score of 86.7 out of 100. EveryInfra scores 89 out of 100 for accuracy. On accuracy alone, Finewisdom scores highest: 93 out of 100. EveryInfra's plan "$10 pack" costs $5.56 per 1,000 notes. We rank 7 providers. We last tested them on 2026-11-26.
 
 Every plan below is on our ranking page, [Xiaohongshu note API: best providers in 2026](https://datacircle.dev/best-xiaohongshu-note-api).
 

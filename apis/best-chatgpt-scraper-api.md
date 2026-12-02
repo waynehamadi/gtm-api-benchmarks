@@ -1,8 +1,8 @@
 # ChatGPT scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 75.1 out of 100. Scrappa scores 51 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 answers. We rank 21 providers. We last tested them on 2026-11-24.
+Scrappa ranks first in our benchmark, with an Overall score of 75.1 out of 100. Scrappa scores 51 out of 100 for accuracy. On accuracy alone, DataForSEO scores highest: 57 out of 100. Scrappa's plan "$10 pack" costs $0.30 per 1,000 answers. We rank 21 providers. We last tested them on 2026-11-24. Our price sheet lists 116 ChatGPT scraper API providers: [ChatGPT scraper API pricing](https://datacircle.dev/chatgpt-scraper-api-pricing).
 
 Every plan below is on our ranking page, [ChatGPT scraper API: best providers in 2026](https://datacircle.dev/best-chatgpt-scraper-api).
 
@@ -17,7 +17,7 @@ Every plan below is on our ranking page, [ChatGPT scraper API: best providers in
 | 7 | [Rankshift](https://datacircle.dev/chatgpt-scraper-apis/rankshift/77-monthly) | €77 monthly | 45.4 | 45 | $18.24 per 1,000 answers | 2026-11-16 |
 | 8 | [ScrapeLLM](https://datacircle.dev/chatgpt-scraper-apis/scrapellm/499-monthly) | $499 monthly | 40.5 | 29 | $1.50 per 1,000 answers | 2026-11-08 |
 | 9 | [Seomator](https://datacircle.dev/chatgpt-scraper-apis/seomator/49-monthly-starter-get-v1-projects-id-answers-answerid) | $49 monthly, Starter, One answer | 36.6 | 49 | $1,225.00 per 1,000 answers | 2026-11-22 |
-| 10 | [AI Peekaboo](https://datacircle.dev/chatgpt-scraper-apis/ai-peekaboo/30-monthly-the-only-plan-1-brand-40-prompts-3-ai-models-every-2-days-get-brands-brandid-prompts-promptid) | $30 monthly, The Only Plan (1 brand, 40 prompts, 3 AI models, every 2 days) | 47.4 | 21 | $3.33 per 1,000 answers | 2026-11-24 |
+| 10 | [AI Peekaboo](https://datacircle.dev/chatgpt-scraper-apis/ai-peekaboo/30-monthly-the-only-plan-1-brand-40-prompts-3-ai-models-every-2-days-get-brands-brandid-prompts-promptid) | $30 monthly, The Only Plan (1 brand, 40 prompts, 3 AI models, every 2 days) | 47.4 | 21 | $0 extra per 1,000 answers. AI Peekaboo adds no charge per call to the $30 monthly price | 2026-11-24 |
 | 11 | [Novada](https://datacircle.dev/chatgpt-scraper-apis/novada/20-monthly) | $20 monthly | 39.1 | 23 | $1.60 per 1,000 answers | 2026-11-08 |
 | 12 | [MentionsAPI](https://datacircle.dev/chatgpt-scraper-apis/mentionsapi/3-pack) | $3 pack | 30.9 | 21 | $105.00 per 1,000 answers | 2026-11-08 |
 | 13 | [Nimble](https://datacircle.dev/chatgpt-scraper-apis/nimble/pay-as-you-go-post-v2-extract-templates-run) | pay as you go, Run Extract Template (chatgpt) | 30.8 | 28 | $3.00 per 1,000 answers | 2026-11-08 |

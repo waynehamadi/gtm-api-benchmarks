@@ -1,8 +1,8 @@
 # TikTok Shop product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-SocialTap ranks first in our benchmark, with an Overall score of 79.8 out of 100. SocialTap scores 80 out of 100 for accuracy. SocialTap's plan "$225 monthly" costs $1.13 per 1,000 products. We rank 13 providers. We last tested them on 2026-11-27.
+SocialTap ranks first in our benchmark, with an Overall score of 79.8 out of 100. SocialTap scores 80 out of 100 for accuracy. On accuracy alone, FetchGoblin scores highest: 82 out of 100. SocialTap's plan "$225 monthly" costs $1.13 per 1,000 products. We rank 13 providers. We last tested them on 2026-11-27.
 
 Every plan below is on our ranking page, [TikTok Shop product API: best providers in 2026](https://datacircle.dev/best-tiktok-shop-product-api).
 

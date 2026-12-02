@@ -1,8 +1,8 @@
 # Bluesky profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-ScrapeAtlas ranks first in our benchmark, with an Overall score of 90.5 out of 100. ScrapeAtlas scores 100 out of 100 for accuracy. ScrapeAtlas's plan "$19 pack, Starter, Get Bluesky profiles in a batch" costs $0.076 per 1,000 profiles. We rank 12 providers. We last tested them on 2026-11-10.
+ScrapeAtlas ranks first in our benchmark, with an Overall score of 90.5 out of 100. ScrapeAtlas scores 100 out of 100 for accuracy. ScrapeAtlas's plan "$19 pack, Starter, Get Bluesky profiles in a batch" costs $0.076 per 1,000 profiles. We rank 12 providers. We last tested them on 2026-11-10. Our price sheet lists 52 Bluesky profile API providers: [Bluesky profile API pricing](https://datacircle.dev/bluesky-profile-api-pricing).
 
 Every plan below is on our ranking page, [Bluesky profile API: best providers in 2026](https://datacircle.dev/best-bluesky-profile-api).
 

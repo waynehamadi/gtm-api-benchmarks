@@ -1,14 +1,14 @@
 # Similar people API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Reverse Contact ranks first in our benchmark, with an Overall score of 47.5 out of 100. Reverse Contact scores 14 out of 100 for accuracy. Reverse Contact's plan "$449 monthly" costs $0.15 per 1,000 people. We rank 3 providers. We last tested them on 2026-10-27.
+Reverse Contact ranks first in our benchmark, with an Overall score of 47.5 out of 100. Reverse Contact scores 14 out of 100 for accuracy. On accuracy alone, DiscoLike scores highest: 15 out of 100. Reverse Contact's plan "$449 monthly" costs $0 extra per 1,000 people. Reverse Contact adds no charge per call to the $449 monthly price. We rank 3 providers. We last tested them on 2026-10-27. Our price sheet lists 24 similar people API providers: [Similar people API pricing](https://datacircle.dev/similar-people-api-pricing).
 
 Every plan below is on our ranking page, [Similar people API: best providers in 2026](https://datacircle.dev/best-similar-people-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Reverse Contact](https://datacircle.dev/similar-people-apis/reverse-contact/449-monthly) | $449 monthly | 47.5 | 14 | $0.15 per 1,000 people | 2026-10-26 |
+| 1 | [Reverse Contact](https://datacircle.dev/similar-people-apis/reverse-contact/449-monthly) | $449 monthly | 47.5 | 14 | $0 extra per 1,000 people. Reverse Contact adds no charge per call to the $449 monthly price | 2026-10-26 |
 | 2 | [DiscoLike](https://datacircle.dev/similar-people-apis/discolike/399-monthly) | $399 monthly | 32.6 | 15 | $2.50 per 1,000 people | 2026-10-27 |
 | 3 | [Anysite](https://datacircle.dev/similar-people-apis/anysite/300-monthly) | $300 monthly | 23.5 | 1 | $1.58 per 1,000 people | 2026-10-25 |
 

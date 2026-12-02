@@ -1,8 +1,8 @@
 # Weibo post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scavio ranks first in our benchmark, with an Overall score of 91.3 out of 100. Scavio scores 99 out of 100 for accuracy. Scavio's plan "$500 monthly" costs $1.00 per 1,000 posts. We rank 8 providers. We last tested them on 2026-11-26.
+Scavio ranks first in our benchmark, with an Overall score of 91.3 out of 100. Scavio scores 99 out of 100 for accuracy. On accuracy alone, JustOneAPI scores highest: 100 out of 100. Scavio's plan "$500 monthly" costs $1.00 per 1,000 posts. We rank 8 providers. We last tested them on 2026-11-26. Our price sheet lists 34 Weibo post API providers: [Weibo post API pricing](https://datacircle.dev/weibo-post-api-pricing).
 
 Every plan below is on our ranking page, [Weibo post API: best providers in 2026](https://datacircle.dev/best-weibo-post-api).
 

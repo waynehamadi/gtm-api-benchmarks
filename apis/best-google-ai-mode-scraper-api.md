@@ -1,8 +1,8 @@
 # Google AI Mode scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Serpbit ranks first in our benchmark, with an Overall score of 65.2 out of 100. Serpbit scores 37 out of 100 for accuracy. Serpbit's plan "$350 monthly" costs $0.88 per 1,000 answers. We rank 23 providers. We last tested them on 2026-11-23.
+Serpbit ranks first in our benchmark, with an Overall score of 65.2 out of 100. Serpbit scores 37 out of 100 for accuracy. On accuracy alone, Seomator scores highest: 69 out of 100. Serpbit's plan "$350 monthly" costs $0.88 per 1,000 answers. We rank 23 providers. We last tested them on 2026-11-23. Our price sheet lists 106 Google AI Mode scraper API providers: [Google AI Mode scraper API pricing](https://datacircle.dev/google-ai-mode-scraper-api-pricing).
 
 Every plan below is on our ranking page, [Google AI Mode scraper API: best providers in 2026](https://datacircle.dev/best-google-ai-mode-scraper-api).
 

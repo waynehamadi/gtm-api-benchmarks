@@ -1,8 +1,8 @@
 # Phone finder API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-MillionPhones ranks first in our benchmark, with an Overall score of 68.4 out of 100. MillionPhones scores 47 out of 100 for accuracy. MillionPhones's plan "$300 monthly, Pro 40,000 credits/mo" costs $75.00 per 1,000 numbers. We rank 61 providers. We last tested them on 2026-11-26.
+MillionPhones ranks first in our benchmark, with an Overall score of 68.4 out of 100. MillionPhones scores 47 out of 100 for accuracy. On accuracy alone, Listar scores highest: 60 out of 100. MillionPhones's plan "$300 monthly, Pro 40,000 credits/mo" costs $75.00 per 1,000 numbers. We rank 61 providers. We last tested them on 2026-11-26. Our price sheet lists 224 phone finder API providers: [Phone finder API pricing](https://datacircle.dev/phone-finder-api-pricing).
 
 Every plan below is on our ranking page, [Phone finder API: best providers in 2026](https://datacircle.dev/best-phone-finder-api).
 
@@ -43,7 +43,7 @@ Every plan below is on our ranking page, [Phone finder API: best providers in 20
 | 33 | [DataForB2B](https://datacircle.dev/find-phone-apis/dataforb2b/99-monthly) | $99 monthly | 46.1 | 20 | $150.00 per 1,000 numbers | 2026-10-25 |
 | 34 | [BetterContact](https://datacircle.dev/find-phone-apis/bettercontact/199-monthly) | $199 monthly | 35.9 | 20 | $398.00 per 1,000 numbers | 2026-11-06 |
 | 35 | [Hirebase](https://datacircle.dev/find-phone-apis/hirebase/pay-as-you-go) | pay as you go | 34.2 | 27 | $400.00 per 1,000 numbers | 2026-10-28 |
-| 36 | [LeadOcean](https://datacircle.dev/find-phone-apis/leadocean/497-monthly-agency-get-v1-people-phone) | $497 monthly, Agency | 64 | 13 | $0.017 per 1,000 numbers | 2026-11-14 |
+| 36 | [LeadOcean](https://datacircle.dev/find-phone-apis/leadocean/497-monthly-agency-get-v1-people-phone) | $497 monthly, Agency | 64 | 13 | $0 extra per 1,000 numbers. LeadOcean adds no charge per call to the $497 monthly price | 2026-11-14 |
 | 37 | [LeadMCP](https://datacircle.dev/find-phone-apis/leadmcp/49-monthly) | $49 monthly | 56.5 | 13 | $0.049 per 1,000 numbers | 2026-11-06 |
 | 38 | [LeadMagic](https://datacircle.dev/find-phone-apis/leadmagic/499-monthly) | $499 monthly | 56 | 13 | $49.90 per 1,000 numbers | 2026-10-27 |
 | 39 | [Kendo](https://datacircle.dev/find-phone-apis/kendo/129-monthly) | $129 monthly | 52.7 | 7 | $64.50 per 1,000 numbers | 2026-10-28 |
@@ -64,7 +64,7 @@ Every plan below is on our ranking page, [Phone finder API: best providers in 20
 | 54 | [Swordfish](https://datacircle.dev/find-phone-apis/swordfish/299-monthly) | $299 monthly | 6.9 | 7 |  | 2026-11-16 |
 | 55 | [Enrich Layer](https://datacircle.dev/find-phone-apis/enrich-layer/10-pack) | $10 pack | 0 | 0 | $100.00 per 1,000 numbers | 2026-10-21 |
 | 56 | [Leadscart](https://datacircle.dev/find-phone-apis/leadscart/29-monthly) | $29 monthly | 0 | 0 | $14.50 per 1,000 numbers | 2026-10-26 |
-| 57 | [Loopster](https://datacircle.dev/find-phone-apis/loopster/449-monthly) | $449 monthly | 0 | 0 | $0.30 per 1,000 numbers | 2026-11-10 |
+| 57 | [Loopster](https://datacircle.dev/find-phone-apis/loopster/449-monthly) | $449 monthly | 0 | 0 | $0 extra per 1,000 numbers. Loopster adds no charge per call to the $449 monthly price | 2026-11-10 |
 | 58 | [MyEmailVerifier](https://datacircle.dev/find-phone-apis/myemailverifier/top-up-from-4) | top-up from $4 | 0 | 0 | $57.14 per 1,000 numbers | 2026-11-26 |
 | 59 | [OneShot](https://datacircle.dev/find-phone-apis/oneshot/pay-as-you-go) | pay as you go | 0 | 0 | $105.00 per 1,000 numbers | 2026-10-29 |
 | 60 | [QuickEnrich](https://datacircle.dev/find-phone-apis/quickenrich/29-monthly) | $29 monthly | 0 | 0 | $4.83 per 1,000 numbers | 2026-10-25 |
