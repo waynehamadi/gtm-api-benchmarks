@@ -1,6 +1,6 @@
 # Twitch profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 Twitch ranks first in our benchmark, with an Overall score of 80.2 out of 100. Twitch scores 71 out of 100 for accuracy. Twitch's plan "free" costs $0.00 per 1,000 profiles. We rank 16 providers. We last tested them on 2026-11-30.
 

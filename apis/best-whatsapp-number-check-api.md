@@ -1,6 +1,6 @@
 # WhatsApp number check API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 NumRadar ranks first in our benchmark, with an Overall score of 73.6 out of 100. NumRadar scores 100 out of 100 for accuracy. NumRadar's plan "€249 monthly, Enterprise" costs $0.93 per 1,000 numbers. We rank 4 providers. We last tested them on 2026-11-14.
 

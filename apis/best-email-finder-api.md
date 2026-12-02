@@ -1,6 +1,6 @@
 # Email finder API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 84.2 out of 100. GetProspect scores 89 out of 100 for accuracy. GetProspect's plan "$399 monthly, Growth 50k" costs $7.98 per 1,000 emails. We rank 149 providers. We last tested them on 2026-11-29.
 
@@ -9,16 +9,16 @@ Every plan below is on our ranking page, [Email finder API: best providers in 20
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [GetProspect](https://datacircle.dev/find-email-apis/getprospect/399-monthly-growth-50k-post-v2-email-find) | $399 monthly, Growth 50k | 84.2 | 89 | $7.98 per 1,000 emails | 2026-11-27 |
-| 2 | [WizLeads](https://datacircle.dev/find-email-apis/wizleads/449-quarterly-cartel-get-email-find-email) | $449 quarterly, Cartel | 78.2 | 89 | $4.49 per 1,000 emails | 2026-11-12 |
+| 2 | [WizLeads](https://datacircle.dev/find-email-apis/wizleads/449-quarterly-cartel-get-email-find-email) | $449 quarterly, Cartel | 78.3 | 89 | $4.49 per 1,000 emails | 2026-11-12 |
 | 3 | [DataForB2B](https://datacircle.dev/find-email-apis/dataforb2b/499-monthly-growth-post-enrich-profile-5000000-results-a-month) | $499 monthly, Growth | 78.1 | 79 | $0.10 per 1,000 emails | 2026-11-12 |
-| 4 | [Emelia](https://datacircle.dev/find-email-apis/emelia/499-monthly) | $499 monthly, 100,000 credits per month | 76.6 | 88 | $4.99 per 1,000 emails | 2026-10-22 |
+| 4 | [Emelia](https://datacircle.dev/find-email-apis/emelia/499-monthly) | $499 monthly, 100,000 credits per month | 76.7 | 88 | $4.99 per 1,000 emails | 2026-10-22 |
 | 5 | [Skael](https://datacircle.dev/find-email-apis/skael/top-up-credit-top-up-post-api-enrichments-find-email-person) | top-up, Credit top-up | 75.3 | 97 | $16.88 per 1,000 emails | 2026-11-24 |
 | 6 | [FinalScout](https://datacircle.dev/find-email-apis/finalscout/300-pack-50000-credits-post-v1-find-professional-single) | $300 pack, 50,000 Credits, Find email address via the full name and company domain for a contact | 74.5 | 81 | $6.00 per 1,000 emails | 2026-11-27 |
 | 7 | [DiscoLike](https://datacircle.dev/find-email-apis/discolike/399-monthly-team-post-email-find) | $399 monthly, Team | 73.7 | 73 | $2.50 per 1,000 emails | 2026-11-12 |
 | 8 | [Anymail Finder](https://datacircle.dev/find-email-apis/anymail-finder/499-monthly) | $499 monthly | 73.4 | 91 | $9.98 per 1,000 emails | 2026-11-27 |
 | 9 | [Enrich.so](https://datacircle.dev/find-email-apis/enrich-so/499-monthly) | $499 monthly, Pro | 72.9 | 65 | $2.00 per 1,000 emails | 2026-10-21 |
-| 10 | [Voila Norbert](https://datacircle.dev/find-email-apis/voila-norbert/499-monthly) | $499 monthly | 72.3 | 94 | $9.98 per 1,000 emails | 2026-10-21 |
-| 11 | [Skrapp](https://datacircle.dev/find-email-apis/skrapp/349-monthly-enterprise-50k-get-api-v2-find) | $349 monthly, Enterprise 50K | 71.9 | 75 | $6.98 per 1,000 emails | 2026-10-21 |
+| 10 | [Voila Norbert](https://datacircle.dev/find-email-apis/voila-norbert/499-monthly) | $499 monthly | 72.4 | 94 | $9.98 per 1,000 emails | 2026-10-21 |
+| 11 | [Skrapp](https://datacircle.dev/find-email-apis/skrapp/349-monthly-enterprise-50k-get-api-v2-find) | $349 monthly, Enterprise 50K | 72 | 75 | $6.98 per 1,000 emails | 2026-10-21 |
 | 12 | [Sealch](https://datacircle.dev/find-email-apis/sealch/33-monthly) | $33 monthly | 71.6 | 67 | $3.30 per 1,000 emails | 2026-10-25 |
 | 13 | [Skrap](https://datacircle.dev/find-email-apis/skrap/199-monthly-enterprise-75000-credits-post-api-v2-find-email) | $199 monthly, Enterprise 75,000 credits | 71.1 | 65 | $2.65 per 1,000 emails | 2026-11-12 |
 | 14 | [RouterGrowth](https://datacircle.dev/find-email-apis/routergrowth/499-monthly) | $499 monthly | 70.7 | 89 | $13.88 per 1,000 emails | 2026-10-25 |
@@ -29,13 +29,13 @@ Every plan below is on our ranking page, [Email finder API: best providers in 20
 | 19 | [Hunter](https://datacircle.dev/find-email-apis/hunter/299-monthly-scale-get-email-finder) | $299 monthly, Scale | 67.2 | 73 | $11.96 per 1,000 emails | 2026-11-21 |
 | 20 | [VeriMails](https://datacircle.dev/find-email-apis/verimails/300-monthly-agency-post-api-find-email) | $300 monthly, Agency | 67 | 58 | $4.00 per 1,000 emails | 2026-10-21 |
 | 21 | [ScrapeLi](https://datacircle.dev/find-email-apis/scrapeli/12-monthly) | $12 monthly | 66.9 | 50 | $4.00 per 1,000 emails | 2026-11-12 |
-| 22 | [Argorant](https://datacircle.dev/find-email-apis/argorant/499-pack-pay-as-you-go-100000-credits-post-api-v1-email-finder-find) | $499 pack, Pay-as-you-go 100,000 credits, Find a work email | 66.6 | 71 | $4.99 per 1,000 emails | 2026-10-28 |
+| 22 | [Argorant](https://datacircle.dev/find-email-apis/argorant/499-pack-pay-as-you-go-100000-credits-post-api-v1-email-finder-find) | $499 pack, Pay-as-you-go 100,000 credits, Find a work email | 66.7 | 71 | $4.99 per 1,000 emails | 2026-10-28 |
 | 23 | [Prime Verifier](https://datacircle.dev/find-email-apis/prime-verifier/368-monthly-monthly-500000-credits-post-v1-finder) | $368 monthly, Monthly 500,000 credits | 66.5 | 62 | $7.36 per 1,000 emails | 2026-11-06 |
 | 24 | [ApiOne](https://datacircle.dev/find-email-apis/apione/499-monthly) | $499 monthly | 65.7 | 55 | $4.99 per 1,000 emails | 2026-11-20 |
 | 25 | [Leadsforge](https://datacircle.dev/find-email-apis/leadsforge/219-monthly-essential-plan-extra-credits-25000-mo-post-enrichment-email) | $219 monthly, Essential Plan + Extra credits (25,000/mo) | 65.5 | 57 | $8.76 per 1,000 emails | 2026-11-17 |
 | 26 | [Snov.io](https://datacircle.dev/find-email-apis/snov-io/369-monthly) | $369 monthly, Pro L | 65.2 | 60 | $7.38 per 1,000 emails | 2026-10-29 |
 | 27 | [Enrow](https://datacircle.dev/find-email-apis/enrow/87-monthly) | $87 monthly, Pro | 65.1 | 61 | $8.70 per 1,000 emails | 2026-11-12 |
-| 28 | [Fiber AI](https://datacircle.dev/find-email-apis/fiber-ai/300-monthly-prospector-post-v1-contact-details-basic-work-email) | $300 monthly, Prospector | 64.6 | 82 | $20.00 per 1,000 emails | 2026-10-20 |
+| 28 | [Fiber AI](https://datacircle.dev/find-email-apis/fiber-ai/300-monthly-prospector-post-v1-contact-details-basic-work-email) | $300 monthly, Prospector | 64.7 | 82 | $20.00 per 1,000 emails | 2026-10-20 |
 | 29 | [LeadMagic](https://datacircle.dev/find-email-apis/leadmagic/499-monthly) | $499 monthly, Professional | 63.8 | 63 | $9.98 per 1,000 emails | 2026-11-12 |
 | 30 | [OrbiSearch](https://datacircle.dev/find-email-apis/orbisearch/207-pack-enterprise-post-v1-email-lookup) | $207 pack, Enterprise | 63.6 | 89 | $2.07 per 1,000 emails | 2026-11-12 |
 | 31 | [Prospeo](https://datacircle.dev/find-email-apis/prospeo/249-monthly-pro-post-enrich-person-enrich-person) | $249 monthly, Pro | 63.6 | 52 | $16.60 per 1,000 emails | 2026-11-20 |
@@ -49,11 +49,11 @@ Every plan below is on our ranking page, [Email finder API: best providers in 20
 | 39 | [Piloterr](https://datacircle.dev/find-email-apis/piloterr/49-monthly) | $49 monthly | 59.7 | 71 | $2.72 per 1,000 emails | 2026-11-12 |
 | 40 | [BetterContact](https://datacircle.dev/find-email-apis/bettercontact/199-monthly) | $199 monthly | 58.4 | 89 | $39.80 per 1,000 emails | 2026-11-12 |
 | 41 | [RelentlessIdentity](https://datacircle.dev/find-email-apis/relentlessidentity/99-monthly-post-client-attempt) | $99 monthly | 57.6 | 63 | $19.77 per 1,000 emails | 2026-11-12 |
-| 42 | [Reverse Contact](https://datacircle.dev/find-email-apis/reverse-contact/500-pack) | $500 pack | 57.3 | 81 | $37.50 per 1,000 emails | 2026-11-12 |
-| 43 | [ProspectAPIs](https://datacircle.dev/find-email-apis/prospectapis/top-up-from-500) | top-up from $500 | 57.3 | 53 | $12.50 per 1,000 emails | 2026-10-26 |
+| 42 | [ProspectAPIs](https://datacircle.dev/find-email-apis/prospectapis/top-up-from-500) | top-up from $500 | 57.4 | 53 | $12.50 per 1,000 emails | 2026-10-26 |
+| 43 | [Reverse Contact](https://datacircle.dev/find-email-apis/reverse-contact/500-pack) | $500 pack | 57.3 | 81 | $37.50 per 1,000 emails | 2026-11-12 |
 | 44 | [ZeroBounce](https://datacircle.dev/find-email-apis/zerobounce/99-monthly) | $99 monthly | 56.8 | 78 | $9.90 per 1,000 emails | 2026-11-12 |
 | 45 | [Bytemine](https://datacircle.dev/find-email-apis/bytemine/top-up-from-0-50) | top-up from $0.50 | 56.5 | 71 | $10.00 per 1,000 emails | 2026-11-12 |
-| 46 | [Baseloop](https://datacircle.dev/find-email-apis/baseloop/149-monthly) | €149 monthly | 56.3 | 79 | $33.53 per 1,000 emails | 2026-11-23 |
+| 46 | [Baseloop](https://datacircle.dev/find-email-apis/baseloop/149-monthly) | €149 monthly | 56.4 | 79 | $33.53 per 1,000 emails | 2026-11-23 |
 | 47 | [Pipecorn](https://datacircle.dev/find-email-apis/pipecorn/49-monthly-build-3000-credits-a-month-post-contacts-single-enrich-synchronous-single-contact-enrichment) | $49 monthly, Build, 3,000 credits a month | 56 | 79 | $49.00 per 1,000 emails | 2026-11-12 |
 | 48 | [treg](https://datacircle.dev/find-email-apis/treg/top-up-from-10) | top-up from $10, Top-up of $10 to $49 | 56 | 63 | $5.82 per 1,000 emails | 2026-11-12 |
 | 49 | [SyncGTM](https://datacircle.dev/find-email-apis/syncgtm/249-monthly) | $249 monthly | 54.3 | 60 | $24.90 per 1,000 emails | 2026-11-13 |
@@ -70,20 +70,20 @@ Every plan below is on our ranking page, [Email finder API: best providers in 20
 | 60 | [Nock](https://datacircle.dev/find-email-apis/nock/r-799-monthly) | R$799 (about $157) monthly, Growth | 49.3 | 69 | $58.95 per 1,000 emails | 2026-11-12 |
 | 61 | [Manifold](https://datacircle.dev/find-email-apis/manifold/29-monthly) | $29 monthly | 49.2 | 82 | $135.33 per 1,000 emails | 2026-11-10 |
 | 62 | [Listar](https://datacircle.dev/find-email-apis/listar/top-up-from-10-starter-post-search-unified) | top-up from €10, Starter | 49 | 71 | $112.53 per 1,000 emails | 2026-11-24 |
-| 63 | [Oneprofile](https://datacircle.dev/find-email-apis/oneprofile/20-monthly) | $20 monthly | 47.9 | 73 | $200.00 per 1,000 emails | 2026-11-20 |
-| 64 | [PeopleSearch.im](https://datacircle.dev/find-email-apis/peoplesearch-im/50-pack-scale-post-api-v1-tools) | $50 pack, Scale | 47.3 | 60 | $55.56 per 1,000 emails | 2026-11-12 |
-| 65 | [Verifox](https://datacircle.dev/find-email-apis/verifox/349-pack) | $349 pack | 47.2 | 75 | $34.90 per 1,000 emails | 2026-11-02 |
+| 63 | [Oneprofile](https://datacircle.dev/find-email-apis/oneprofile/20-monthly) | $20 monthly | 48 | 73 | $200.00 per 1,000 emails | 2026-11-20 |
+| 64 | [Verifox](https://datacircle.dev/find-email-apis/verifox/349-pack) | $349 pack | 47.3 | 75 | $34.90 per 1,000 emails | 2026-11-02 |
+| 65 | [PeopleSearch.im](https://datacircle.dev/find-email-apis/peoplesearch-im/50-pack-scale-post-api-v1-tools) | $50 pack, Scale | 47.3 | 60 | $55.56 per 1,000 emails | 2026-11-12 |
 | 66 | [Layrcake](https://datacircle.dev/find-email-apis/layrcake/top-up-from-20) | top-up from $20 | 46.5 | 53 | $50.00 per 1,000 emails | 2026-11-12 |
 | 67 | [Suprsonic](https://datacircle.dev/find-email-apis/suprsonic/29-monthly) | $29 monthly | 45.8 | 60 | $29.00 per 1,000 emails | 2026-11-12 |
 | 68 | [PreceptAI](https://datacircle.dev/find-email-apis/preceptai/59-monthly-starter-post-v1-leads-enrich-start-contacts-enrichment) | £59 (about $79) monthly, Starter | 44.7 | 73 | $183.58 per 1,000 emails | 2026-11-16 |
 | 69 | [Reachfast](https://datacircle.dev/find-email-apis/reachfast/259-99-monthly) | $259.99 monthly | 44.7 | 52 | $28.89 per 1,000 emails | 2026-11-17 |
-| 70 | [Openmart](https://datacircle.dev/find-email-apis/openmart/149-monthly) | $149 monthly | 43.9 | 71 | $89.40 per 1,000 emails | 2026-11-12 |
-| 71 | [ZELIQ](https://datacircle.dev/find-email-apis/zeliq/369-monthly) | $369 monthly | 43.7 | 53 | $36.90 per 1,000 emails | 2026-11-16 |
+| 70 | [Openmart](https://datacircle.dev/find-email-apis/openmart/149-monthly) | $149 monthly | 44 | 71 | $89.40 per 1,000 emails | 2026-11-12 |
+| 71 | [ZELIQ](https://datacircle.dev/find-email-apis/zeliq/289-monthly) | $289 monthly | 43.7 | 53 | $38.53 per 1,000 emails | 2026-11-16 |
 | 72 | [FirstTouch](https://datacircle.dev/find-email-apis/firsttouch/99-monthly) | $99 monthly | 43.5 | 73 | $396.00 per 1,000 emails | 2026-11-16 |
 | 73 | [Sixtyfour](https://datacircle.dev/find-email-apis/sixtyfour/top-up-from-50) | top-up from $50 | 43.3 | 75 |  | 2026-10-27 |
 | 74 | [SpamCipher](https://datacircle.dev/find-email-apis/spamcipher/94-99-monthly) | $94.99 monthly | 42.9 | 53 | $19.00 per 1,000 emails | 2026-11-12 |
 | 75 | [TargetWise](https://datacircle.dev/find-email-apis/targetwise/top-up-from-100) | top-up from $100 | 42.5 | 57 | $90.00 per 1,000 emails | 2026-11-24 |
-| 76 | [KingMinos](https://datacircle.dev/find-email-apis/kingminos/pay-as-you-go) | pay as you go | 42.3 | 59 | $250.00 per 1,000 emails | 2026-11-18 |
+| 76 | [KingMinos](https://datacircle.dev/find-email-apis/kingminos/pay-as-you-go) | pay as you go | 42.2 | 59 | $250.00 per 1,000 emails | 2026-11-18 |
 | 77 | [Swarmhit](https://datacircle.dev/find-email-apis/swarmhit/16-90-monthly-linkedin-senders-1-50-post-database-people-find-email) | $16.90 monthly | 41.3 | 68 |  | 2026-11-21 |
 | 78 | [Arteemis](https://datacircle.dev/find-email-apis/arteemis/99-monthly) | €99 monthly | 39.4 | 53 | $111.40 per 1,000 emails | 2026-11-15 |
 | 79 | [Kairon](https://datacircle.dev/find-email-apis/kairon/49-monthly) | $49 monthly | 38.3 | 50 | $98.00 per 1,000 emails | 2026-11-15 |
@@ -95,13 +95,13 @@ Every plan below is on our ranking page, [Email finder API: best providers in 20
 | 85 | [Enrich.chat](https://datacircle.dev/find-email-apis/enrich-chat/90-monthly-scale-get-email) | $90 monthly, Scale | 60.4 | 28 | $1.80 per 1,000 emails | 2026-11-12 |
 | 86 | [AI Ark](https://datacircle.dev/find-email-apis/ai-ark/119-monthly) | $119 monthly, Usage-Based Plan, 30,000 Credits / Month | 60.2 | 36 | $3.97 per 1,000 emails | 2026-11-21 |
 | 87 | [Delivr.ai](https://datacircle.dev/find-email-apis/delivr-ai/pay-as-you-go-agency-get-api-v1-lookup-from-the-50001st-result-a-month) | pay as you go, Agency, from the 50,001st result a month | 59.9 | 26 | $2.50 per 1,000 emails | 2026-11-24 |
-| 88 | [Village](https://datacircle.dev/find-email-apis/village/1-monthly-core-post-v2-people-enrich-emails) | $1 monthly, Core | 58.4 | 34 | $10.00 per 1,000 emails | 2026-11-12 |
-| 89 | [CampaignKit](https://datacircle.dev/find-email-apis/campaignkit/429-pack) | $429 pack | 56.8 | 27 | $2.15 per 1,000 emails | 2026-11-12 |
-| 90 | [HeroBounce](https://datacircle.dev/find-email-apis/herobounce/200-monthly) | $200 monthly | 56.7 | 30 | $4.00 per 1,000 emails | 2026-11-12 |
+| 88 | [Village](https://datacircle.dev/find-email-apis/village/1-monthly-core-post-v2-people-enrich-emails) | $1 monthly, Core | 58.5 | 34 | $10.00 per 1,000 emails | 2026-11-12 |
+| 89 | [CampaignKit](https://datacircle.dev/find-email-apis/campaignkit/429-pack) | $429 pack | 56.9 | 27 | $2.15 per 1,000 emails | 2026-11-12 |
+| 90 | [HeroBounce](https://datacircle.dev/find-email-apis/herobounce/200-monthly) | $200 monthly | 56.8 | 30 | $4.00 per 1,000 emails | 2026-11-12 |
 | 91 | [Lakewave](https://datacircle.dev/find-email-apis/lakewave/19-monthly) | $19 monthly | 54.8 | 26 | $0 extra per 1,000 emails. Lakewave adds no charge per call to the $19 monthly price | 2026-11-12 |
 | 92 | [Explee](https://datacircle.dev/find-email-apis/explee/top-up-credits-pay-as-you-go-post-public-api-v1-enrich-email-find-email-by-name-basic) | top-up, Credits (pay as you go) | 53 | 36 | $15.00 per 1,000 emails | 2026-11-12 |
 | 93 | [AskOptimus](https://datacircle.dev/find-email-apis/askoptimus/279-monthly) | $279 monthly | 51.3 | 36 | $11.16 per 1,000 emails | 2026-11-12 |
-| 94 | [Kendo](https://datacircle.dev/find-email-apis/kendo/129-monthly-corporate-get-emailbyname) | $129 monthly, Corporate, emailbyname | 51 | 26 | $12.90 per 1,000 emails | 2026-11-12 |
+| 94 | [Kendo](https://datacircle.dev/find-email-apis/kendo/129-monthly-corporate-get-emailbyname) | $129 monthly, Corporate, emailbyname | 51.1 | 26 | $12.90 per 1,000 emails | 2026-11-12 |
 | 95 | [Databar](https://datacircle.dev/find-email-apis/databar/495-monthly-scale-post-v1-enrichments-enrichment-id-run) | $495 monthly, Scale, Run single enrichment | 49.1 | 44 | $19.80 per 1,000 emails | 2026-11-12 |
 | 96 | [SignalHire](https://datacircle.dev/find-email-apis/signalhire/79-monthly) | $79 monthly | 44.2 | 46 | $39.50 per 1,000 emails | 2026-11-21 |
 | 97 | [Minelead](https://datacircle.dev/find-email-apis/minelead/299-monthly) | $299 monthly | 41.8 | 27 | $1.50 per 1,000 emails | 2026-11-20 |

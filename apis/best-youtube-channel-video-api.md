@@ -1,6 +1,6 @@
 # YouTube channel video API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 ScrapeUnblocker ranks first in our benchmark, with an Overall score of 86.2 out of 100. ScrapeUnblocker scores 93 out of 100 for accuracy. ScrapeUnblocker's plan "pay as you go" costs $0.0056 per 1,000 videos. We rank 60 providers. We last tested them on 2026-11-30.
 

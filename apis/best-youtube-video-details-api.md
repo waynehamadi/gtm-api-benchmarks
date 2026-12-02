@@ -1,6 +1,6 @@
 # YouTube video details API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 PerceptLayer ranks first in our benchmark, with an Overall score of 76.2 out of 100. PerceptLayer scores 88 out of 100 for accuracy. PerceptLayer's plan "$399 pack" costs $0.80 per 1,000 videos. We rank 23 providers. We last tested them on 2026-11-30.
 

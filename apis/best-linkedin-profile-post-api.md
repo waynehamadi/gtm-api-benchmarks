@@ -1,6 +1,6 @@
 # LinkedIn profile post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 Fetchin ranks first in our benchmark, with an Overall score of 75.5 out of 100. Fetchin scores 92 out of 100 for accuracy. Fetchin's plan "$50 monthly" costs $0.01 per 1,000 posts. We rank 21 providers. We last tested them on 2026-11-23.
 

@@ -1,6 +1,6 @@
 # Business verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 GovFiles ranks first in our benchmark, with an Overall score of 74.9 out of 100. GovFiles scores 93 out of 100 for accuracy. GovFiles's plan "top-up" costs $10.00 per 1,000 companies. We rank 17 providers. We last tested them on 2026-11-26.
 
@@ -17,7 +17,7 @@ Every plan below is on our ranking page, [Business verification API: best provid
 | 7 | [GlobalEntity API](https://datacircle.dev/business-verification-apis/globalentity-api/59-monthly) | €59 monthly | 64.6 | 79 | $2.66 per 1,000 companies | 2026-11-12 |
 | 8 | [Bosco Labs](https://datacircle.dev/business-verification-apis/bosco-labs/10-pack-10-credit-pack-post-v1-company-check) | $10 pack, $10 credit pack, Company profile | 59.4 | 100 | $30.00 per 1,000 companies |  |
 | 9 | [Netstate](https://datacircle.dev/business-verification-apis/netstate/49-monthly) | $49 monthly | 58.5 | 96 | $9.00 per 1,000 companies | 2026-11-15 |
-| 10 | [SOSfinder](https://datacircle.dev/business-verification-apis/sosfinder/99-monthly) | $99 monthly | 55.6 | 100 | $39.60 per 1,000 companies | 2026-11-15 |
+| 10 | [SOSfinder](https://datacircle.dev/business-verification-apis/sosfinder/99-monthly) | $99 monthly | 55.7 | 100 | $39.60 per 1,000 companies | 2026-11-15 |
 | 11 | [Filed](https://datacircle.dev/business-verification-apis/filed/499-monthly-scale-get-api-v1-search) | $499 monthly, Scale | 48.4 | 57 | $9.98 per 1,000 companies | 2026-11-07 |
 | 12 | [OpenSOSData](https://datacircle.dev/business-verification-apis/opensosdata/500-pack-enterprise-post-v1-lookup) | $500 pack, Enterprise | 41.8 | 67 | $31.40 per 1,000 companies | 2026-10-30 |
 | 13 | [GLEIF](https://datacircle.dev/business-verification-apis/gleif/free) | free | 0 | 0 | $0.00 per 1,000 companies | 2026-11-01 |

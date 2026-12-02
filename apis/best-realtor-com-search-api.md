@@ -1,6 +1,6 @@
 # Realtor.com search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 PerceptLayer ranks first in our benchmark, with an Overall score of 67.1 out of 100. PerceptLayer scores 38 out of 100 for accuracy. PerceptLayer's plan "$399 pack" costs $0.80 per 1,000 searches. We rank 7 providers. We last tested them on 2026-11-24.
 

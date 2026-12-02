@@ -1,6 +1,6 @@
 # E-commerce product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,654 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,667 providers of 169 kinds of API.
 
 Iframely ranks first in our benchmark, with an Overall score of 75 out of 100. Iframely scores 71 out of 100 for accuracy. Iframely's plan "$399 monthly, Enterprise" costs $0.80 per 1,000 products. We rank 8 providers. We last tested them on 2026-12-01.
 
