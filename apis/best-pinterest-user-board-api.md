@@ -1,8 +1,8 @@
 # Pinterest user board API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-ScrapeAtlas ranks first in our benchmark, with an Overall score of 86.9 out of 100. ScrapeAtlas scores 93 out of 100 for accuracy. On accuracy alone, ScrapeCreators and FetchGoblin score highest, with 97 out of 100 each. ScrapeAtlas's plan "$249 pack" costs $0.031 per 1,000 boards when each call returns 40 boards. We rank 7 providers. We last tested them on 2026-11-23. Our price sheet lists 28 Pinterest user board API providers: [Pinterest user board API pricing](https://datacircle.dev/pinterest-user-board-api-pricing).
+ScrapeAtlas ranks first in our benchmark, with an Overall score of 86.9 out of 100. ScrapeAtlas scores 93 out of 100 for accuracy. On accuracy alone, ScrapeCreators and FetchGoblin score highest, with 97 out of 100 each. ScrapeAtlas's plan "$249 pack" costs $0.031 per 1,000 boards when each call returns 40 boards. We rank 7 providers. We last tested them on 2026-11-23. Our price sheet lists 29 Pinterest user board API providers: [Pinterest user board API pricing](https://datacircle.dev/pinterest-user-board-api-pricing).
 
 Every plan below is on our ranking page, [Pinterest user board API: best providers in 2026](https://datacircle.dev/best-pinterest-user-board-api).
 

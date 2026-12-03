@@ -1,17 +1,17 @@
 # G2 API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 84.4 out of 100. Scrappa scores 66 out of 100 for accuracy. On accuracy alone, Scavio scores highest: 73 out of 100. Scrappa's plan "$500 pack" costs $0.0095 per 1,000 reviews when each call returns 25 reviews. We rank 6 providers. We last tested them on 2026-10-30.
+Scrappa ranks first in our benchmark, with an Overall score of 77.6 out of 100. Scrappa scores 66 out of 100 for accuracy. On accuracy alone, Scavio scores highest: 73 out of 100. Scrappa's plan "$500 pack" costs $0.024 per 1,000 reviews when each call returns 10 reviews. We rank 6 providers. We last tested them on 2026-10-30.
 
 Every plan below is on our ranking page, [G2 API: best providers in 2026](https://datacircle.dev/best-g2-review-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Scrappa](https://datacircle.dev/g2-review-apis/scrappa/500-pack) | $500 pack | 84.4 | 66 | $0.0095 per 1,000 reviews when each call returns 25 reviews | 2026-10-30 |
-| 2 | [AnyAPI](https://datacircle.dev/g2-review-apis/anyapi/top-up-from-10) | top-up from $10 | 60.1 | 64 | $0.05 per 1,000 reviews | 2026-10-30 |
+| 1 | [Scrappa](https://datacircle.dev/g2-review-apis/scrappa/500-pack) | $500 pack | 77.6 | 66 | $0.024 per 1,000 reviews when each call returns 10 reviews | 2026-10-30 |
+| 2 | [AnyAPI](https://datacircle.dev/g2-review-apis/anyapi/top-up-from-10) | top-up from $10 | 60.5 | 64 | $0.05 per 1,000 reviews | 2026-10-30 |
 | 3 | [Scavio](https://datacircle.dev/g2-review-apis/scavio/500-monthly) | $500 monthly | 56.2 | 73 | $0.50 per 1,000 reviews when each call returns 10 reviews | 2026-10-30 |
-| 4 | [Context.dev](https://datacircle.dev/g2-review-apis/context-dev/500-monthly) | $500 monthly | 46.9 | 42 | $0.02 per 1,000 reviews when each call returns 25 reviews | 2026-10-30 |
+| 4 | [Context.dev](https://datacircle.dev/g2-review-apis/context-dev/500-monthly) | $500 monthly | 49.2 | 42 | $0.02 per 1,000 reviews when each call returns 25 reviews | 2026-10-30 |
 | 5 | [Bright Data](https://datacircle.dev/g2-review-apis/bright-data/top-up) | top-up | 37.5 | 54 | $1.50 per 1,000 reviews | 2026-10-30 |
 | 6 | [Zembra](https://datacircle.dev/g2-review-apis/zembra/top-up-from-12) | top-up from $12 | 37.3 | 41 | $1.00 per 1,000 reviews | 2026-10-30 |
 

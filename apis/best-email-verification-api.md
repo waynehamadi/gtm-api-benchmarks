@@ -1,6 +1,6 @@
 # Email verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 pingutil ranks first in our benchmark, with an Overall score of 82.3 out of 100. pingutil scores 77 out of 100 for accuracy. On accuracy alone, Layrcake scores highest: 91 out of 100. pingutil's plan "free API key" costs nothing, up to 9,000 calls a month. We rank 358 providers. We last tested them on 2026-12-02.
 

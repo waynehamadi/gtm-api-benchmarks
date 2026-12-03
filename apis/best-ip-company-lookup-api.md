@@ -1,6 +1,6 @@
 # IP company lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 IPLogs ranks first in our benchmark, with an Overall score of 97.3 out of 100. IPLogs scores 99 out of 100 for accuracy. On accuracy alone, thenetworkery and 4 others score highest, with 100 out of 100 each. IPLogs's plan "free, IP check: who holds an address" costs nothing, up to 50 calls a second. We rank 92 providers. We last tested them on 2026-11-24.
 

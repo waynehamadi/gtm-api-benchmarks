@@ -1,6 +1,6 @@
 # Walmart product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 ScrapeUnblocker ranks first in our benchmark, with an Overall score of 84.1 out of 100. ScrapeUnblocker scores 95 out of 100 for accuracy. ScrapeUnblocker's plan "€299 monthly" costs $0.76 per 1,000 products. We rank 22 providers. We last tested them on 2026-11-24. Our price sheet lists 73 Walmart product API providers: [Walmart product API pricing](https://datacircle.dev/walmart-product-api-pricing).
 

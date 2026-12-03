@@ -1,6 +1,6 @@
 # IP geolocation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Apixies ranks first in our benchmark, with an Overall score of 89.6 out of 100. Apixies scores 72 out of 100 for accuracy. On accuracy alone, NetLoc8 scores highest: 88 out of 100. Apixies's plan "free, Sandbox (no account)" costs nothing. We rank 106 providers. We last tested them on 2026-12-01. Our price sheet lists 197 IP geolocation API providers: [IP geolocation API pricing](https://datacircle.dev/ip-geolocation-api-pricing).
 

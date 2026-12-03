@@ -1,6 +1,6 @@
 # LinkedIn job search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Litescrape ranks first in our benchmark, with an Overall score of 86.6 out of 100. Litescrape scores 88 out of 100 for accuracy. On accuracy alone, BlitzAPI scores highest: 96 out of 100. Litescrape's plan "top-up from $10" costs $0.015 per 1,000 jobs when each call returns 10 jobs. We rank 32 providers. We last tested them on 2026-11-27.
 

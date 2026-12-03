@@ -1,6 +1,6 @@
 # Realtor.com property API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 85.8 out of 100. Scrappa scores 97 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 properties. We rank 9 providers. We last tested them on 2026-11-24. Our price sheet lists 23 Realtor.com property API providers: [Realtor.com property API pricing](https://datacircle.dev/realtor-com-property-api-pricing).
 

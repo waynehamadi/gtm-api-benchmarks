@@ -1,6 +1,6 @@
 # Bilibili profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 AIsa ranks first in our benchmark, with an Overall score of 76.4 out of 100. AIsa scores 62 out of 100 for accuracy. AIsa's plan "$19 monthly, Builder" costs $0.63 per 1,000 profiles. We rank 7 providers. We last tested them on 2026-11-26. Our price sheet lists 27 Bilibili profile API providers: [Bilibili profile API pricing](https://datacircle.dev/bilibili-profile-api-pricing).
 

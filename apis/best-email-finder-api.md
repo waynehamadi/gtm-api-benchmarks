@@ -1,6 +1,6 @@
 # Email finder API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 84 out of 100. GetProspect scores 89 out of 100 for accuracy. On accuracy alone, Skael scores highest: 97 out of 100. GetProspect's plan "$399 monthly, Growth 50k" costs $7.98 per 1,000 emails. We rank 149 providers. We last tested them on 2026-11-29. Our price sheet lists 366 email finder API providers: [Email finder API pricing](https://datacircle.dev/email-finder-api-pricing).
 

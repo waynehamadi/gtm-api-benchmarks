@@ -1,6 +1,6 @@
 # Company enrichment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 GLEIF ranks first in our benchmark, with an Overall score of 68.5 out of 100. GLEIF scores 38 out of 100 for accuracy. On accuracy alone, Jsonpage scores highest: 58 out of 100. GLEIF's plan "free" costs nothing, up to 60 calls a minute. We rank 166 providers. We last tested them on 2026-12-01.
 
@@ -45,7 +45,7 @@ Every plan below is on our ranking page, [Company enrichment API: best providers
 | 35 | [The Swarm](https://datacircle.dev/company-enrichment-apis/the-swarm/500-monthly) | $500 monthly | 43.6 | 6 | $10.00 per 1,000 companies | 2026-10-27 |
 | 36 | [Tanod](https://datacircle.dev/company-enrichment-apis/tanod/1-pack-prepaid-credits-usd-1-post-v1-company-profile) | $1 pack, Prepaid credits USD 1, Company profile from a domain | 43.4 | 6 | $5.00 per 1,000 companies | 2026-11-09 |
 | 37 | [Agent Extraction API](https://datacircle.dev/company-enrichment-apis/agent-extraction-api/40-pack-20000-credits-get-api-company-batch) | $40 pack, 20,000 credits, Company enrichment batch | 43 | 9 | $4.40 per 1,000 companies | 2026-11-09 |
-| 38 | [ListSignal](https://datacircle.dev/company-enrichment-apis/listsignal/399-monthly) | $399 monthly | 42.2 | 6 | $5.32 per 1,000 companies | 2026-11-19 |
+| 38 | [ListSignal](https://datacircle.dev/company-enrichment-apis/listsignal/399-monthly) | $399 monthly | 42.3 | 6 | $5.32 per 1,000 companies | 2026-11-19 |
 | 39 | [EveryInfra](https://datacircle.dev/company-enrichment-apis/everyinfra/10-pack) | $10 pack | 41.3 | 14 | $10.40 per 1,000 companies | 2026-11-06 |
 | 40 | [Scrupp](https://datacircle.dev/company-enrichment-apis/scrupp/499-monthly-100000-credits-month-post-company-domain) | $499 monthly, 100,000 credits / month | 41.2 | 9 | $4.99 per 1,000 companies | 2026-11-21 |
 | 41 | [EuroValidate](https://datacircle.dev/company-enrichment-apis/eurovalidate/19-monthly-starter-get-v1-company-lei-lei) | €19 monthly, Starter | 40.2 | 7 | $0.043 per 1,000 companies | 2026-11-19 |
@@ -56,18 +56,18 @@ Every plan below is on our ranking page, [Company enrichment API: best providers
 | 46 | [Datahyena](https://datacircle.dev/company-enrichment-apis/datahyena/49-monthly) | $49 monthly | 36.9 | 8 | $49.00 per 1,000 companies | 2026-11-04 |
 | 47 | [Logo.dev](https://datacircle.dev/company-enrichment-apis/logo-dev/top-up-from-5-buy-more-api-credits-get-v2-brands) | top-up from $5, Buy more API credits | 36.8 | 8 | $50.00 per 1,000 companies | 2026-11-07 |
 | 48 | [PredictLeads](https://datacircle.dev/company-enrichment-apis/predictleads/pay-as-you-go-10001-100000-api-calls-get-companies-id-or-domain) | pay as you go, 10,001-100,000 API Calls, Get Company | 36.1 | 6 | $10.00 per 1,000 companies | 2026-10-25 |
-| 49 | [EnrichLoops](https://datacircle.dev/company-enrichment-apis/enrichloops/250-monthly) | $250 monthly | 35.4 | 14 | $10.00 per 1,000 companies | 2026-10-28 |
+| 49 | [EnrichLoops](https://datacircle.dev/company-enrichment-apis/enrichloops/250-monthly) | $250 monthly | 35.5 | 14 | $10.00 per 1,000 companies | 2026-10-28 |
 | 50 | [Geekflare](https://datacircle.dev/company-enrichment-apis/geekflare/50-pack-blaze-post-brand-brand) | $50 pack, Blaze, Brand | 34.8 | 7 | $1.00 per 1,000 companies | 2026-10-28 |
-| 51 | [OrbiSearch](https://datacircle.dev/company-enrichment-apis/orbisearch/311-pack-premium-get-v1-company-enrichment) | $311 pack, Premium | 33.1 | 11 | $1.56 per 1,000 companies | 2026-10-27 |
-| 52 | [JustSerpAPI](https://datacircle.dev/company-enrichment-apis/justserpapi/100-monthly) | $100 monthly | 33.1 | 8 | $2.50 per 1,000 companies | 2026-11-10 |
+| 51 | [JustSerpAPI](https://datacircle.dev/company-enrichment-apis/justserpapi/100-monthly) | $100 monthly | 33.2 | 8 | $2.50 per 1,000 companies | 2026-11-10 |
+| 52 | [OrbiSearch](https://datacircle.dev/company-enrichment-apis/orbisearch/311-pack-premium-get-v1-company-enrichment) | $311 pack, Premium | 33.1 | 11 | $1.56 per 1,000 companies | 2026-10-27 |
 | 53 | [Scavio](https://datacircle.dev/company-enrichment-apis/scavio/500-monthly-growth-monthly-post-api-v1-glassdoor-company) | $500 monthly, Growth, Glassdoor Company Profile | 33 | 6 | $1.00 per 1,000 companies | 2026-10-30 |
 | 54 | [Clair](https://datacircle.dev/company-enrichment-apis/clair/30-monthly-starter-get-v1-crunchbase-organization) | $30 monthly, Starter | 32.3 | 10 | $5.00 per 1,000 companies | 2026-10-28 |
 | 55 | [Pearch AI](https://datacircle.dev/company-enrichment-apis/pearch-ai/10-pack) | $10 pack | 30 | 6 | $40.00 per 1,000 companies | 2026-10-29 |
 | 56 | [Engagemii](https://datacircle.dev/company-enrichment-apis/engagemii/top-up-from-200) | top-up from $200 | 29.3 | 14 | $40.00 per 1,000 companies | 2026-11-19 |
-| 57 | [Diffbot](https://datacircle.dev/company-enrichment-apis/diffbot/299-monthly-startup-get-kg-v3-enhance) | $299 monthly, Startup | 29.3 | 7 | $29.90 per 1,000 companies | 2026-10-25 |
+| 57 | [Diffbot](https://datacircle.dev/company-enrichment-apis/diffbot/299-monthly-startup-get-kg-v3-enhance) | $299 monthly, Startup | 29.2 | 7 | $29.90 per 1,000 companies | 2026-10-25 |
 | 58 | [Recent Funding](https://datacircle.dev/company-enrichment-apis/recent-funding/150-monthly) | $150 monthly | 27.7 | 11 | $30.00 per 1,000 companies | 2026-11-11 |
 | 59 | [Manifold](https://datacircle.dev/company-enrichment-apis/manifold/29-monthly) | $29 monthly | 27.6 | 8 | $19.33 per 1,000 companies | 2026-11-10 |
-| 60 | [Crustdata](https://datacircle.dev/company-enrichment-apis/crustdata/top-up-from-5) | top-up from $5 | 26.6 | 6 | $588.24 per 1,000 companies | 2026-10-24 |
+| 60 | [Crustdata](https://datacircle.dev/company-enrichment-apis/crustdata/top-up-from-5) | top-up from $5 | 26.5 | 6 | $588.24 per 1,000 companies | 2026-10-24 |
 | 61 | [ProLevelMax](https://datacircle.dev/company-enrichment-apis/prolevelmax/top-up) | top-up | 26.3 | 6 | $99.00 per 1,000 companies | 2026-11-01 |
 | 62 | [Brandfetch](https://datacircle.dev/company-enrichment-apis/brandfetch/top-up-from-1-standing-access-get-v2-brands-identifier) | top-up from $1, Standing access | 25.8 | 10 | $50.00 per 1,000 companies | 2026-10-27 |
 | 63 | [Olostep](https://datacircle.dev/company-enrichment-apis/olostep/99-monthly) | $99 monthly | 25.8 | 6 | $9.90 per 1,000 companies | 2026-10-27 |
@@ -103,10 +103,10 @@ Every plan below is on our ranking page, [Company enrichment API: best providers
 | 93 | [Autobound](https://datacircle.dev/company-enrichment-apis/autobound/499-pack) | $499 pack | 45.7 | 4 | $6.00 per 1,000 companies | 2026-10-27 |
 | 94 | [Tomba](https://datacircle.dev/company-enrichment-apis/tomba/pay-as-you-go) | pay as you go | 44.8 | 1 | $3.12 per 1,000 companies | 2026-10-26 |
 | 95 | [Datagalactica](https://datacircle.dev/company-enrichment-apis/datagalactica/500-pack-pay-as-you-go-top-up-rs-500-get-company-id) | ₹500 (about $5) pack, Pay as you go: top up Rs 500 | 42.9 | 3 | $4.21 per 1,000 companies | 2026-11-16 |
-| 96 | [Companyfacts](https://datacircle.dev/company-enrichment-apis/companyfacts/49-monthly-monthly-get-v1-company) | $49 monthly | 41.3 | 1 | $4.90 per 1,000 companies | 2026-11-07 |
+| 96 | [Companyfacts](https://datacircle.dev/company-enrichment-apis/companyfacts/49-monthly-monthly-get-v1-company) | $49 monthly | 41.4 | 1 | $4.90 per 1,000 companies | 2026-11-07 |
 | 97 | [Findymail](https://datacircle.dev/company-enrichment-apis/findymail/399-monthly) | $399 monthly | 41.1 | 4 | $13.30 per 1,000 companies | 2026-11-06 |
 | 98 | [Fantastic.jobs](https://datacircle.dev/company-enrichment-apis/fantastic-jobs/500-monthly) | $500 monthly | 40.8 | 2 | $4.00 per 1,000 companies | 2026-10-27 |
-| 99 | [Hirebase](https://datacircle.dev/company-enrichment-apis/hirebase/249-monthly) | $249 monthly | 39.9 | 1 | $4.98 per 1,000 companies | 2026-11-17 |
+| 99 | [Hirebase](https://datacircle.dev/company-enrichment-apis/hirebase/249-monthly) | $249 monthly | 40 | 1 | $4.98 per 1,000 companies | 2026-11-17 |
 | 100 | [Sumble](https://datacircle.dev/company-enrichment-apis/sumble/99-monthly-pro-post-v9-organizations-organizations) | $99 monthly, Pro | 39.6 | 1 | $10.00 per 1,000 companies | 2026-10-27 |
 | 101 | [Prospeo](https://datacircle.dev/company-enrichment-apis/prospeo/249-monthly-pro-post-enrich-company) | $249 monthly, Pro | 39.5 | 4 | $16.60 per 1,000 companies | 2026-10-21 |
 | 102 | [JobDataLake](https://datacircle.dev/company-enrichment-apis/jobdatalake/50-pack) | $50 pack | 39.4 | 1 | $0.50 per 1,000 companies | 2026-10-27 |
@@ -142,7 +142,7 @@ Every plan below is on our ranking page, [Company enrichment API: best providers
 | 132 | [KingMinos](https://datacircle.dev/company-enrichment-apis/kingminos/pay-as-you-go-post-v1-company-resolve) | pay as you go | 25.2 | 3 | $100.00 per 1,000 companies | 2026-11-17 |
 | 133 | [SerpWow](https://datacircle.dev/company-enrichment-apis/serpwow/499-monthly-bigdata-get-search-google-place-details) | $499 monthly, BigData, Google Place Details | 24.7 | 2 | $9.98 per 1,000 companies | 2026-10-29 |
 | 134 | [SEC API](https://datacircle.dev/company-enrichment-apis/sec-api/55-monthly-personal-startups-get-name-name) | $55 monthly, Personal & Startups, Resolve Company Name | 23.7 | 1 |  | 2026-10-28 |
-| 135 | [Layrcake](https://datacircle.dev/company-enrichment-apis/layrcake/top-up-from-20) | top-up from $20 | 22.5 | 4 | $130.00 per 1,000 companies | 2026-11-07 |
+| 135 | [Layrcake](https://datacircle.dev/company-enrichment-apis/layrcake/top-up-from-20) | top-up from $20 | 22.4 | 4 | $130.00 per 1,000 companies | 2026-11-07 |
 | 136 | [ProspectAPIs](https://datacircle.dev/company-enrichment-apis/prospectapis/top-up-from-500) | top-up from $500 | 21.8 | 4 | $93.75 per 1,000 companies | 2026-10-26 |
 | 137 | [Coresignal](https://datacircle.dev/company-enrichment-apis/coresignal/49-monthly-mini-get-v2-company-multi-source-collect-company-id-collect-company-api) | $49 monthly, Mini | 20.7 | 5 | $196.00 per 1,000 companies | 2026-10-21 |
 | 138 | [Anysite](https://datacircle.dev/company-enrichment-apis/anysite/300-monthly-scale-post-api-companies-resolve) | $300 monthly, Scale | 20.3 | 1 | $63.16 per 1,000 companies | 2026-10-25 |

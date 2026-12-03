@@ -1,6 +1,6 @@
 # Xiaohongshu profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 EveryInfra ranks first in our benchmark, with an Overall score of 83.5 out of 100. EveryInfra scores 78 out of 100 for accuracy. On accuracy alone, JustOneAPI scores highest: 97 out of 100. EveryInfra's plan "$10 pack" costs $5.56 per 1,000 profiles. We rank 6 providers. We last tested them on 2026-11-26.
 

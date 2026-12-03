@@ -1,6 +1,6 @@
 # Web search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Clawifi ranks first in our benchmark, with an Overall score of 82.7 out of 100. Clawifi scores 96 out of 100 for accuracy. Clawifi's plan "$299 monthly" costs $0.60 per 1,000 searches. We rank 102 providers. We last tested them on 2026-12-01. Our price sheet lists 204 web search API providers: [Web search API pricing](https://datacircle.dev/web-search-api-pricing).
 

@@ -1,6 +1,6 @@
 # People lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 96.9 out of 100. GetProspect scores 100 out of 100 for accuracy. GetProspect's plan "$49 monthly, Starter" costs $0 extra per 1,000 people. The $49 monthly price covers any number of people. We rank 64 providers. We last tested them on 2026-11-30.
 

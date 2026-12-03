@@ -1,6 +1,6 @@
 # Reddit profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 ReefAPI ranks first in our benchmark, with an Overall score of 72.9 out of 100. ReefAPI scores 62 out of 100 for accuracy. On accuracy alone, RedditAPI scores highest: 80 out of 100. ReefAPI's plan "$450 quarterly" costs $0.50 per 1,000 profiles. We rank 20 providers. We last tested them on 2026-11-24. Our price sheet lists 70 Reddit profile API providers: [Reddit profile API pricing](https://datacircle.dev/reddit-profile-api-pricing).
 

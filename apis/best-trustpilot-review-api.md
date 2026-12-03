@@ -1,6 +1,6 @@
 # Trustpilot API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 93.4 out of 100. Scrappa scores 98 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.003 per 1,000 reviews when each call returns 100 reviews. We rank 23 providers. We last tested them on 2026-11-17.
 

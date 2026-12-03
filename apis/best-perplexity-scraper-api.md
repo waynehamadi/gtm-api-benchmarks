@@ -1,8 +1,8 @@
 # Perplexity scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-CrakSEO ranks first in our benchmark, with an Overall score of 78.2 out of 100. CrakSEO scores 100 out of 100 for accuracy. CrakSEO's plan "$5 pack" costs $18.20 per 1,000 answers. We rank 8 providers. We last tested them on 2026-11-30. Our price sheet lists 83 Perplexity scraper API providers: [Perplexity scraper API pricing](https://datacircle.dev/perplexity-scraper-api-pricing).
+CrakSEO ranks first in our benchmark, with an Overall score of 78.2 out of 100. CrakSEO scores 100 out of 100 for accuracy. CrakSEO's plan "$5 pack" costs $18.20 per 1,000 answers. We rank 8 providers. We last tested them on 2026-12-01. Our price sheet lists 83 Perplexity scraper API providers: [Perplexity scraper API pricing](https://datacircle.dev/perplexity-scraper-api-pricing).
 
 Every plan below is on our ranking page, [Perplexity scraper API: best providers in 2026](https://datacircle.dev/best-perplexity-scraper-api).
 
@@ -15,7 +15,7 @@ Every plan below is on our ranking page, [Perplexity scraper API: best providers
 | 5 | [HubSpot AEO](https://datacircle.dev/perplexity-scraper-apis/hubspot-aeo/50-monthly) | $50 monthly | 59.5 | 100 | $2,000.00 per 1,000 answers | 2026-11-20 |
 | 6 | [Omnia](https://datacircle.dev/perplexity-scraper-apis/omnia/79-monthly-growth-25-prompts-get-api-v1-ai-answers-ai-answer) | €79 monthly, Growth (25 prompts), Get AI answer | 53.2 | 100 | $3,555.90 per 1,000 answers | 2026-10-30 |
 | 7 | [RadarKit](https://datacircle.dev/perplexity-scraper-apis/radarkit/29-monthly-lite-plan-post-projects-project-prompts) | $29 monthly, Lite Plan, Add prompts | 48.7 | 61 | $1,933.30 per 1,000 answers | 2026-11-21 |
-| 8 | [AuditAE](https://datacircle.dev/perplexity-scraper-apis/auditae/top-up-from-5-top-up-post-api-v1-check) | top-up from $5 | 45.8 | 37 | $50.00 per 1,000 answers | 2026-11-10 |
+| 8 | [AuditAE](https://datacircle.dev/perplexity-scraper-apis/auditae/top-up-from-5-top-up-post-api-v1-check) | top-up from $5 | 45.8 | 37 | $50.00 per 1,000 answers | 2026-12-01 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

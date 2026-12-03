@@ -1,6 +1,6 @@
 # Zillow search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 PerceptLayer ranks first in our benchmark, with an Overall score of 75.1 out of 100. PerceptLayer scores 82 out of 100 for accuracy. On accuracy alone, Omkar Cloud scores highest: 95 out of 100. PerceptLayer's plan "$399 pack" costs $0.80 per 1,000 searches. We rank 14 providers. We last tested them on 2026-11-19. Our price sheet lists 39 Zillow search API providers: [Zillow search API pricing](https://datacircle.dev/zillow-search-api-pricing).
 

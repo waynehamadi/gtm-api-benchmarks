@@ -1,8 +1,8 @@
 # Amazon review API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-SocialTap ranks first in our benchmark, with an Overall score of 72.7 out of 100. SocialTap scores 51 out of 100 for accuracy. On accuracy alone, YepAPI scores highest: 90 out of 100. SocialTap's plan "$225 monthly" costs $0.056 per 1,000 reviews when each call returns 20 reviews. We rank 9 providers. We last tested them on 2026-12-01. Our price sheet lists 21 Amazon review API providers: [Amazon review API pricing](https://datacircle.dev/amazon-review-api-pricing).
+SocialTap ranks first in our benchmark, with an Overall score of 72.7 out of 100. SocialTap scores 51 out of 100 for accuracy. On accuracy alone, YepAPI scores highest: 90 out of 100. SocialTap's plan "$225 monthly" costs $0.056 per 1,000 reviews when each call returns 20 reviews. We rank 9 providers. We last tested them on 2026-12-01. Our price sheet lists 22 Amazon review API providers: [Amazon review API pricing](https://datacircle.dev/amazon-review-api-pricing).
 
 Every plan below is on our ranking page, [Amazon review API: best providers in 2026](https://datacircle.dev/best-amazon-review-api).
 

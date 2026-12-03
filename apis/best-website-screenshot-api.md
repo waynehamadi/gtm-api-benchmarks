@@ -1,8 +1,8 @@
 # Website screenshot API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-PagePeeker ranks first in our benchmark, with an Overall score of 78.3 out of 100. PagePeeker scores 55 out of 100 for accuracy. On accuracy alone, Website Screenshot World scores highest: 74 out of 100. PagePeeker's plan "$25 monthly" costs $0.50 per 1,000 screenshots. We rank 20 providers. We last tested them on 2026-11-30. Our price sheet lists 63 website screenshot API providers: [Website screenshot API pricing](https://datacircle.dev/website-screenshot-api-pricing).
+PagePeeker ranks first in our benchmark, with an Overall score of 78.3 out of 100. PagePeeker scores 55 out of 100 for accuracy. On accuracy alone, Website Screenshot World scores highest: 74 out of 100. PagePeeker's plan "$25 monthly" costs $0.50 per 1,000 screenshots. We rank 20 providers. We last tested them on 2026-11-30. Our price sheet lists 64 website screenshot API providers: [Website screenshot API pricing](https://datacircle.dev/website-screenshot-api-pricing).
 
 Every plan below is on our ranking page, [Website screenshot API: best providers in 2026](https://datacircle.dev/best-website-screenshot-api).
 
@@ -20,12 +20,12 @@ Every plan below is on our ranking page, [Website screenshot API: best providers
 | 10 | [ScreenshotAPIs.org](https://datacircle.dev/website-screenshot-apis/screenshotapis-org/299-monthly) | $299 monthly | 46 | 41 | $3.99 per 1,000 screenshots | 2026-11-30 |
 | 11 | [ScrapeCore](https://datacircle.dev/website-screenshot-apis/scrapecore/19-monthly) | $19 monthly | 45.7 | 54 | $9.50 per 1,000 screenshots | 2026-11-30 |
 | 12 | [GetScreenshot](https://datacircle.dev/website-screenshot-apis/getscreenshot/20-monthly) | $20 monthly | 44 | 44 | $1.33 per 1,000 screenshots | 2026-11-30 |
-| 13 | [CurlShot](https://datacircle.dev/website-screenshot-apis/curlshot/4-50-pack) | $4.50 pack | 43.7 | 52 | $4.50 per 1,000 screenshots | 2026-11-30 |
+| 13 | [CurlShot](https://datacircle.dev/website-screenshot-apis/curlshot/4-50-pack) | $4.50 pack | 43.6 | 52 | $4.50 per 1,000 screenshots | 2026-11-30 |
 | 14 | [Shots API](https://datacircle.dev/website-screenshot-apis/shots-api/19-monthly) | $19 monthly | 43.2 | 37 | $1.27 per 1,000 screenshots | 2026-11-30 |
 | 15 | [Thumbalizr](https://datacircle.dev/website-screenshot-apis/thumbalizr/37-monthly-platinum-10000-get-api-v1-embed-embed-api-key-token) | $37 monthly, Platinum 10,000 | 42.6 | 46 | $3.70 per 1,000 screenshots | 2026-11-30 |
-| 16 | [Screenshot Machine](https://datacircle.dev/website-screenshot-apis/screenshot-machine/99-monthly) | €99 monthly | 41.8 | 45 | $2.23 per 1,000 screenshots | 2026-11-25 |
-| 17 | [urlshot.io](https://datacircle.dev/website-screenshot-apis/urlshot-io/149-monthly) | $149 monthly | 38.1 | 44 | $1.49 per 1,000 screenshots | 2026-11-30 |
-| 18 | [ScreenURL](https://datacircle.dev/website-screenshot-apis/screenurl/29-monthly) | $29 monthly | 37.2 | 40 | $5.80 per 1,000 screenshots | 2026-11-30 |
+| 16 | [Screenshot Machine](https://datacircle.dev/website-screenshot-apis/screenshot-machine/99-monthly) | €99 monthly | 41.9 | 45 | $2.23 per 1,000 screenshots | 2026-11-25 |
+| 17 | [urlshot.io](https://datacircle.dev/website-screenshot-apis/urlshot-io/149-monthly) | $149 monthly | 38.2 | 44 | $1.49 per 1,000 screenshots | 2026-11-30 |
+| 18 | [ScreenURL](https://datacircle.dev/website-screenshot-apis/screenurl/29-monthly) | $29 monthly | 37.1 | 40 | $5.80 per 1,000 screenshots | 2026-11-30 |
 | 19 | [PeekShot](https://datacircle.dev/website-screenshot-apis/peekshot/149-monthly) | $149 monthly | 36.5 | 60 | $4.97 per 1,000 screenshots | 2026-11-30 |
 | 20 | [Screenshot.fyi](https://datacircle.dev/website-screenshot-apis/screenshot-fyi/20-monthly) | $20 monthly | 29.7 | 42 | $6.67 per 1,000 screenshots | 2026-11-30 |
 

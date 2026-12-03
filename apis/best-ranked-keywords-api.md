@@ -1,6 +1,6 @@
 # Keyword ranking API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 SocQ ranks first in our benchmark, with an Overall score of 63 out of 100. SocQ scores 64 out of 100 for accuracy. On accuracy alone, Bishopi scores highest: 76 out of 100. SocQ's plan "top-up from $5" costs $0.50 per 1,000 keywords. We rank 14 providers. We last tested them on 2026-11-26.
 

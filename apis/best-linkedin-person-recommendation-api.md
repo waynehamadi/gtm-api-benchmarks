@@ -1,6 +1,6 @@
 # LinkedIn person recommendation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Social Fetch ranks first in our benchmark, with an Overall score of 73.2 out of 100. Social Fetch scores 100 out of 100 for accuracy. Social Fetch's plan "$79 monthly" costs $4.74 per 1,000 profiles. We rank 3 providers. We last tested them on 2026-11-30. Our price sheet lists 12 LinkedIn person recommendation API providers: [LinkedIn person recommendation API pricing](https://datacircle.dev/linkedin-person-recommendation-api-pricing).
 

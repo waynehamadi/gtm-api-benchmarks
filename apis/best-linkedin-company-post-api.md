@@ -1,8 +1,8 @@
 # LinkedIn company post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-Tapline ranks first in our benchmark, with an Overall score of 84.3 out of 100. Tapline scores 80 out of 100 for accuracy. On accuracy alone, HarvestAPI scores highest: 88 out of 100. Tapline's plan "$499 monthly" costs $0.013 per 1,000 posts when each call returns 10 posts. We rank 32 providers. We last tested them on 2026-11-27. Our price sheet lists 110 LinkedIn company post API providers: [LinkedIn company post API pricing](https://datacircle.dev/linkedin-company-post-api-pricing).
+Tapline ranks first in our benchmark, with an Overall score of 84.3 out of 100. Tapline scores 80 out of 100 for accuracy. On accuracy alone, HarvestAPI scores highest: 88 out of 100. Tapline's plan "$499 monthly" costs $0.013 per 1,000 posts when each call returns 10 posts. We rank 32 providers. We last tested them on 2026-11-27. Our price sheet lists 111 LinkedIn company post API providers: [LinkedIn company post API pricing](https://datacircle.dev/linkedin-company-post-api-pricing).
 
 Every plan below is on our ranking page, [LinkedIn company post API: best providers in 2026](https://datacircle.dev/best-linkedin-company-post-api).
 
@@ -12,14 +12,14 @@ Every plan below is on our ranking page, [LinkedIn company post API: best provid
 | 2 | [Scrappa](https://datacircle.dev/linkedin-company-post-apis/scrappa/10-pack) | $10 pack | 71.2 | 50 | $0.025 per 1,000 posts when each call returns 12 posts | 2026-11-17 |
 | 3 | [Fetchin](https://datacircle.dev/linkedin-company-post-apis/fetchin/50-monthly) | $50 monthly | 67.5 | 86 | $0.01 per 1,000 posts when each call returns 100 posts | 2026-10-26 |
 | 4 | [HarvestAPI](https://datacircle.dev/linkedin-company-post-apis/harvestapi/20-pack) | $20 pack | 65.9 | 88 | $0.04 per 1,000 posts when each call returns 100 posts | 2026-10-26 |
-| 5 | [AnyAPI](https://datacircle.dev/linkedin-company-post-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-company-posts) | top-up from $10, Manual top-up, LinkedIn Company Posts | 61.3 | 75 | $0.058 per 1,000 posts when each call returns 50 posts | 2026-10-25 |
-| 6 | [Anysite](https://datacircle.dev/linkedin-company-post-apis/anysite/300-monthly) | $300 monthly | 58 | 75 | $0.16 per 1,000 posts when each call returns 10 posts | 2026-10-25 |
+| 5 | [AnyAPI](https://datacircle.dev/linkedin-company-post-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-company-posts) | top-up from $10, Manual top-up, LinkedIn Company Posts | 61.4 | 75 | $0.058 per 1,000 posts when each call returns 50 posts | 2026-10-25 |
+| 6 | [Anysite](https://datacircle.dev/linkedin-company-post-apis/anysite/300-monthly) | $300 monthly | 58.1 | 75 | $0.16 per 1,000 posts when each call returns 10 posts | 2026-10-25 |
 | 7 | [API Direct](https://datacircle.dev/linkedin-company-post-apis/api-direct/pay-as-you-go) | pay as you go, Pay per request | 54.5 | 68 | $0.60 per 1,000 posts when each call returns 10 posts | 2026-10-23 |
 | 8 | [Bridgly](https://datacircle.dev/linkedin-company-post-apis/bridgly/top-up-from-5) | top-up from $5 | 54 | 74 | $2.00 per 1,000 posts | 2026-11-07 |
 | 9 | [Captapi](https://datacircle.dev/linkedin-company-post-apis/captapi/9-monthly) | $9 monthly | 53 | 45 | $0.45 per 1,000 posts when each call returns 10 posts | 2026-10-25 |
-| 10 | [Datamagnet](https://datacircle.dev/linkedin-company-post-apis/datamagnet/199-monthly) | $199 monthly | 51.5 | 74 | $0.80 per 1,000 posts when each call returns 100 posts | 2026-10-26 |
-| 11 | [The Swarm](https://datacircle.dev/linkedin-company-post-apis/the-swarm/500-monthly) | $500 monthly | 51.2 | 57 | $1.00 per 1,000 posts when each call returns 10 posts | 2026-10-26 |
-| 12 | [ScrapingDaddy](https://datacircle.dev/linkedin-company-post-apis/scrapingdaddy/15-monthly) | $15 monthly | 49.9 | 50 | $0.15 per 1,000 posts when each call returns 10 posts | 2026-11-15 |
+| 10 | [Datamagnet](https://datacircle.dev/linkedin-company-post-apis/datamagnet/199-monthly) | $199 monthly | 51.6 | 74 | $0.80 per 1,000 posts when each call returns 100 posts | 2026-10-26 |
+| 11 | [The Swarm](https://datacircle.dev/linkedin-company-post-apis/the-swarm/500-monthly) | $500 monthly | 51.3 | 57 | $1.00 per 1,000 posts when each call returns 10 posts | 2026-10-26 |
+| 12 | [ScrapingDaddy](https://datacircle.dev/linkedin-company-post-apis/scrapingdaddy/49-monthly) | $49 monthly | 50 | 50 | $0.098 per 1,000 posts when each call returns 10 posts | 2026-11-15 |
 | 13 | [Social Fetch](https://datacircle.dev/linkedin-company-post-apis/social-fetch/14-pack-starter-get-v2-linkedin-organizations-organizationid-posts) | $14 pack, Starter, List LinkedIn organization posts | 48.5 | 80 |  | 2026-10-28 |
 | 14 | [Superagnt](https://datacircle.dev/linkedin-company-post-apis/superagnt/top-up-from-10) | top-up from $10 | 48.3 | 78 |  | 2026-11-08 |
 | 15 | [SocQ](https://datacircle.dev/linkedin-company-post-apis/socq/top-up-from-5) | top-up from $5 | 47.9 | 70 | $5.00 per 1,000 posts | 2026-11-15 |

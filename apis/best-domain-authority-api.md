@@ -1,6 +1,6 @@
 # Domain authority API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Majestic ranks first in our benchmark, with an Overall score of 54.9 out of 100. Majestic scores 44 out of 100 for accuracy. Majestic's plan "$399.99 monthly" costs $0.80 per 1,000 domains. We rank 21 providers. We last tested them on 2026-12-01.
 

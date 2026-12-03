@@ -1,6 +1,6 @@
 # LinkedIn profile comment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 HarvestAPI ranks first in our benchmark, with an Overall score of 75 out of 100. HarvestAPI scores 95 out of 100 for accuracy. HarvestAPI's plan "$280 pack" costs $0.023 per 1,000 comments when each call returns 100 comments. We rank 7 providers. We last tested them on 2026-11-30. Our price sheet lists 34 LinkedIn profile comment API providers: [LinkedIn profile comment API pricing](https://datacircle.dev/linkedin-profile-comment-api-pricing).
 

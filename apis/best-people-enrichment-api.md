@@ -1,6 +1,6 @@
 # People enrichment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 LeadOcean ranks first in our benchmark, with an Overall score of 80.5 out of 100. LeadOcean scores 60 out of 100 for accuracy. On accuracy alone, Reverse Contact scores highest: 77 out of 100. LeadOcean's plan "$497 monthly" costs $0 extra per 1,000 people. LeadOcean adds no charge per call to the $497 monthly price. We rank 35 providers. We last tested them on 2026-11-24. Our price sheet lists 249 people enrichment API providers: [People enrichment API pricing](https://datacircle.dev/people-enrichment-api-pricing).
 

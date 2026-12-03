@@ -1,6 +1,6 @@
 # Facebook Marketplace search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 FetchGoblin ranks first in our benchmark, with an Overall score of 62.8 out of 100. FetchGoblin scores 74 out of 100 for accuracy. FetchGoblin's plan "top-up from $5" costs $1.49 per 1,000 searches. We rank 9 providers. We last tested them on 2026-11-17.
 

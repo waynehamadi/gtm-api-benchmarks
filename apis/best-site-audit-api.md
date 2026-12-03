@@ -1,8 +1,8 @@
 # Site audit API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-Geekflare ranks first in our benchmark, with an Overall score of 65.2 out of 100. Geekflare scores 99 out of 100 for accuracy. Geekflare's plan "$69 monthly" costs $6.90 per 1,000 sites. We rank 3 providers. We last tested them on 2026-11-26. Our price sheet lists 41 site audit API providers: [Site audit API pricing](https://datacircle.dev/site-audit-api-pricing).
+Geekflare ranks first in our benchmark, with an Overall score of 65.2 out of 100. Geekflare scores 99 out of 100 for accuracy. Geekflare's plan "$69 monthly" costs $6.90 per 1,000 sites. We rank 3 providers. We last tested them on 2026-11-26. Our price sheet lists 42 site audit API providers: [Site audit API pricing](https://datacircle.dev/site-audit-api-pricing).
 
 Every plan below is on our ranking page, [Site audit API: best providers in 2026](https://datacircle.dev/best-site-audit-api).
 

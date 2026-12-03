@@ -1,6 +1,6 @@
 # LinkedIn company search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
 Up2Data ranks first in our benchmark, with an Overall score of 89.4 out of 100. Up2Data scores 100 out of 100 for accuracy. Up2Data's plan "$200 pack, 100K" costs $0.08 per 1,000 companies when each call returns 25 companies. We rank 14 providers. We last tested them on 2026-11-09. Our price sheet lists 55 LinkedIn company search API providers: [LinkedIn company search API pricing](https://datacircle.dev/linkedin-company-search-api-pricing).
 

@@ -1,19 +1,19 @@
 # Instagram comment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-Tapline ranks first in our benchmark, with an Overall score of 74.9 out of 100. Tapline scores 58 out of 100 for accuracy. On accuracy alone, GetSocialAPI scores highest: 85 out of 100. Tapline's plan "$199 monthly" costs $0.013 per 1,000 comments when each call returns 15 comments. We rank 11 providers. We last tested them on 2026-12-02. Our price sheet lists 43 Instagram comment API providers: [Instagram comment API pricing](https://datacircle.dev/instagram-comment-api-pricing).
+Tapline ranks first in our benchmark, with an Overall score of 75 out of 100. Tapline scores 58 out of 100 for accuracy. On accuracy alone, GetSocialAPI scores highest: 85 out of 100. Tapline's plan "$199 monthly" costs $0.013 per 1,000 comments when each call returns 15 comments. We rank 11 providers. We last tested them on 2026-12-02. Our price sheet lists 45 Instagram comment API providers: [Instagram comment API pricing](https://datacircle.dev/instagram-comment-api-pricing).
 
 Every plan below is on our ranking page, [Instagram comment API: best providers in 2026](https://datacircle.dev/best-instagram-comment-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Tapline](https://datacircle.dev/instagram-comment-apis/tapline/199-monthly) | $199 monthly | 74.9 | 58 | $0.013 per 1,000 comments when each call returns 15 comments | 2026-11-15 |
+| 1 | [Tapline](https://datacircle.dev/instagram-comment-apis/tapline/199-monthly) | $199 monthly | 75 | 58 | $0.013 per 1,000 comments when each call returns 15 comments | 2026-11-15 |
 | 2 | [DataGuru](https://datacircle.dev/instagram-comment-apis/dataguru/top-up-from-10) | top-up from $10 | 70.7 | 47 | $0.002 per 1,000 comments when each call returns 500 comments | 2026-11-30 |
-| 3 | [handlehaul](https://datacircle.dev/instagram-comment-apis/handlehaul/499-pack-600000-credits-get-instagram-posts-post-comments) | $499 pack, 600,000 credits | 70.3 | 61 | $0.055 per 1,000 comments when each call returns 15 comments | 2026-12-02 |
+| 3 | [handlehaul](https://datacircle.dev/instagram-comment-apis/handlehaul/499-pack-600000-credits-get-instagram-posts-post-comments) | $499 pack, 600,000 credits | 70.5 | 61 | $0.055 per 1,000 comments when each call returns 15 comments | 2026-12-02 |
 | 4 | [GetSocialAPI](https://datacircle.dev/instagram-comment-apis/getsocialapi/299-monthly) | $299 monthly | 65.1 | 85 | $0.03 per 1,000 comments when each call returns 20 comments | 2026-11-15 |
-| 5 | [SocialScrape](https://datacircle.dev/instagram-comment-apis/socialscrape/209-monthly) | $209 monthly | 63.9 | 46 | $0.10 per 1,000 comments when each call returns 14 comments | 2026-11-15 |
-| 6 | [Bridgly](https://datacircle.dev/instagram-comment-apis/bridgly/top-up-from-5) | top-up from $5 | 52 | 60 | $0.20 per 1,000 comments when each call returns 10 comments | 2026-11-15 |
+| 5 | [SocialScrape](https://datacircle.dev/instagram-comment-apis/socialscrape/209-monthly) | $209 monthly | 64.1 | 46 | $0.10 per 1,000 comments when each call returns 14 comments | 2026-11-15 |
+| 6 | [Bridgly](https://datacircle.dev/instagram-comment-apis/bridgly/top-up-from-5) | top-up from $5 | 52.2 | 60 | $0.20 per 1,000 comments when each call returns 10 comments | 2026-11-15 |
 | 7 | [Finewisdom](https://datacircle.dev/instagram-comment-apis/finewisdom/top-up) | top-up | 46.3 | 70 |  | 2026-11-26 |
 | 8 | [SocialCrawl](https://datacircle.dev/instagram-comment-apis/socialcrawl/15-pack) | £15 (about $20) pack | 40.9 | 57 |  | 2026-11-15 |
 | 9 | [ScrapeCreators](https://datacircle.dev/instagram-comment-apis/scrapecreators/47-pack-freelance-get-v2-instagram-post-comments-comments) | $47 pack, Freelance | 37.1 | 50 |  | 2026-11-15 |

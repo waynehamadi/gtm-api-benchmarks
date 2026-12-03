@@ -1,8 +1,8 @@
 # SERP API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
 
-SearchApi ranks first in our benchmark, with an Overall score of 52.4 out of 100. SearchApi scores 74 out of 100 for accuracy. SearchApi's plan "$500 monthly, Scale Plan" costs $2.00 per 1,000 searches. We rank 106 providers. We last tested them on 2026-12-02. Our price sheet lists 280 SERP API providers: [SERP API pricing](https://datacircle.dev/serp-api-pricing).
+SearchApi ranks first in our benchmark, with an Overall score of 52.4 out of 100. SearchApi scores 74 out of 100 for accuracy. SearchApi's plan "$500 monthly, Scale Plan" costs $2.00 per 1,000 searches. We rank 106 providers. We last tested them on 2026-12-02. Our price sheet lists 281 SERP API providers: [SERP API pricing](https://datacircle.dev/serp-api-pricing).
 
 Every plan below is on our ranking page, [SERP API: best providers in 2026](https://datacircle.dev/best-serp-api).
 
