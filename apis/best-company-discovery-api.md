@@ -1,6 +1,6 @@
 # Company discovery API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 GetProspect ranks first in our benchmark, with an Overall score of 94.8 out of 100. GetProspect scores 100 out of 100 for accuracy. GetProspect's plan "$49 monthly" costs $0 extra per 1,000 companies. The $49 monthly price covers any number of companies. We rank 92 providers. We last tested them on 2026-11-30. Our price sheet lists 380 company discovery API providers: [Company discovery API pricing](https://datacircle.dev/company-discovery-api-pricing).
 
@@ -10,7 +10,7 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [GetProspect](https://datacircle.dev/company-discovery-apis/getprospect/49-monthly) | $49 monthly | 94.8 | 100 | $0 extra per 1,000. The $49 monthly price covers any number of companies | 2026-11-25 |
 | 2 | [Hunter](https://datacircle.dev/company-discovery-apis/hunter/49-monthly-starter-post-discover) | $49 monthly, Starter | 84.6 | 72 | $0 extra per 1,000 companies. Hunter adds no charge per call to the $49 monthly price | 2026-10-21 |
-| 3 | [Skrapp](https://datacircle.dev/company-discovery-apis/skrapp/349-monthly) | $349 monthly | 81 | 98 | $0 extra per 1,000 companies. Skrapp adds no charge per call to the $349 monthly price | 2026-10-25 |
+| 3 | [Skrapp](https://datacircle.dev/company-discovery-apis/skrapp/349-monthly) | $349 monthly | 81.1 | 98 | $0 extra per 1,000 companies. Skrapp adds no charge per call to the $349 monthly price | 2026-10-25 |
 | 4 | [Loopster](https://datacircle.dev/company-discovery-apis/loopster/449-monthly) | $449 monthly | 80.3 | 85 | $0 extra per 1,000 companies. Loopster adds no charge per call to the $449 monthly price | 2026-11-07 |
 | 5 | [PeopleSearch.im](https://datacircle.dev/company-discovery-apis/peoplesearch-im/5-pack) | $5 pack | 80.2 | 94 | $0 extra per 1,000. The plan's price covers any number of companies | 2026-11-03 |
 | 6 | [LeadMagic](https://datacircle.dev/company-discovery-apis/leadmagic/499-monthly) | $499 monthly | 79.3 | 98 | $0 extra per 1,000 companies. LeadMagic adds no charge per call to the $499 monthly price | 2026-10-22 |
@@ -19,14 +19,14 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | 9 | [LeadMCP](https://datacircle.dev/company-discovery-apis/leadmcp/49-monthly) | $49 monthly | 77.9 | 91 | $0.049 per 1,000 companies | 2026-11-06 |
 | 10 | [QuickEnrich](https://datacircle.dev/company-discovery-apis/quickenrich/399-monthly) | $399 monthly | 77.7 | 51 | $0 extra per 1,000. The $399 monthly price covers any number of companies | 2026-10-22 |
 | 11 | [LeadOcean](https://datacircle.dev/company-discovery-apis/leadocean/497-monthly) | $497 monthly | 74.9 | 58 | $0.02 per 1,000 companies | 2026-11-22 |
-| 12 | [Prospeo](https://datacircle.dev/company-discovery-apis/prospeo/249-monthly) | $249 monthly | 73.6 | 90 | $0.66 per 1,000 companies when each call returns 25 companies | 2026-10-21 |
-| 13 | [AnyAPI](https://datacircle.dev/company-discovery-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-company-search-crustdata) | top-up from $10, Manual top-up, Company Search - Crustdata | 72.5 | 96 | $1.44 per 1,000 companies when each call returns 250 companies | 2026-10-22 |
+| 12 | [Prospeo](https://datacircle.dev/company-discovery-apis/prospeo/49-monthly) | $49 monthly | 73.6 | 90 | $0.98 per 1,000 companies when each call returns 25 companies | 2026-10-21 |
+| 13 | [AnyAPI](https://datacircle.dev/company-discovery-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-company-search-crustdata) | top-up from $10, Manual top-up, Company Search - Crustdata | 72.4 | 96 | $1.44 per 1,000 companies when each call returns 250 companies | 2026-10-22 |
 | 14 | [Crustdata](https://datacircle.dev/company-discovery-apis/crustdata/top-up-from-5-pay-as-you-go-post-company-search-search-companies) | top-up from $5, Pay-as-you-go | 71.2 | 96 | $8.82 per 1,000 companies | 2026-10-24 |
-| 15 | [Village](https://datacircle.dev/company-discovery-apis/village/1-monthly) | $1 monthly, Core | 71 | 90 | $2.00 per 1,000 companies | 2026-11-18 |
+| 15 | [Village](https://datacircle.dev/company-discovery-apis/village/1-monthly) | $1 monthly, Core | 70.9 | 90 | $2.00 per 1,000 companies | 2026-11-18 |
 | 16 | [Cleanlist](https://datacircle.dev/company-discovery-apis/cleanlist/89-monthly) | $89 monthly | 67.2 | 65 | $0 extra per 1,000 companies. Cleanlist adds no charge per call to the $89 monthly price | 2026-11-22 |
 | 17 | [BetterContact](https://datacircle.dev/company-discovery-apis/bettercontact/199-monthly) | $199 monthly | 65.2 | 97 | $3.98 per 1,000 companies | 2026-11-06 |
-| 18 | [JobsPipe](https://datacircle.dev/company-discovery-apis/jobspipe/9-80-pack-credit-pack-without-an-account-post-v1-jobs-companies) | top-up from $9.80, Credit pack without an account | 65 | 81 | $1.96 per 1,000 companies | 2026-10-25 |
-| 19 | [GetLeads](https://datacircle.dev/company-discovery-apis/getleads/497-monthly-unlimited-post-api-v1-companies-search) | $497 monthly, Unlimited | 64.2 | 61 | $0.083 per 1,000 companies | 2026-10-29 |
+| 18 | [JobsPipe](https://datacircle.dev/company-discovery-apis/jobspipe/9-80-pack-credit-pack-without-an-account-post-v1-jobs-companies) | top-up from $9.80, Credit pack without an account | 64.9 | 81 | $1.96 per 1,000 companies | 2026-10-25 |
+| 19 | [GetLeads](https://datacircle.dev/company-discovery-apis/getleads/497-monthly-unlimited-post-api-v1-companies-search) | $497 monthly, Unlimited | 64.3 | 61 | $0.083 per 1,000 companies | 2026-10-29 |
 | 20 | [Hirebase](https://datacircle.dev/company-discovery-apis/hirebase/249-monthly) | $249 monthly | 63.4 | 90 | $4.98 per 1,000 companies | 2026-11-18 |
 | 21 | [Signalbase](https://datacircle.dev/company-discovery-apis/signalbase/99-monthly) | €99 monthly | 62 | 97 | $0.56 per 1,000 companies when each call returns 100 companies | 2026-10-26 |
 | 22 | [Extruct](https://datacircle.dev/company-discovery-apis/extruct/149-monthly-pro-post-v1-companies-search) | $149 monthly, Pro | 61.2 | 87 | $0.037 per 1,000 companies when each call returns 2,000 companies | 2026-10-25 |
@@ -35,7 +35,7 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | 25 | [Exa](https://datacircle.dev/company-discovery-apis/exa/top-up-from-5-developer-pay-as-you-go-post-search-search) | top-up from $5, Developer (pay as you go), Search | 59.1 | 84 | $0.70 per 1,000 companies when each call returns 10 companies | 2026-11-01 |
 | 26 | [Bright Data](https://datacircle.dev/company-discovery-apis/bright-data/top-up-pay-as-you-go-post-search-company-search-companies-ludicrous) | top-up, Pay as you go, Search companies (Ludicrous) | 58 | 89 | $0.02 per 1,000 companies when each call returns 100 companies | 2026-11-02 |
 | 27 | [OneShot](https://datacircle.dev/company-discovery-apis/oneshot/top-up-from-0-01-card-via-stripe-checkout) | top-up from $0.01, Card via Stripe Checkout | 57.9 | 73 | $0.10 per 1,000 companies when each call returns 100 companies | 2026-10-29 |
-| 28 | [Findymail](https://datacircle.dev/company-discovery-apis/findymail/399-monthly) | $399 monthly, Business Plus | 57.7 | 64 | $1.33 per 1,000 companies | 2026-11-05 |
+| 28 | [Findymail](https://datacircle.dev/company-discovery-apis/findymail/399-monthly) | $399 monthly, Business Plus | 57.6 | 64 | $1.33 per 1,000 companies | 2026-11-05 |
 | 29 | [PreceptAI](https://datacircle.dev/company-discovery-apis/preceptai/59-monthly) | £59 (about $79) monthly | 54.7 | 100 | $26.23 per 1,000 companies | 2026-11-21 |
 | 30 | [Bloomberry](https://datacircle.dev/company-discovery-apis/bloomberry/299-monthly-pro-get-accounts-tech-json) | $299 monthly, Pro | 54.5 | 96 | $46.00 per 1,000 companies | 2026-10-21 |
 | 31 | [Instantly](https://datacircle.dev/company-discovery-apis/instantly/500-monthly-hyper-credits-3-post-api-v2-supersearch-enrichment-company-lists-create-a-company-list-build-theirstack) | $500 monthly, Hyper credits 3, Create a company list build, TheirStack | 52.8 | 86 | $22.22 per 1,000 companies | 2026-10-24 |
@@ -46,7 +46,7 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | 36 | [DiscoLike](https://datacircle.dev/company-discovery-apis/discolike/99-monthly) | $99 monthly | 49.6 | 69 | $3.50 per 1,000 companies | 2026-10-27 |
 | 37 | [Diffbot](https://datacircle.dev/company-discovery-apis/diffbot/299-monthly) | $299 monthly | 48.2 | 65 | $29.90 per 1,000 companies | 2026-10-24 |
 | 38 | [CompanyEnrich](https://datacircle.dev/company-discovery-apis/companyenrich/149-monthly-pro-post-companies-search-search) | $149 monthly, Pro | 47.8 | 61 | $2.98 per 1,000 companies | 2026-10-24 |
-| 39 | [Sumble](https://datacircle.dev/company-discovery-apis/sumble/99-monthly-pro-post-v9-organizations-organizations) | $99 monthly, Pro | 47.7 | 54 | $10.00 per 1,000 companies | 2026-10-26 |
+| 39 | [Sumble](https://datacircle.dev/company-discovery-apis/sumble/99-monthly-pro-post-v9-organizations-organizations) | $99 monthly, Pro | 47.6 | 54 | $10.00 per 1,000 companies | 2026-10-26 |
 | 40 | [Lusha](https://datacircle.dev/company-discovery-apis/lusha/49-90-monthly-starter-post-v3-companies-prospecting-prospecting-companies) | $49.90 monthly, Starter | 45.2 | 61 | $4.99 per 1,000 companies | 2026-10-20 |
 | 41 | [Perigon](https://datacircle.dev/company-discovery-apis/perigon/250-monthly) | $250 monthly | 43 | 50 | $0.50 per 1,000 companies when each call returns 50 companies | 2026-10-30 |
 | 42 | [People Data Labs](https://datacircle.dev/company-discovery-apis/people-data-labs/100-monthly) | $100 monthly | 41.1 | 53 | $100.00 per 1,000 companies | 2026-10-20 |
@@ -58,8 +58,8 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | 48 | [Leadbase](https://datacircle.dev/company-discovery-apis/leadbase/390-monthly) | €390 monthly | 49.8 | 49 | $2.16 per 1,000 companies | 2026-11-20 |
 | 49 | [Xverum](https://datacircle.dev/company-discovery-apis/xverum/1-monthly) | $1 monthly | 49.2 | 26 | $0.45 per 1,000 companies | 2026-10-28 |
 | 50 | [The Swarm](https://datacircle.dev/company-discovery-apis/the-swarm/500-monthly-premium-1000-post-v3-companies-fetch) | $500 monthly, Premium 1000 | 48.1 | 38 | $10.00 per 1,000 companies | 2026-10-20 |
-| 51 | [Fokals](https://datacircle.dev/company-discovery-apis/fokals/pay-as-you-go-past-10000-companies-a-month) | pay as you go, Past 10,000 companies a month | 47.5 | 46 | $20.00 per 1,000 companies | 2026-11-18 |
-| 52 | [PredictLeads](https://datacircle.dev/company-discovery-apis/predictleads/pay-as-you-go-10001-100000-api-calls-get-discover-companies) | pay as you go, 10,001-100,000 API Calls, Discover Companies | 45.7 | 36 | $10.00 per 1,000 companies | 2026-10-25 |
+| 51 | [Fokals](https://datacircle.dev/company-discovery-apis/fokals/pay-as-you-go-past-10000-companies-a-month) | pay as you go, Past 10,000 companies a month | 47.4 | 46 | $20.00 per 1,000 companies | 2026-11-18 |
+| 52 | [PredictLeads](https://datacircle.dev/company-discovery-apis/predictleads/pay-as-you-go-10001-100000-api-calls-get-discover-companies) | pay as you go, 10,001-100,000 API Calls, Discover Companies | 45.6 | 36 | $10.00 per 1,000 companies | 2026-10-25 |
 | 53 | [Datahyena](https://datacircle.dev/company-discovery-apis/datahyena/30-pack) | $30 pack | 43.1 | 32 | $60.00 per 1,000 companies | 2026-11-06 |
 | 54 | [FirmenData](https://datacircle.dev/company-discovery-apis/firmendata/top-up-from-5-account-credits-from-5-500-credits-get-v1-companies-search-advanced-search) | top-up from €5, Account, credits from €5 (500 credits) | 41.2 | 29 | $0.23 per 1,000 companies when each call returns 50 companies | 2026-11-09 |
 | 55 | [Parsers VC](https://datacircle.dev/company-discovery-apis/parsers-vc/249-monthly-scale-get-startups-list-startups) | $249 monthly, Scale | 41.1 | 46 | $3.32 per 1,000 companies | 2026-10-24 |
@@ -77,7 +77,7 @@ Every plan below is on our ranking page, [Company discovery API: best providers 
 | 67 | [SAM.gov](https://datacircle.dev/company-discovery-apis/sam-gov/free-non-federal-user-with-no-role-in-sam-gov) | free, Non-federal user with no Role in SAM.gov | 57.4 | 8 | $0.00 per 1,000 companies | 2026-11-08 |
 | 68 | [TrustMRR](https://datacircle.dev/company-discovery-apis/trustmrr/free) | free | 57.1 | 1 | $0.00 per 1,000 companies | 2026-11-07 |
 | 69 | [AgentData](https://datacircle.dev/company-discovery-apis/agentdata/299-monthly-business-get-signals) | $299 monthly, Business | 38.3 | 3 | $1.99 per 1,000 companies | 2026-11-18 |
-| 70 | [Jobven](https://datacircle.dev/company-discovery-apis/jobven/199-monthly-growth-get-v1-public-company-profiles) | $199 monthly, Growth, List Company Profiles | 38.1 | 1 | $3.98 per 1,000 companies | 2026-10-30 |
+| 70 | [Jobven](https://datacircle.dev/company-discovery-apis/jobven/199-monthly-growth-get-v1-public-company-profiles) | $199 monthly, Growth, List Company Profiles | 38 | 1 | $3.98 per 1,000 companies | 2026-10-30 |
 | 71 | [ExploreYC](https://datacircle.dev/company-discovery-apis/exploreyc/50-monthly-pro-get-companies) | $50 monthly, Pro | 35.9 | 4 | $0.033 per 1,000 companies when you use all 500 calls a day, each returning 100 companies | 2026-11-22 |
 | 72 | [Scoris](https://datacircle.dev/company-discovery-apis/scoris/19-pack) | €19 pack | 34.8 | 8 | $0.0043 per 1,000 companies when each call returns 10,000 companies | 2026-11-03 |
 | 73 | [Recent Funding](https://datacircle.dev/company-discovery-apis/recent-funding/10-pack-pay-as-you-go-10-top-up-get-companies) | $10 pack, Pay as you go ($10 top-up) | 34 | 5 | $0.05 per 1,000 companies when each call returns 2,000 companies | 2026-11-17 |

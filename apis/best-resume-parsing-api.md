@@ -1,6 +1,6 @@
 # Resume parsing API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Mindee ranks first in our benchmark, with an Overall score of 75.8 out of 100. Mindee scores 97 out of 100 for accuracy. On accuracy alone, Extracta.ai and Klippa score highest, with 99 out of 100 each. Mindee's plan "€439 monthly, Starter, 10,000 credits, billed monthly" costs $49.40 per 1,000 resumes. We rank 14 providers. We last tested them on 2026-12-02. Our price sheet lists 32 resume parsing API providers: [Resume parsing API pricing](https://datacircle.dev/resume-parsing-api-pricing).
 

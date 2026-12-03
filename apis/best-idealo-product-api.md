@@ -1,6 +1,6 @@
 # Idealo product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 PricePirate ranks first in our benchmark, with an Overall score of 58.1 out of 100. PricePirate scores 89 out of 100 for accuracy. PricePirate's plan "$220 monthly, 50K" costs $4.40 per 1,000 products. We rank 3 providers. We last tested them on 2026-12-01. Our price sheet lists 10 Idealo product API providers: [Idealo product API pricing](https://datacircle.dev/idealo-product-api-pricing).
 

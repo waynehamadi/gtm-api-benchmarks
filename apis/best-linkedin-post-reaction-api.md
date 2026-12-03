@@ -1,6 +1,6 @@
 # LinkedIn post reaction API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Fetchin ranks first in our benchmark, with an Overall score of 77 out of 100. Fetchin scores 100 out of 100 for accuracy. Fetchin's plan "$50 monthly, Subscription 50K, Get Post Reactions" costs $0.01 per 1,000 reactions when each call returns 100 reactions. We rank 14 providers. We last tested them on 2026-11-08. Our price sheet lists 50 LinkedIn post reaction API providers: [LinkedIn post reaction API pricing](https://datacircle.dev/linkedin-post-reaction-api-pricing).
 

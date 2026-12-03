@@ -1,6 +1,6 @@
 # Job postings API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Rezifi ranks first in our benchmark, with an Overall score of 92.7 out of 100. Rezifi scores 87 out of 100 for accuracy. Rezifi's plan "free" costs nothing. We rank 77 providers. We last tested them on 2026-11-30. Our price sheet lists 168 job postings API providers: [Job postings API pricing](https://datacircle.dev/job-postings-api-pricing).
 
@@ -10,7 +10,7 @@ Every plan below is on our ranking page, [Job postings API: best providers in 20
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Rezifi](https://datacircle.dev/job-posting-apis/rezifi/free) | free | 92.7 | 87 | $0.00 per 1,000 jobs | 2026-11-20 |
 | 2 | [JobsByLevel](https://datacircle.dev/job-posting-apis/jobsbylevel/free) | free | 90.7 | 77 | $0.00 per 1,000 jobs | 2026-11-10 |
-| 3 | [freehire](https://datacircle.dev/job-posting-apis/freehire/29-monthly-api-get-jobs-search) | $29 monthly, API, Search open jobs | 87.5 | 89 | $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price | 2026-10-28 |
+| 3 | [freehire](https://datacircle.dev/job-posting-apis/freehire/29-monthly-api-get-jobs-search) | $29 monthly, API, Search open jobs | 87.7 | 90 | $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price | 2026-10-28 |
 | 4 | [OfferMagnet](https://datacircle.dev/job-posting-apis/offermagnet/free) | free | 86.3 | 81 | $0.00 per 1,000 jobs | 2026-11-10 |
 | 5 | [Vibeworker](https://datacircle.dev/job-posting-apis/vibeworker/19-monthly) | $19 monthly | 85.4 | 88 | $0 extra per 1,000. The $19 monthly price covers any number of jobs | 2026-11-11 |
 | 6 | [Resume Booster](https://datacircle.dev/job-posting-apis/resume-booster/free-key-post-agent-mcp) | free key | 84.4 | 82 | $0.00 per 1,000 jobs | 2026-11-11 |

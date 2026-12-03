@@ -1,8 +1,8 @@
 # YouTube transcript API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-FetchTranscript ranks first in our benchmark, with an Overall score of 75.1 out of 100. FetchTranscript scores 69 out of 100 for accuracy. On accuracy alone, YTranscript scores highest: 85 out of 100. FetchTranscript's plan "$9 pack" costs $0.90 per 1,000 videos. We rank 45 providers. We last tested them on 2026-12-01. Our price sheet lists 127 YouTube transcript API providers: [YouTube transcript API pricing](https://datacircle.dev/youtube-transcript-api-pricing).
+FetchTranscript ranks first in our benchmark, with an Overall score of 75.1 out of 100. FetchTranscript scores 69 out of 100 for accuracy. On accuracy alone, YTranscript scores highest: 85 out of 100. FetchTranscript's plan "$9 pack" costs $0.90 per 1,000 videos. We rank 45 providers. We last tested them on 2026-12-01. Our price sheet lists 128 YouTube transcript API providers: [YouTube transcript API pricing](https://datacircle.dev/youtube-transcript-api-pricing).
 
 Every plan below is on our ranking page, [YouTube transcript API: best providers in 2026](https://datacircle.dev/best-youtube-transcript-api).
 

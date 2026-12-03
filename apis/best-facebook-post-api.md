@@ -1,6 +1,6 @@
 # Facebook post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 EveryInfra ranks first in our benchmark, with an Overall score of 70.5 out of 100. EveryInfra scores 65 out of 100 for accuracy. On accuracy alone, GetSocialAPI scores highest: 78 out of 100. EveryInfra's plan "$10 pack" costs $0.056 per 1,000 posts when each call returns 50 posts. We rank 21 providers. We last tested them on 2026-11-27. Our price sheet lists 88 Facebook post API providers: [Facebook post API pricing](https://datacircle.dev/facebook-post-api-pricing).
 

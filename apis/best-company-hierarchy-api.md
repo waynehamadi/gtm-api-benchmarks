@@ -1,8 +1,8 @@
 # Company hierarchy API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-DiscoLike ranks first in our benchmark, with an Overall score of 63.5 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 15 providers. We last tested them on 2026-11-23. Our price sheet lists 124 company hierarchy API providers: [Company hierarchy API pricing](https://datacircle.dev/company-hierarchy-api-pricing).
+DiscoLike ranks first in our benchmark, with an Overall score of 63.5 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 14 providers. We last tested them on 2026-11-23. Our price sheet lists 123 company hierarchy API providers: [Company hierarchy API pricing](https://datacircle.dev/company-hierarchy-api-pricing).
 
 Every plan below is on our ranking page, [Company hierarchy API: best providers in 2026](https://datacircle.dev/best-company-hierarchy-api).
 
@@ -22,7 +22,6 @@ Every plan below is on our ranking page, [Company hierarchy API: best providers 
 | 12 | [OTB Studio](https://datacircle.dev/company-hierarchy-apis/otb-studio/99-monthly) | €99 monthly | 44.3 | 47 | $74.27 per 1,000 companies | 2026-11-23 |
 | 13 | [GlobalEntity API](https://datacircle.dev/company-hierarchy-apis/globalentity-api/59-monthly) | €59 monthly | 58.4 | 17 | $0 extra per 1,000. The €59 monthly price covers any number of companies | 2026-11-15 |
 | 14 | [GLEIF](https://datacircle.dev/company-hierarchy-apis/gleif/free-get-api-v1-lei-records-id-direct-children) | free, Direct Child(ren) | 0 | 0 | $0.00 per 1,000 companies | 2026-11-15 |
-| 15 | [USAspending](https://datacircle.dev/company-hierarchy-apis/usaspending/free) | free | 0 | 0 | $0.00 per 1,000 companies |  |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

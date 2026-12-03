@@ -1,6 +1,6 @@
 # G2 API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 77.6 out of 100. Scrappa scores 66 out of 100 for accuracy. On accuracy alone, Scavio scores highest: 73 out of 100. Scrappa's plan "$500 pack" costs $0.024 per 1,000 reviews when each call returns 10 reviews. We rank 6 providers. We last tested them on 2026-10-30.
 

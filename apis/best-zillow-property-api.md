@@ -1,6 +1,6 @@
 # Zillow property details API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 ScrapeUnblocker ranks first in our benchmark, with an Overall score of 75.7 out of 100. ScrapeUnblocker scores 75 out of 100 for accuracy. On accuracy alone, Zillapi scores highest: 98 out of 100. ScrapeUnblocker's plan "€299 monthly" costs $0.76 per 1,000 properties. We rank 13 providers. We last tested them on 2026-11-25. Our price sheet lists 45 Zillow property API providers: [Zillow property details API pricing](https://datacircle.dev/zillow-property-api-pricing).
 

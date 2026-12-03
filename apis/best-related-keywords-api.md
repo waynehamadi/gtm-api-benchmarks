@@ -1,6 +1,6 @@
 # Related keywords API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 DataForSEO ranks first in our benchmark, with an Overall score of 61.2 out of 100. DataForSEO scores 87 out of 100 for accuracy. DataForSEO's plan "top-up from $50, Pay as you go, Keyword Ideas" costs $0.12 per 1,000 keywords. We rank 23 providers. We last tested them on 2026-12-01.
 
@@ -13,12 +13,12 @@ Every plan below is on our ranking page, [Related keywords API: best providers i
 | 3 | [D50](https://datacircle.dev/related-keywords-apis/d50/99-monthly) | $99 monthly | 35.7 | 46 |  | 2026-11-27 |
 | 4 | [Answer Socrates](https://datacircle.dev/related-keywords-apis/answer-socrates/69-monthly-aurelius-get-api-v1-keywords) | $69 monthly, Aurelius | 44.1 | 33 | $0.022 per 1,000 keywords when each call returns 1,276 keywords | 2026-11-17 |
 | 5 | [Seonio](https://datacircle.dev/related-keywords-apis/seonio/30-monthly) | $30 monthly | 40.6 | 31 | $0.16 per 1,000 keywords when each call returns 100 keywords | 2026-11-08 |
-| 6 | [SE Ranking](https://datacircle.dev/related-keywords-apis/se-ranking/29-monthly-add-on-monthly-billing-get-v1-keywords-similar) | $29 monthly, Add-on, monthly billing, Get similar keywords | 39.5 | 22 | $1.93 per 1,000 keywords | 2026-10-29 |
+| 6 | [SE Ranking](https://datacircle.dev/related-keywords-apis/se-ranking/29-monthly-add-on-monthly-billing-get-v1-keywords-similar) | $29 monthly, Add-on, monthly billing, Get similar keywords | 39.4 | 22 | $1.93 per 1,000 keywords | 2026-10-29 |
 | 7 | [MarketingTracer](https://datacircle.dev/related-keywords-apis/marketingtracer/9-75-monthly) | $9.75 monthly | 60.6 | 17 | $0 extra per 1,000. The $9.75 monthly price covers any number of keywords | 2026-11-24 |
 | 8 | [Dekadans](https://datacircle.dev/related-keywords-apis/dekadans/6-99-monthly) | $6.99 monthly | 59.9 | 18 | $0 extra per 1,000. The $6.99 monthly price covers any number of keywords | 2026-11-30 |
 | 9 | [Bing Webmaster Tools](https://datacircle.dev/related-keywords-apis/bing-webmaster-tools/free) | free | 58.4 | 16 | $0.00 per 1,000 keywords | 2026-11-05 |
 | 10 | [Morningscore](https://datacircle.dev/related-keywords-apis/morningscore/299-monthly) | $299 monthly | 44.8 | 15 | $0.60 per 1,000 keywords when each call returns 200 keywords | 2026-11-08 |
-| 11 | [Manifold](https://datacircle.dev/related-keywords-apis/manifold/79-monthly) | $79 monthly | 39.2 | 10 | $0.79 per 1,000 keywords | 2026-11-26 |
+| 11 | [Manifold](https://datacircle.dev/related-keywords-apis/manifold/49-monthly) | $49 monthly | 39.1 | 10 | $0.82 per 1,000 keywords | 2026-11-26 |
 | 12 | [Keyword Insights](https://datacircle.dev/related-keywords-apis/keyword-insights/99-monthly) | $99 monthly | 32.6 | 20 | $0.50 per 1,000 keywords when each call returns 10,000 keywords | 2026-11-06 |
 | 13 | [Argosor](https://datacircle.dev/related-keywords-apis/argosor/19-monthly) | $19 monthly | 31.1 | 18 |  | 2026-11-25 |
 | 14 | [Omkar Cloud](https://datacircle.dev/related-keywords-apis/omkar-cloud/16-monthly) | $16 monthly | 23.5 | 16 |  | 2026-11-05 |

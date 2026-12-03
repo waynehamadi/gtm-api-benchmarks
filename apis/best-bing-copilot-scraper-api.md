@@ -1,8 +1,8 @@
 # Bing Copilot scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-Datafuel.ai ranks first in our benchmark, with an Overall score of 78.3 out of 100. Datafuel.ai scores 94 out of 100 for accuracy. Datafuel.ai's plan "$499 monthly" costs $4.16 per 1,000 answers. We rank 8 providers. We last tested them on 2026-11-23. Our price sheet lists 52 Bing Copilot scraper API providers: [Bing Copilot scraper API pricing](https://datacircle.dev/bing-copilot-scraper-api-pricing).
+Datafuel.ai ranks first in our benchmark, with an Overall score of 78.3 out of 100. Datafuel.ai scores 94 out of 100 for accuracy. Datafuel.ai's plan "$499 monthly" costs $4.16 per 1,000 answers. We rank 8 providers. We last tested them on 2026-11-23. Our price sheet lists 55 Bing Copilot scraper API providers: [Bing Copilot scraper API pricing](https://datacircle.dev/bing-copilot-scraper-api-pricing).
 
 Every plan below is on our ranking page, [Bing Copilot scraper API: best providers in 2026](https://datacircle.dev/best-bing-copilot-scraper-api).
 

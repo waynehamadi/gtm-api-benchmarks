@@ -1,6 +1,6 @@
 # Website traffic API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Vaneform ranks first in our benchmark, with an Overall score of 65.3 out of 100. Vaneform scores 33 out of 100 for accuracy. On accuracy alone, TrafficChecker scores highest: 66 out of 100. Vaneform's plan "$12 monthly, Pro" costs $1.20 per 1,000 domains. We rank 6 providers. We last tested them on 2026-11-26. Our price sheet lists 23 website traffic API providers: [Website traffic API pricing](https://datacircle.dev/website-traffic-api-pricing).
 

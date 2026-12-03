@@ -1,14 +1,14 @@
 # Full job posting API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-freehire ranks first in our benchmark, with an Overall score of 87.5 out of 100. freehire scores 89 out of 100 for accuracy. freehire's plan "$29 monthly, API, Search open jobs" costs $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price. We rank 54 providers. We last tested them on 2026-11-30.
+freehire ranks first in our benchmark, with an Overall score of 87.7 out of 100. freehire scores 90 out of 100 for accuracy. freehire's plan "$29 monthly, API, Search open jobs" costs $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price. We rank 54 providers. We last tested them on 2026-11-30.
 
 Every plan below is on our ranking page, [Full job posting API: best providers in 2026](https://datacircle.dev/best-full-job-posting-api).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [freehire](https://datacircle.dev/job-posting-apis/freehire/29-monthly-api-get-jobs-search) | $29 monthly, API, Search open jobs | 87.5 | 89 | $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price | 2026-10-28 |
+| 1 | [freehire](https://datacircle.dev/job-posting-apis/freehire/29-monthly-api-get-jobs-search) | $29 monthly, API, Search open jobs | 87.7 | 90 | $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price | 2026-10-28 |
 | 2 | [Vibeworker](https://datacircle.dev/job-posting-apis/vibeworker/19-monthly) | $19 monthly | 85.4 | 88 | $0 extra per 1,000. The $19 monthly price covers any number of jobs | 2026-11-11 |
 | 3 | [Headcount Labs](https://datacircle.dev/job-posting-apis/headcount-labs/pay-as-you-go-first-100000-every-month-post-v1-jobs-search) | pay as you go, First 100,000 every month, Search with a JSON body | 83.5 | 80 | $0.00 per 1,000 jobs | 2026-11-10 |
 | 4 | [Himalayas](https://datacircle.dev/job-posting-apis/himalayas/free-api-key-get-jobs-api-search) | free API key, Search jobs | 82.2 | 88 | $0.00 per 1,000 jobs | 2026-10-28 |

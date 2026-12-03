@@ -1,6 +1,6 @@
 # Douyin profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 SocQ ranks first in our benchmark, with an Overall score of 71.6 out of 100. SocQ scores 98 out of 100 for accuracy. On accuracy alone, JustOneAPI scores highest: 100 out of 100. SocQ's plan "top-up from $5" costs $0.50 per 1,000 profiles. We rank 6 providers. We last tested them on 2026-11-26. Our price sheet lists 38 Douyin profile API providers: [Douyin profile API pricing](https://datacircle.dev/douyin-profile-api-pricing).
 

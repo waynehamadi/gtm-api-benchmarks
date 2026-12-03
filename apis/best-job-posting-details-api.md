@@ -1,6 +1,6 @@
 # Job posting details API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Arbetsförmedlingen ranks first in our benchmark, with an Overall score of 92 out of 100. Arbetsförmedlingen scores 84 out of 100 for accuracy. On accuracy alone, Nav scores highest: 85 out of 100. Arbetsförmedlingen's plan "free, Open data" costs nothing. We rank 40 providers. We last tested them on 2026-11-22. Our price sheet lists 101 job posting details API providers: [Job posting details API pricing](https://datacircle.dev/job-posting-details-api-pricing).
 

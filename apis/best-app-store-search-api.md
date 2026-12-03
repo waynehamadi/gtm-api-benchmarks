@@ -1,6 +1,6 @@
 # App Store search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 79.1 out of 100. Scrappa scores 77 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 searches. We rank 19 providers. We last tested them on 2026-11-17. Our price sheet lists 71 App Store search API providers: [App Store search API pricing](https://datacircle.dev/app-store-search-api-pricing).
 

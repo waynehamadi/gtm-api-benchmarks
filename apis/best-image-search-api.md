@@ -1,6 +1,6 @@
 # Image search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Kakao ranks first in our benchmark, with an Overall score of 94.3 out of 100. Kakao scores 94 out of 100 for accuracy. On accuracy alone, Searlo scores highest: 100 out of 100. Kakao's plan "free" costs nothing, up to 30,000 calls a day. We rank 38 providers. We last tested them on 2026-12-01.
 

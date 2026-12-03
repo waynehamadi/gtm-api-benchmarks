@@ -1,6 +1,6 @@
 # Business verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 GovFiles ranks first in our benchmark, with an Overall score of 74.8 out of 100. GovFiles scores 93 out of 100 for accuracy. On accuracy alone, Bosco Labs, SOSfinder and SavvyIQ score highest, with 100 out of 100 each. GovFiles's plan "top-up" costs $10.00 per 1,000 companies. We rank 17 providers. We last tested them on 2026-11-26. Our price sheet lists 225 business verification API providers: [Business verification API pricing](https://datacircle.dev/business-verification-api-pricing).
 

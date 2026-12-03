@@ -1,6 +1,6 @@
 # Phone validation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Signal House ranks first in our benchmark, with an Overall score of 62.8 out of 100. Signal House scores 100 out of 100 for accuracy. Signal House's plan "top-up from $10" costs $5.00 per 1,000 numbers. We rank 82 providers. We last tested them on 2026-12-02.
 
@@ -35,7 +35,7 @@ Every plan below is on our ranking page, [Phone validation API: best providers i
 | 25 | [Lead Identity Check](https://datacircle.dev/validate-phone-apis/lead-identity-check/pay-as-you-go) | pay as you go | 38.6 | 35 | $1.50 per 1,000 numbers | 2026-11-17 |
 | 26 | [Number Portability Lookup](https://datacircle.dev/validate-phone-apis/number-portability-lookup/top-up) | top-up | 33.7 | 45 | $2.50 per 1,000 numbers | 2026-11-14 |
 | 27 | [Mocean](https://datacircle.dev/validate-phone-apis/mocean/top-up) | top-up | 28.2 | 31 | $3.94 per 1,000 numbers | 2026-11-19 |
-| 28 | [QuietPass](https://datacircle.dev/validate-phone-apis/quietpass/5-pack-5-top-up-post-v1-phone-lookup-run-a-lookup-without-a-separate-quote-full) | $5 pack, $5 top-up, Run a lookup without a separate quote, full | 23.9 | 24 | $50.00 per 1,000 numbers | 2026-11-22 |
+| 28 | [QuietPass](https://datacircle.dev/validate-phone-apis/quietpass/5-pack-5-top-up-post-v1-phone-lookup-run-a-lookup-without-a-separate-quote-full) | $5 pack, $5 top-up, Run a lookup without a separate quote, full | 23.8 | 24 | $50.00 per 1,000 numbers | 2026-11-22 |
 | 29 | [LabsMobile](https://datacircle.dev/validate-phone-apis/labsmobile/top-up-from-9) | top-up from €9 | 16.3 | 19 |  | 2026-11-19 |
 | 30 | [AgentPhone](https://datacircle.dev/validate-phone-apis/agentphone/top-up) | top-up | 0 | 0 | $9.00 per 1,000 numbers | 2026-11-06 |
 | 31 | [Antideo](https://datacircle.dev/validate-phone-apis/antideo/5-monthly-50-requests-hour-get-phone-phone-number) | $5 monthly, 50 requests/hour | 0 | 0 | $0 extra per 1,000 numbers. Antideo adds no charge per call to the $5 monthly price | 2026-10-29 |
@@ -67,7 +67,7 @@ Every plan below is on our ranking page, [Phone validation API: best providers i
 | 57 | [Linq](https://datacircle.dev/validate-phone-apis/linq/260-monthly-pro-post-v3-capability-check-imessage) | $260 monthly, Pro, Check iMessage capability | 0 | 0 | $0 extra per 1,000 numbers. Linq adds no charge per call to the $260 monthly price | 2026-11-11 |
 | 58 | [Lookify](https://datacircle.dev/validate-phone-apis/lookify/199-monthly) | $199 monthly | 0 | 0 | $49.75 per 1,000 numbers | 2026-11-30 |
 | 59 | [Neutrino API](https://datacircle.dev/validate-phone-apis/neutrino-api/pay-as-you-go-on-demand) | pay as you go, On-Demand | 0 | 0 | $0.08 per 1,000 numbers | 2026-10-23 |
-| 60 | [NumberVerifyAPI](https://datacircle.dev/validate-phone-apis/numberverifyapi/9-99-pack) | $9.99 pack | 0 | 0 | $2.00 per 1,000 numbers | 2026-11-14 |
+| 60 | [NumberVerifyAPI](https://datacircle.dev/validate-phone-apis/numberverifyapi/9-99-pack) | $9.99 pack | 0 | 0 | $2.00 per 1,000 numbers | 2026-12-01 |
 | 61 | [NumCheckr](https://datacircle.dev/validate-phone-apis/numcheckr/29-monthly) | $29 monthly | 0 | 0 | $14.50 per 1,000 numbers | 2026-11-18 |
 | 62 | [Numverify by APILayer](https://datacircle.dev/validate-phone-apis/numverify-by-apilayer/14-99-monthly-starter) | $14.99 monthly, Starter | 0 | 0 | $3.00 per 1,000 numbers | 2026-10-26 |
 | 63 | [OpenLookup](https://datacircle.dev/validate-phone-apis/openlookup/9-monthly) | $9 monthly | 0 | 0 | $1.80 per 1,000 numbers | 2026-11-03 |

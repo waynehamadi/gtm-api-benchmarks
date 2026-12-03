@@ -1,6 +1,6 @@
 # Company headcount API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 86.9 out of 100. Scrappa scores 95 out of 100 for accuracy. On accuracy alone, Bridgly and Bright Data score highest, with 100 out of 100 each. Scrappa's plan "$10 pack" costs $0.30 per 1,000 companies. We rank 20 providers. We last tested them on 2026-11-24. Our price sheet lists 80 company headcount API providers: [Company headcount API pricing](https://datacircle.dev/company-headcount-api-pricing).
 

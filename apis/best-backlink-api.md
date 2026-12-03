@@ -1,8 +1,8 @@
 # Backlinks API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-DataForSEO ranks first in our benchmark, with an Overall score of 56.9 out of 100. DataForSEO scores 68 out of 100 for accuracy. DataForSEO's plan "top-up from $50" costs $0.036 per 1,000 backlinks. We rank 13 providers. We last tested them on 2026-11-30. Our price sheet lists 64 backlink API providers: [Backlinks API pricing](https://datacircle.dev/backlink-api-pricing).
+DataForSEO ranks first in our benchmark, with an Overall score of 56.9 out of 100. DataForSEO scores 68 out of 100 for accuracy. DataForSEO's plan "top-up from $50" costs $0.036 per 1,000 backlinks. We rank 13 providers. We last tested them on 2026-11-30. Our price sheet lists 65 backlink API providers: [Backlinks API pricing](https://datacircle.dev/backlink-api-pricing).
 
 Every plan below is on our ranking page, [Backlinks API: best providers in 2026](https://datacircle.dev/best-backlink-api).
 
@@ -15,7 +15,7 @@ Every plan below is on our ranking page, [Backlinks API: best providers in 2026]
 | 5 | [CrawlGraph](https://datacircle.dev/backlink-apis/crawlgraph/99-pack) | $99 pack | 37.6 | 19 | $0.00041 per 1,000 backlinks when each call returns 10,000 backlinks | 2026-11-08 |
 | 6 | [backlinks.sh](https://datacircle.dev/backlink-apis/backlinks-sh/10-pack) | $10 pack | 33.8 | 22 | $0.01 per 1,000 backlinks when each call returns 1,000 backlinks | 2026-11-29 |
 | 7 | [BacklinkMCP](https://datacircle.dev/backlink-apis/backlinkmcp/19-monthly) | $19 monthly | 56.7 | 11 | $0 extra per 1,000. The $19 monthly price covers any number of backlinks | 2026-11-23 |
-| 8 | [SE Ranking](https://datacircle.dev/backlink-apis/se-ranking/29-monthly-add-on-monthly-billing-get-v1-backlinks-raw) | $29 monthly, Add-on, monthly billing, Fetch backlinks in batches | 44.9 | 14 | $0.19 per 1,000 backlinks | 2026-10-30 |
+| 8 | [SE Ranking](https://datacircle.dev/backlink-apis/se-ranking/29-monthly-add-on-monthly-billing-get-v1-backlinks-raw) | $29 monthly, Add-on, monthly billing, Fetch backlinks in batches | 45 | 14 | $0.19 per 1,000 backlinks | 2026-10-30 |
 | 9 | [Ranxplorer](https://datacircle.dev/backlink-apis/ranxplorer/60-pack-avec-abonnement-150-k-get-v1-bls-raw) | €60 pack, Avec abonnement 150 k | 24.7 | 13 | $4.50 per 1,000 backlinks | 2026-11-06 |
 | 10 | [RankParse](https://datacircle.dev/backlink-apis/rankparse/15-monthly-pro-monthly-get-v1-backlinks) | $15 monthly, Pro (monthly) | 33.8 | 2 | $0.01 per 1,000 backlinks when each call returns 1,000 backlinks | 2026-10-30 |
 | 11 | [XOVI](https://datacircle.dev/backlink-apis/xovi/50-monthly) | $50 monthly | 23.5 | 1 | $0.01 per 1,000 backlinks when each call returns 100 backlinks | 2026-11-08 |

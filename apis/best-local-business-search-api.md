@@ -1,6 +1,6 @@
 # Local business search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Longdo Map ranks first in our benchmark, with an Overall score of 50 out of 100. Longdo Map scores 60 out of 100 for accuracy. On accuracy alone, OutreachPilot scores highest: 63 out of 100. Longdo Map's plan "฿13,750 (about $411) monthly, Basic" costs $0.034 per 1,000 places when each call returns 20 places. We rank 108 providers. We last tested them on 2026-12-02. Our price sheet lists 242 local business search API providers: [Local business search API pricing](https://datacircle.dev/local-business-search-api-pricing).
 
@@ -98,7 +98,7 @@ Every plan below is on our ranking page, [Local business search API: best provid
 | 88 | [Hashscraper](https://datacircle.dev/local-business-search-apis/hashscraper/21-99-pack) | $21.99 pack | 21.1 | 9 | $36.65 per 1,000 places | 2026-11-12 |
 | 89 | [PrismCrawl](https://datacircle.dev/local-business-search-apis/prismcrawl/5-pack-micro-post-v1-google-local) | $5 pack, Micro | 21 | 9 |  | 2026-11-21 |
 | 90 | [ScrapingBot.io](https://datacircle.dev/local-business-search-apis/scrapingbot-io/49-99-monthly-starter-post-api-v1-google-maps) | $49.99 monthly, Starter, Maps | 20.8 | 12 |  | 2026-11-07 |
-| 91 | [Osint](https://datacircle.dev/local-business-search-apis/osint/4-20-pack) | $4.20 pack | 20.4 | 7 |  | 2026-12-02 |
+| 91 | [osint.foundation](https://datacircle.dev/local-business-search-apis/osint-foundation/4-20-pack) | $4.20 pack | 20.4 | 7 |  | 2026-12-02 |
 | 92 | [Scale SERP](https://datacircle.dev/local-business-search-apis/scale-serp/29-monthly) | $29 monthly | 20.1 | 11 |  | 2026-11-05 |
 | 93 | [Arteemis](https://datacircle.dev/local-business-search-apis/arteemis/99-monthly) | €99 monthly | 17.3 | 9 |  | 2026-11-21 |
 | 94 | [Maps Harvest](https://datacircle.dev/local-business-search-apis/maps-harvest/250-monthly) | $250 monthly | 15.3 | 9 | $5.00 per 1,000 places | 2026-11-07 |

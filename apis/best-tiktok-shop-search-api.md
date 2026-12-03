@@ -1,6 +1,6 @@
 # TikTok Shop search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 SocialTap ranks first in our benchmark, with an Overall score of 61.8 out of 100. SocialTap scores 28 out of 100 for accuracy. On accuracy alone, SocQ scores highest: 40 out of 100. SocialTap's plan "$225 monthly" costs $1.13 per 1,000 searches. We rank 14 providers. We last tested them on 2026-11-28. Our price sheet lists 45 TikTok Shop search API providers: [TikTok Shop search API pricing](https://datacircle.dev/tiktok-shop-search-api-pricing).
 

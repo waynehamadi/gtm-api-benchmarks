@@ -1,8 +1,8 @@
 # SERP API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
-SearchApi ranks first in our benchmark, with an Overall score of 52.4 out of 100. SearchApi scores 74 out of 100 for accuracy. SearchApi's plan "$500 monthly, Scale Plan" costs $2.00 per 1,000 searches. We rank 106 providers. We last tested them on 2026-12-02. Our price sheet lists 281 SERP API providers: [SERP API pricing](https://datacircle.dev/serp-api-pricing).
+SearchApi ranks first in our benchmark, with an Overall score of 52.4 out of 100. SearchApi scores 74 out of 100 for accuracy. SearchApi's plan "$500 monthly, Scale Plan" costs $2.00 per 1,000 searches. We rank 107 providers. We last tested them on 2026-12-02. Our price sheet lists 283 SERP API providers: [SERP API pricing](https://datacircle.dev/serp-api-pricing).
 
 Every plan below is on our ranking page, [SERP API: best providers in 2026](https://datacircle.dev/best-serp-api).
 
@@ -67,7 +67,7 @@ Every plan below is on our ranking page, [SERP API: best providers in 2026](http
 | 57 | [Reserp](https://datacircle.dev/serp-apis/reserp/top-up-paid-first-2m-requests-post-v2-serp-structured) | top-up, Paid: first 2M requests, Structured results | 32.6 | 15 | $0.75 per 1,000 searches | 2026-11-04 |
 | 58 | [SteadyAPI](https://datacircle.dev/serp-apis/steadyapi/299-99-monthly) | $299.99 monthly | 32.6 | 9 | $0.60 per 1,000 searches | 2026-11-10 |
 | 59 | [MapleSerp](https://datacircle.dev/serp-apis/mapleserp/340-monthly-standard-get-api-serp-search-google-search) | $340 monthly | 31.7 | 14 | $0.68 per 1,000 searches | 2026-10-28 |
-| 60 | [GloryCloud](https://datacircle.dev/serp-apis/glorycloud/300-monthly-300k-advanced-post-api-serp-google-search) | $300 monthly | 31.7 | 10 | $1.00 per 1,000 searches | 2026-11-03 |
+| 60 | [GloryCloud](https://datacircle.dev/serp-apis/glorycloud/300-monthly-300k-advanced-post-api-serp-google-search) | $300 monthly | 31.6 | 10 | $1.00 per 1,000 searches | 2026-11-03 |
 | 61 | [OpenSERP](https://datacircle.dev/serp-apis/openserp/top-up-credits-get-v1-google-search) | top-up, Credits, Single-engine web search | 31.1 | 16 | $7.83 per 1,000 searches | 2026-10-28 |
 | 62 | [Pullbay](https://datacircle.dev/serp-apis/pullbay/9-monthly-hobby-get-google-search-search) | $9 monthly, Hobby | 29.3 | 13 | $50.00 per 1,000 searches | 2026-11-05 |
 | 63 | [API Direct](https://datacircle.dev/serp-apis/api-direct/pay-as-you-go-pay-per-request-get-v1-web-search-web-search) | pay as you go, Pay per request, Web Search | 29.2 | 13 | $4.00 per 1,000 searches | 2026-10-28 |
@@ -79,41 +79,42 @@ Every plan below is on our ranking page, [SERP API: best providers in 2026](http
 | 69 | [JustSerpAPI](https://datacircle.dev/serp-apis/justserpapi/400-monthly) | $400 monthly, Plus | 26.2 | 10 | $2.00 per 1,000 searches | 2026-11-06 |
 | 70 | [Serplify](https://datacircle.dev/serp-apis/serplify/top-up-from-25-25-top-up-post-v1-serp-tasks) | top-up from $25, Async tasks | 25.6 | 18 | $5.00 per 1,000 searches | 2026-11-04 |
 | 71 | [Databar](https://datacircle.dev/serp-apis/databar/495-monthly) | $495 monthly | 25.4 | 12 | $9.90 per 1,000 searches | 2026-11-04 |
-| 72 | [Serpstack](https://datacircle.dev/serp-apis/serpstack/199-99-monthly) | $199.99 monthly | 25.2 | 15 | $4.00 per 1,000 searches | 2026-10-27 |
+| 72 | [Serpstack](https://datacircle.dev/serp-apis/serpstack/199-99-monthly) | $199.99 monthly | 25.3 | 15 | $4.00 per 1,000 searches | 2026-10-27 |
 | 73 | [YepAPI](https://datacircle.dev/serp-apis/yepapi/top-up-pay-as-you-go-post-v1-seo-serp) | top-up, Pay as you go, SERP Analysis | 24.1 | 9 | $10.00 per 1,000 searches | 2026-11-05 |
 | 74 | [BedrockTap](https://datacircle.dev/serp-apis/bedrocktap/29-monthly) | $29 monthly | 23.6 | 8 | $10.50 per 1,000 searches | 2026-11-07 |
 | 75 | [Rankability](https://datacircle.dev/serp-apis/rankability/97-monthly-starter-post-search-intelligence-query-run-a-search-intelligence-query-google-organic) | $97 monthly, Starter | 22.1 | 11 |  | 2026-11-22 |
 | 76 | [AIsa](https://datacircle.dev/serp-apis/aisa/top-up-from-10-developer-post-apis-v1-dataforseo-serp-google-organic-live-advanced) | top-up from $10, Developer | 21.3 | 10 |  | 2026-11-10 |
-| 77 | [SEOClave](https://datacircle.dev/serp-apis/seoclave/8-pack) | $8 pack | 21 | 10 | $80.00 per 1,000 searches | 2026-11-30 |
-| 78 | [Serping API](https://datacircle.dev/serp-apis/serping-api/99-monthly) | $99 monthly | 20.7 | 10 | $1.98 per 1,000 searches | 2026-11-14 |
-| 79 | [Morningscore](https://datacircle.dev/serp-apis/morningscore/69-monthly-lite-post-v1-domains-domainid-keywords-live-serp) | $69 monthly, Lite | 20.6 | 8 | $138.00 per 1,000 searches | 2026-11-06 |
-| 80 | [SerpScraper.dev](https://datacircle.dev/serp-apis/serpscraper-dev/39-monthly) | $39 monthly, Pro | 54.3 | 6 | $0.13 per 1,000 searches | 2026-11-04 |
-| 81 | [Talordata](https://datacircle.dev/serp-apis/talordata/300-pack) | $300 pack | 46.9 | 4 | $0.60 per 1,000 searches | 2026-11-03 |
-| 82 | [SerpData](https://datacircle.dev/serp-apis/serpdata/40-pack) | $40 pack | 41.5 | 2 | $0.10 per 1,000 searches | 2026-11-09 |
-| 83 | [Crawlfox](https://datacircle.dev/serp-apis/crawlfox/498-pack-1000000-credits-post-v1-search-google-search) | $498 pack, 1,000,000 credits, Google Search | 35.5 | 4 | $0.50 per 1,000 searches | 2026-11-30 |
-| 84 | [SocialCrawl](https://datacircle.dev/serp-apis/socialcrawl/299-pack) | £299 (about $399) pack | 33.1 | 7 | $2.66 per 1,000 searches | 2026-11-04 |
-| 85 | [Froxy](https://datacircle.dev/serp-apis/froxy/250-monthly-scraper-pro-google-serp) | $250 monthly, Scraper Pro | 32.2 | 1 | $1.39 per 1,000 searches | 2026-12-02 |
-| 86 | [Infatica](https://datacircle.dev/serp-apis/infatica/65-monthly) | $65 monthly | 31.7 | 2 | $0.13 per 1,000 searches | 2026-11-07 |
-| 87 | [Autom](https://datacircle.dev/serp-apis/autom/375-pack-standard-get-v1-google-search) | $375 pack, Standard, Google Search | 31.5 | 5 | $0.75 per 1,000 searches | 2026-10-28 |
-| 88 | [FetchGoblin](https://datacircle.dev/serp-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 31.2 | 5 | $1.49 per 1,000 searches | 2026-11-06 |
-| 89 | [SerpResult](https://datacircle.dev/serp-apis/serpresult/99-monthly-business-get-v1-query-run-one-search-google-search) | $99 monthly, Business | 31 | 1 | $0.50 per 1,000 searches | 2026-11-11 |
-| 90 | [AnyCrawl](https://datacircle.dev/serp-apis/anycrawl/99-monthly) | $99 monthly | 30.8 | 4 | $0.66 per 1,000 searches | 2026-10-29 |
-| 91 | [Crawl4AI Cloud](https://datacircle.dev/serp-apis/crawl4ai-cloud/10-monthly) | $10 monthly | 29.3 | 2 | $1.00 per 1,000 searches | 2026-11-06 |
-| 92 | [Crawlbase](https://datacircle.dev/serp-apis/crawlbase/349-monthly-scale-1m-get-google-serp) | $349 monthly, Scale 1M, Google SERP | 29.1 | 5 | $0.70 per 1,000 searches | 2026-11-17 |
-| 93 | [browserfoundry by keirolabs](https://datacircle.dev/serp-apis/browserfoundry-by-keirolabs/99-99-monthly) | $99.99 monthly | 28.5 | 2 | $1.78 per 1,000 searches | 2026-10-30 |
-| 94 | [Scavio](https://datacircle.dev/serp-apis/scavio/500-monthly-growth-monthly-post-api-v2-google) | $500 monthly, Growth, Google Search | 28 | 4 | $1.00 per 1,000 searches | 2026-10-29 |
-| 95 | [Serqo](https://datacircle.dev/serp-apis/serqo/15-monthly-starter-post-v1-search-google-search-api) | $15 monthly, Starter | 27.1 | 6 |  | 2026-11-22 |
-| 96 | [RankSpot](https://datacircle.dev/serp-apis/rankspot/top-up-from-10) | top-up from $10 | 25.5 | 7 | $2.50 per 1,000 searches | 2026-11-11 |
-| 97 | [Suprsonic](https://datacircle.dev/serp-apis/suprsonic/29-monthly) | $29 monthly | 25.5 | 6 | $14.50 per 1,000 searches | 2026-11-12 |
-| 98 | [ProWebLook](https://datacircle.dev/serp-apis/proweblook/9-monthly) | $9 monthly | 23 | 1 | $0.90 per 1,000 searches | 2026-10-27 |
-| 99 | [Manifold](https://datacircle.dev/serp-apis/manifold/29-monthly-pro-post-mcp-seo-get-serp) | $29 monthly, Pro | 22.6 | 7 | $19.33 per 1,000 searches | 2026-11-29 |
-| 100 | [Rank Prompt](https://datacircle.dev/serp-apis/rank-prompt/18-pack) | $18 pack | 19.1 | 5 | $360.00 per 1,000 searches | 2026-11-06 |
-| 101 | [Serpel](https://datacircle.dev/serp-apis/serpel/5-pack) | €5 pack | 18.9 | 5 | $56.27 per 1,000 searches | 2026-11-07 |
-| 102 | [GeckoAPI](https://datacircle.dev/serp-apis/geckoapi/r-126-90-monthly) | R$126.90 (about $25) monthly | 18.5 | 5 |  | 2026-11-06 |
-| 103 | [Argosor](https://datacircle.dev/serp-apis/argosor/19-monthly) | $19 monthly | 0 | 0 | $0.76 per 1,000 searches | 2026-11-29 |
-| 104 | [SheerSEO](https://datacircle.dev/serp-apis/sheerseo/top-up-from-49-pay-per-use-tier-1-post-serp-submit-serp-high-priority-google) | top-up from $49, Pay Per Use Tier 1 | 0 | 0 | $1.90 per 1,000 searches | 2026-11-17 |
-| 105 | [SociaVault](https://datacircle.dev/serp-apis/sociavault/29-pack) | $29 pack | 0 | 0 | $4.83 per 1,000 searches | 2026-10-29 |
-| 106 | [XOVI](https://datacircle.dev/serp-apis/xovi/50-monthly-api-credits-add-on-get-keywords-getkeywordrankings-key-keyword-sengine-format-limit-skip-date-getkeywordrankings-google) | $50 monthly, API Credits add-on | 0 | 0 | $2.00 per 1,000 searches | 2026-11-06 |
+| 77 | [Mindcase](https://datacircle.dev/serp-apis/mindcase/19-99-pack) | $19.99 pack | 21.1 | 9 |  | 2026-12-02 |
+| 78 | [SEOClave](https://datacircle.dev/serp-apis/seoclave/8-pack) | $8 pack | 21 | 10 | $80.00 per 1,000 searches | 2026-11-30 |
+| 79 | [Serping API](https://datacircle.dev/serp-apis/serping-api/99-monthly) | $99 monthly | 20.7 | 10 | $1.98 per 1,000 searches | 2026-11-14 |
+| 80 | [Morningscore](https://datacircle.dev/serp-apis/morningscore/69-monthly-lite-post-v1-domains-domainid-keywords-live-serp) | $69 monthly, Lite | 20.6 | 8 | $138.00 per 1,000 searches | 2026-11-06 |
+| 81 | [SerpScraper.dev](https://datacircle.dev/serp-apis/serpscraper-dev/39-monthly) | $39 monthly, Pro | 54.3 | 6 | $0.13 per 1,000 searches | 2026-11-04 |
+| 82 | [Talordata](https://datacircle.dev/serp-apis/talordata/300-pack) | $300 pack | 46.8 | 4 | $0.60 per 1,000 searches | 2026-11-03 |
+| 83 | [SerpData](https://datacircle.dev/serp-apis/serpdata/40-pack) | $40 pack | 41.5 | 2 | $0.10 per 1,000 searches | 2026-11-09 |
+| 84 | [Crawlfox](https://datacircle.dev/serp-apis/crawlfox/498-pack-1000000-credits-post-v1-search-google-search) | $498 pack, 1,000,000 credits, Google Search | 35.5 | 4 | $0.50 per 1,000 searches | 2026-11-30 |
+| 85 | [SocialCrawl](https://datacircle.dev/serp-apis/socialcrawl/299-pack) | £299 (about $399) pack | 33.1 | 7 | $2.66 per 1,000 searches | 2026-11-04 |
+| 86 | [Froxy](https://datacircle.dev/serp-apis/froxy/250-monthly-scraper-pro-google-serp) | $250 monthly, Scraper Pro | 32.2 | 1 | $1.39 per 1,000 searches | 2026-12-02 |
+| 87 | [Infatica](https://datacircle.dev/serp-apis/infatica/65-monthly) | $65 monthly | 31.7 | 2 | $0.13 per 1,000 searches | 2026-11-07 |
+| 88 | [Autom](https://datacircle.dev/serp-apis/autom/375-pack-standard-get-v1-google-search) | $375 pack, Standard, Google Search | 31.4 | 5 | $0.75 per 1,000 searches | 2026-10-28 |
+| 89 | [FetchGoblin](https://datacircle.dev/serp-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 31.2 | 5 | $1.49 per 1,000 searches | 2026-11-06 |
+| 90 | [SerpResult](https://datacircle.dev/serp-apis/serpresult/99-monthly-business-get-v1-query-run-one-search-google-search) | $99 monthly, Business | 31 | 1 | $0.50 per 1,000 searches | 2026-11-11 |
+| 91 | [AnyCrawl](https://datacircle.dev/serp-apis/anycrawl/99-monthly) | $99 monthly | 30.8 | 4 | $0.66 per 1,000 searches | 2026-10-29 |
+| 92 | [Crawl4AI Cloud](https://datacircle.dev/serp-apis/crawl4ai-cloud/10-monthly) | $10 monthly | 29.3 | 2 | $1.00 per 1,000 searches | 2026-11-06 |
+| 93 | [Crawlbase](https://datacircle.dev/serp-apis/crawlbase/349-monthly-scale-1m-get-google-serp) | $349 monthly, Scale 1M, Google SERP | 29 | 5 | $0.70 per 1,000 searches | 2026-11-17 |
+| 94 | [browserfoundry by keirolabs](https://datacircle.dev/serp-apis/browserfoundry-by-keirolabs/99-99-monthly) | $99.99 monthly | 28.5 | 2 | $1.78 per 1,000 searches | 2026-10-30 |
+| 95 | [Scavio](https://datacircle.dev/serp-apis/scavio/500-monthly-growth-monthly-post-api-v2-google) | $500 monthly, Growth, Google Search | 28 | 4 | $1.00 per 1,000 searches | 2026-10-29 |
+| 96 | [Serqo](https://datacircle.dev/serp-apis/serqo/15-monthly-starter-post-v1-search-google-search-api) | $15 monthly, Starter | 27.1 | 6 |  | 2026-11-22 |
+| 97 | [RankSpot](https://datacircle.dev/serp-apis/rankspot/top-up-from-10) | top-up from $10 | 25.5 | 7 | $2.50 per 1,000 searches | 2026-11-11 |
+| 98 | [Suprsonic](https://datacircle.dev/serp-apis/suprsonic/29-monthly) | $29 monthly | 25.5 | 6 | $14.50 per 1,000 searches | 2026-11-12 |
+| 99 | [ProWebLook](https://datacircle.dev/serp-apis/proweblook/9-monthly) | $9 monthly | 23 | 1 | $0.90 per 1,000 searches | 2026-10-27 |
+| 100 | [Manifold](https://datacircle.dev/serp-apis/manifold/29-monthly-pro-post-mcp-seo-get-serp) | $29 monthly, Pro | 22.5 | 7 | $19.33 per 1,000 searches | 2026-11-29 |
+| 101 | [Rank Prompt](https://datacircle.dev/serp-apis/rank-prompt/18-pack) | $18 pack | 19.1 | 5 | $360.00 per 1,000 searches | 2026-11-06 |
+| 102 | [Serpel](https://datacircle.dev/serp-apis/serpel/5-pack) | €5 pack | 18.9 | 5 | $56.27 per 1,000 searches | 2026-11-07 |
+| 103 | [GeckoAPI](https://datacircle.dev/serp-apis/geckoapi/r-126-90-monthly) | R$126.90 (about $25) monthly | 18.5 | 5 |  | 2026-11-06 |
+| 104 | [Argosor](https://datacircle.dev/serp-apis/argosor/19-monthly) | $19 monthly | 0 | 0 | $0.76 per 1,000 searches | 2026-11-29 |
+| 105 | [SheerSEO](https://datacircle.dev/serp-apis/sheerseo/top-up-from-49-pay-per-use-tier-1-post-serp-submit-serp-high-priority-google) | top-up from $49, Pay Per Use Tier 1 | 0 | 0 | $1.90 per 1,000 searches | 2026-11-17 |
+| 106 | [SociaVault](https://datacircle.dev/serp-apis/sociavault/29-pack) | $29 pack | 0 | 0 | $4.83 per 1,000 searches | 2026-10-29 |
+| 107 | [XOVI](https://datacircle.dev/serp-apis/xovi/50-monthly-api-credits-add-on-get-keywords-getkeywordrankings-key-keyword-sengine-format-limit-skip-date-getkeywordrankings-google) | $50 monthly, API Credits add-on | 0 | 0 | $2.00 per 1,000 searches | 2026-11-06 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

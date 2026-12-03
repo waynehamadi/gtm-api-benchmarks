@@ -1,6 +1,6 @@
 # Snapchat profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 FetchProof ranks first in our benchmark, with an Overall score of 91 out of 100. FetchProof scores 100 out of 100 for accuracy. FetchProof's plan "$297 pack" costs $0.59 per 1,000 profiles. We rank 13 providers. We last tested them on 2026-11-30.
 

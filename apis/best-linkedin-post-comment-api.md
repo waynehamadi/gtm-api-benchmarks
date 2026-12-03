@@ -1,6 +1,6 @@
 # LinkedIn post comment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,682 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
 
 Fetchin ranks first in our benchmark, with an Overall score of 73.7 out of 100. Fetchin scores 88 out of 100 for accuracy. On accuracy alone, HarvestAPI scores highest: 94 out of 100. Fetchin's plan "$50 monthly, Subscription 50K, Get Post Comments" costs $0.01 per 1,000 comments when each call returns 100 comments. We rank 18 providers. We last tested them on 2026-11-16. Our price sheet lists 70 LinkedIn post comment API providers: [LinkedIn post comment API pricing](https://datacircle.dev/linkedin-post-comment-api-pricing).
 
