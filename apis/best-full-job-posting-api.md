@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-freehire ranks first in our benchmark, with an Overall score of 87.6 out of 100. freehire scores 89 out of 100 for accuracy. freehire's plan "$29 monthly, API, Search open jobs" costs $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price. We rank 55 providers. We last tested them on 2026-11-30.
+freehire ranks first in our benchmark, with an Overall score of 87.6 out of 100. freehire scores 89 out of 100 for accuracy. freehire's plan "$29 monthly, API, Search open jobs" costs $0 extra per 1,000 jobs. freehire adds no charge per call to the $29 monthly price. We rank 54 providers. We last tested them on 2026-11-30.
 
 Every plan below is on our ranking page, [Full job posting API: best providers in 2026](https://datacircle.dev/best-full-job-posting-api).
 
@@ -54,15 +54,14 @@ Every plan below is on our ranking page, [Full job posting API: best providers i
 | 44 | [Signalbase](https://datacircle.dev/job-posting-apis/signalbase/99-monthly-pro-get-signals-hiring) | €99 monthly, Pro | 30.4 | 20 | $0.56 per 1,000 jobs when each call returns 100 jobs | 2026-10-26 |
 | 45 | [JobsPikr](https://datacircle.dev/job-posting-apis/jobspikr/480-monthly) | $480 monthly | 15.5 | 24 | $19.20 per 1,000 jobs | 2026-10-27 |
 | 46 | [EndpointJobs](https://datacircle.dev/job-posting-apis/endpointjobs/free) | free | 59.8 | 2 | $0.00 per 1,000 jobs | 2026-11-11 |
-| 47 | [Findwork](https://datacircle.dev/job-posting-apis/findwork/free) | free | 59.5 | 1 | $0.00 per 1,000 jobs | 2026-11-30 |
-| 48 | [Remotive](https://datacircle.dev/job-posting-apis/remotive/free) | free | 56 | 4 | $0.00 per 1,000 jobs | 2026-11-27 |
-| 49 | [CuratorSearch](https://datacircle.dev/job-posting-apis/curatorsearch/free) | free | 54.8 | 1 | $0.00 per 1,000 jobs | 2026-11-10 |
-| 50 | [Web3.career](https://datacircle.dev/job-posting-apis/web3-career/free) | free | 54.7 | 6 | $0.00 per 1,000 jobs | 2026-11-14 |
-| 51 | [Forager](https://datacircle.dev/job-posting-apis/forager/50-monthly) | $50 monthly | 18.9 | 5 |  | 2026-10-28 |
-| 52 | [Clair](https://datacircle.dev/job-posting-apis/clair/30-monthly-starter-get-v1-glassdoor-jobs) | $30 monthly, Starter | 18 | 4 |  | 2026-10-27 |
-| 53 | [Crawlora](https://datacircle.dev/job-posting-apis/crawlora/9-monthly-starter-get-upwork-search) | $9 monthly, Starter | 17.5 | 1 |  | 2026-11-04 |
-| 54 | [Arbeitnow](https://datacircle.dev/job-posting-apis/arbeitnow/free) | free | 0 | 0 | $0.00 per 1,000 jobs | 2026-11-04 |
-| 55 | [Remote OK](https://datacircle.dev/job-posting-apis/remote-ok/free) | free | 0 | 0 | $0.00 per 1,000 jobs | 2026-11-04 |
+| 47 | [Remotive](https://datacircle.dev/job-posting-apis/remotive/free) | free | 56 | 4 | $0.00 per 1,000 jobs | 2026-11-27 |
+| 48 | [CuratorSearch](https://datacircle.dev/job-posting-apis/curatorsearch/free) | free | 54.8 | 1 | $0.00 per 1,000 jobs | 2026-11-10 |
+| 49 | [Web3.career](https://datacircle.dev/job-posting-apis/web3-career/free) | free | 54.7 | 6 | $0.00 per 1,000 jobs | 2026-11-14 |
+| 50 | [Forager](https://datacircle.dev/job-posting-apis/forager/50-monthly) | $50 monthly | 18.9 | 5 |  | 2026-10-28 |
+| 51 | [Clair](https://datacircle.dev/job-posting-apis/clair/30-monthly-starter-get-v1-glassdoor-jobs) | $30 monthly, Starter | 18 | 4 |  | 2026-10-27 |
+| 52 | [Crawlora](https://datacircle.dev/job-posting-apis/crawlora/9-monthly-starter-get-upwork-search) | $9 monthly, Starter | 17.5 | 1 |  | 2026-11-04 |
+| 53 | [Arbeitnow](https://datacircle.dev/job-posting-apis/arbeitnow/free) | free | 0 | 0 | $0.00 per 1,000 jobs | 2026-11-04 |
+| 54 | [Remote OK](https://datacircle.dev/job-posting-apis/remote-ok/free) | free | 0 | 0 | $0.00 per 1,000 jobs | 2026-11-04 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

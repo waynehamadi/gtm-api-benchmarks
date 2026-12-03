@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Signal House ranks first in our benchmark, with an Overall score of 62.8 out of 100. Signal House scores 100 out of 100 for accuracy. Signal House's plan "top-up from $10" costs $5.00 per 1,000 numbers. We rank 82 providers. We last tested them on 2026-12-01.
+Signal House ranks first in our benchmark, with an Overall score of 62.8 out of 100. Signal House scores 100 out of 100 for accuracy. Signal House's plan "top-up from $10" costs $5.00 per 1,000 numbers. We rank 82 providers. We last tested them on 2026-12-02.
 
 Every plan below is on our ranking page, [Phone validation API: best providers in 2026](https://datacircle.dev/best-phone-validation-api).
 
@@ -22,7 +22,7 @@ Every plan below is on our ranking page, [Phone validation API: best providers i
 | 12 | [TPSClear](https://datacircle.dev/validate-phone-apis/tpsclear/1-pack) | £1 (about $1) pack | 49.3 | 100 | $13.34 per 1,000 numbers | 2026-11-19 |
 | 13 | [NeuralVerge](https://datacircle.dev/validate-phone-apis/neuralverge/50-monthly) | $50 monthly | 48.9 | 88 | $100.00 per 1,000 numbers | 2026-11-19 |
 | 14 | [HLR Lookup](https://datacircle.dev/validate-phone-apis/hlr-lookup/370-pack-100000-lookups-post-apiv2-hlr) | £370 (about $493) pack, 100,000 lookups, Full HLR lookup | 48.5 | 58 | $4.93 per 1,000 numbers | 2026-11-19 |
-| 15 | [Postio](https://datacircle.dev/validate-phone-apis/postio/top-up-from-10) | top-up from £10 (about $13) | 48.1 | 57 | $13.34 per 1,000 numbers | 2026-11-19 |
+| 15 | [Postio](https://datacircle.dev/validate-phone-apis/postio/top-up-from-10) | top-up from £10 (about $13) | 48.1 | 57 | $13.34 per 1,000 numbers | 2026-12-02 |
 | 16 | [Data8](https://datacircle.dev/validate-phone-apis/data8/60-pack) | £60 (about $80) pack, 1,000 credits | 46.9 | 89 | $80.01 per 1,000 numbers | 2026-11-19 |
 | 17 | [CallerAPI](https://datacircle.dev/validate-phone-apis/callerapi/25-monthly-basic-get-api-network-lookup-phone) | $25 monthly, Basic, Carrier lookup API | 46.8 | 66 | $5.00 per 1,000 numbers | 2026-11-19 |
 | 18 | [EasySendSMS](https://datacircle.dev/validate-phone-apis/easysendsms/top-up-prepaid-credits-post-v1-rest-hlr-query) | top-up, Prepaid credits | 46.1 | 93 |  | 2026-11-18 |

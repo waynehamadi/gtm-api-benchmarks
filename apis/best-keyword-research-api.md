@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-DataForSEO ranks first in our benchmark, with an Overall score of 55 out of 100. DataForSEO scores 39 out of 100 for accuracy. DataForSEO's plan "top-up from $50, Pay as you go, Keyword Overview" costs $0.12 per 1,000 keywords. We rank 23 providers. We last tested them on 2026-11-30.
+DataForSEO ranks first in our benchmark, with an Overall score of 55 out of 100. DataForSEO scores 39 out of 100 for accuracy. DataForSEO's plan "top-up from $50, Pay as you go, Keyword Overview" costs $0.12 per 1,000 keywords. We rank 24 providers. We last tested them on 2026-12-02.
 
 Every plan below is on our ranking page, [Keyword research API: best providers in 2026](https://datacircle.dev/best-keyword-research-api).
 
@@ -23,14 +23,15 @@ Every plan below is on our ranking page, [Keyword research API: best providers i
 | 13 | [AppDrift](https://datacircle.dev/keyword-research-apis/appdrift/14-99-monthly) | $14.99 monthly | 55.3 | 7 | $0 extra per 1,000 keywords. AppDrift adds no charge per call to the $14.99 monthly price | 2026-11-07 |
 | 14 | [Dekadans](https://datacircle.dev/keyword-research-apis/dekadans/6-99-monthly-pro-post-research-get-keyword-metrics) | $6.99 monthly, Pro | 55 | 4 | $0 extra per 1,000. The $6.99 monthly price covers any number of keywords | 2026-11-11 |
 | 15 | [Bing Webmaster Tools](https://datacircle.dev/keyword-research-apis/bing-webmaster-tools/free-get-webmaster-api-svc-json-getkeywordstats) | free, GetKeywordStats | 51.1 | 4 | $0.00 per 1,000 keywords | 2026-10-30 |
-| 16 | [seodata.dev](https://datacircle.dev/keyword-research-apis/seodata-dev/4-99-monthly) | $4.99 monthly | 47.9 | 6 | $0 extra per 1,000. The $4.99 monthly price covers any number of keywords | 2026-11-05 |
-| 17 | [D50](https://datacircle.dev/keyword-research-apis/d50/99-monthly) | $99 monthly | 37.4 | 6 | $0 extra per 1,000 keywords. D50 adds no charge per call to the $99 monthly price | 2026-11-27 |
-| 18 | [BedrockTap](https://datacircle.dev/keyword-research-apis/bedrocktap/29-monthly) | $29 monthly | 34 | 7 | $6.00 per 1,000 keywords | 2026-11-08 |
-| 19 | [Seonio](https://datacircle.dev/keyword-research-apis/seonio/15-monthly-starter-post-api-v1-keywords-global) | $15 monthly, Starter | 31.5 | 8 | $1.00 per 1,000 keywords | 2026-11-07 |
-| 20 | [JSON SEO](https://datacircle.dev/keyword-research-apis/json-seo/top-up-balance-get-wordstat-frequency) | top-up, Balance | 34.7 | 1 | $0.12 per 1,000 keywords | 2026-11-17 |
-| 21 | [Arsenkin Tools](https://datacircle.dev/keyword-research-apis/arsenkin-tools/2490-monthly) | ₽2,490 (about $30) monthly | 30.3 | 2 | $0.35 per 1,000 keywords | 2026-11-10 |
-| 22 | [Trends MCP](https://datacircle.dev/keyword-research-apis/trends-mcp/49-monthly-pro-post-api-get-time-series) | $49 monthly, Pro, Get Time Series | 29.8 | 3 | $9.80 per 1,000 keywords | 2026-11-11 |
-| 23 | [Answer Socrates](https://datacircle.dev/google-trends-apis/answer-socrates/299-monthly) | $299 monthly | 20.4 | 2 | $11.96 per 1,000 keywords | 2026-11-05 |
+| 16 | [Local SEO Data](https://datacircle.dev/keyword-research-apis/local-seo-data/19-monthly-starter-post-v1-keywords-search-volume) | $19 monthly, Starter | 48.9 | 9 | $0.27 per 1,000 keywords | 2026-12-02 |
+| 17 | [seodata.dev](https://datacircle.dev/keyword-research-apis/seodata-dev/4-99-monthly) | $4.99 monthly | 47.9 | 6 | $0 extra per 1,000. The $4.99 monthly price covers any number of keywords | 2026-11-05 |
+| 18 | [D50](https://datacircle.dev/keyword-research-apis/d50/99-monthly) | $99 monthly | 37.4 | 6 | $0 extra per 1,000 keywords. D50 adds no charge per call to the $99 monthly price | 2026-11-27 |
+| 19 | [BedrockTap](https://datacircle.dev/keyword-research-apis/bedrocktap/29-monthly) | $29 monthly | 34 | 7 | $6.00 per 1,000 keywords | 2026-11-08 |
+| 20 | [Seonio](https://datacircle.dev/keyword-research-apis/seonio/15-monthly-starter-post-api-v1-keywords-global) | $15 monthly, Starter | 31.5 | 8 | $1.00 per 1,000 keywords | 2026-11-07 |
+| 21 | [JSON SEO](https://datacircle.dev/keyword-research-apis/json-seo/top-up-balance-get-wordstat-frequency) | top-up, Balance | 34.7 | 1 | $0.12 per 1,000 keywords | 2026-11-17 |
+| 22 | [Arsenkin Tools](https://datacircle.dev/keyword-research-apis/arsenkin-tools/2490-monthly) | ₽2,490 (about $30) monthly | 30.3 | 2 | $0.35 per 1,000 keywords | 2026-11-10 |
+| 23 | [Trends MCP](https://datacircle.dev/keyword-research-apis/trends-mcp/49-monthly-pro-post-api-get-time-series) | $49 monthly, Pro, Get Time Series | 29.8 | 3 | $9.80 per 1,000 keywords | 2026-11-11 |
+| 24 | [Answer Socrates](https://datacircle.dev/google-trends-apis/answer-socrates/299-monthly) | $299 monthly | 20.4 | 2 | $11.96 per 1,000 keywords | 2026-11-05 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 

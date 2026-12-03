@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-TwitterAPI.io ranks first in our benchmark, with an Overall score of 66.7 out of 100. TwitterAPI.io scores 98 out of 100 for accuracy. On accuracy alone, ProLevelMax scores highest: 99 out of 100. TwitterAPI.io's plan "$10 pack" costs $0.15 per 1,000 posts. We rank 3 providers. We last tested them on 2026-11-20. Our price sheet lists 50 X (Twitter) post search API providers: [X (Twitter) post search API pricing](https://datacircle.dev/x-twitter-post-search-api-pricing).
+TwitterAPI.io ranks first in our benchmark, with an Overall score of 66.7 out of 100. TwitterAPI.io scores 98 out of 100 for accuracy. On accuracy alone, ProLevelMax scores highest: 99 out of 100. TwitterAPI.io's plan "$10 pack" costs $0.15 per 1,000 posts. We rank 3 providers. We last tested them on 2026-11-20. Our price sheet lists 51 X (Twitter) post search API providers: [X (Twitter) post search API pricing](https://datacircle.dev/x-twitter-post-search-api-pricing).
 
 Every plan below is on our ranking page, [X (Twitter) post search API: best providers in 2026](https://datacircle.dev/best-x-twitter-post-search-api).
 

@@ -13,34 +13,34 @@ Every plan below is on our ranking page, [LinkedIn profile API: best providers i
 | 3 | [EveryInfra](https://datacircle.dev/linkedin-profile-apis/everyinfra/10-pack) | $10 pack | 76 | 66 | $0.78 per 1,000 profiles | 2026-11-06 |
 | 4 | [Fetchin](https://datacircle.dev/linkedin-profile-apis/fetchin/50-monthly-subscription-50k-get-api-v1-profile-get-profile-full) | $50 monthly, Subscription 50K, Get Profile, full | 71.2 | 89 | $2.00 per 1,000 profiles | 2026-10-27 |
 | 5 | [Mindcase](https://datacircle.dev/linkedin-profile-apis/mindcase/19-99-pack) | $19.99 pack | 70.1 | 75 | $4.00 per 1,000 profiles | 2026-11-07 |
-| 6 | [Baseloop](https://datacircle.dev/linkedin-profile-apis/baseloop/149-monthly) | €149 monthly | 66 | 48 | $0 extra per 1,000 profiles. Baseloop adds no charge per call to the €149 monthly price | 2026-11-29 |
+| 6 | [Baseloop](https://datacircle.dev/linkedin-profile-apis/baseloop/149-monthly) | €149 monthly | 66.1 | 48 | $0 extra per 1,000 profiles. Baseloop adds no charge per call to the €149 monthly price | 2026-11-29 |
 | 7 | [API for Agents](https://datacircle.dev/linkedin-profile-apis/api-for-agents/top-up-from-5) | top-up from $5 | 65.9 | 62 | $4.00 per 1,000 profiles | 2026-11-21 |
 | 8 | [Bridgly](https://datacircle.dev/linkedin-profile-apis/bridgly/top-up-from-5) | top-up from $5 | 65.9 | 57 | $4.00 per 1,000 profiles | 2026-10-26 |
 | 9 | [Orange Slice](https://datacircle.dev/linkedin-profile-apis/orange-slice/top-up) | top-up | 65.8 | 46 | $2.50 per 1,000 profiles | 2026-11-21 |
 | 10 | [AI Ark](https://datacircle.dev/linkedin-profile-apis/ai-ark/399-monthly-usage-based-plan-120000-credits-month-post-v1-people-export-single) | $399 monthly, Usage-Based Plan, 120,000 Credits / Month | 60.6 | 52 | $3.33 per 1,000 profiles | 2026-10-20 |
-| 11 | [HarvestAPI](https://datacircle.dev/linkedin-profile-apis/harvestapi/280-pack) | $280 pack | 60.1 | 85 | $3.70 per 1,000 profiles | 2026-10-27 |
+| 11 | [HarvestAPI](https://datacircle.dev/linkedin-profile-apis/harvestapi/280-pack) | $280 pack | 60.2 | 85 | $3.70 per 1,000 profiles | 2026-10-27 |
 | 12 | [SocialListeningAPI](https://datacircle.dev/linkedin-profile-apis/sociallisteningapi/100-pack) | $100 pack | 59 | 85 | $5.00 per 1,000 profiles | 2026-10-27 |
-| 13 | [Superagnt](https://datacircle.dev/linkedin-profile-apis/superagnt/29-monthly-data-credits-small-get-v1-data-linkedin) | $29 monthly, Data Credits Small | 58.3 | 59 | $8.10 per 1,000 profiles | 2026-11-06 |
+| 13 | [Superagnt](https://datacircle.dev/linkedin-profile-apis/superagnt/29-monthly-data-credits-small-get-v1-data-linkedin) | $29 monthly, Data Credits Small | 58.4 | 59 | $8.10 per 1,000 profiles | 2026-11-06 |
 | 14 | [The Swarm](https://datacircle.dev/linkedin-profile-apis/the-swarm/500-monthly-premium-1000-post-v3-profiles-fetch) | $500 monthly, Premium 1000 | 58 | 49 | $10.00 per 1,000 profiles | 2026-10-21 |
-| 15 | [AnyAPI](https://datacircle.dev/linkedin-profile-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-profile) | top-up from $10, Manual top-up, LinkedIn Profile | 57.4 | 67 | $2.90 per 1,000 profiles | 2026-10-28 |
-| 16 | [Datamagnet](https://datacircle.dev/linkedin-profile-apis/datamagnet/199-monthly-scale) | $199 monthly, Scale | 56.6 | 86 | $7.96 per 1,000 profiles | 2026-10-27 |
+| 15 | [AnyAPI](https://datacircle.dev/linkedin-profile-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-profile) | top-up from $10, Manual top-up, LinkedIn Profile | 57.5 | 67 | $2.90 per 1,000 profiles | 2026-10-28 |
+| 16 | [Datamagnet](https://datacircle.dev/linkedin-profile-apis/datamagnet/199-monthly-scale) | $199 monthly, Scale | 56.7 | 86 | $7.96 per 1,000 profiles | 2026-10-27 |
 | 17 | [Renidly](https://datacircle.dev/linkedin-profile-apis/renidly/290-pack) | $290 pack | 56.6 | 73 | $2.90 per 1,000 profiles | 2026-10-19 |
 | 18 | [WizLeads](https://datacircle.dev/linkedin-profile-apis/wizleads/449-quarterly) | $449 quarterly | 54 | 53 | $5.99 per 1,000 profiles | 2026-10-27 |
 | 19 | [InsightSocial](https://datacircle.dev/linkedin-profile-apis/insightsocial/9-99-monthly) | $9.99 monthly, Pro | 53.9 | 83 | $49.95 per 1,000 profiles | 2026-10-21 |
 | 20 | [Up2Data](https://datacircle.dev/linkedin-profile-apis/up2data/200-pack-100k-post-v1-profiles-enrich-enrich-a-profile-full) | $200 pack, 100K, Enrich a profile, full | 53.9 | 51 | $4.00 per 1,000 profiles | 2026-10-27 |
 | 21 | [ScrapeField](https://datacircle.dev/linkedin-profile-apis/scrapefield/149-pack) | $149 pack, 250,000 credits | 53.9 | 48 | $6.60 per 1,000 profiles | 2026-11-06 |
-| 22 | [Social Fetch](https://datacircle.dev/linkedin-profile-apis/social-fetch/29-monthly) | $29 monthly, Starter | 53.2 | 72 | $8.06 per 1,000 profiles | 2026-10-27 |
+| 22 | [Social Fetch](https://datacircle.dev/linkedin-profile-apis/social-fetch/29-monthly) | $29 monthly, Starter | 53.3 | 72 | $8.06 per 1,000 profiles | 2026-10-27 |
 | 23 | [API Direct](https://datacircle.dev/linkedin-profile-apis/api-direct/pay-as-you-go) | pay as you go, Pay per request | 52.9 | 64 | $6.00 per 1,000 profiles | 2026-10-22 |
 | 24 | [AIsa](https://datacircle.dev/linkedin-profile-apis/aisa/19-monthly-builder-get-apis-v1-linkedin-profiles) | $19 monthly, Builder | 51.7 | 69 | $26.60 per 1,000 profiles | 2026-11-12 |
-| 25 | [Vayne](https://datacircle.dev/linkedin-profile-apis/vayne/159-monthly) | $159 monthly, Expand | 50.7 | 56 | $12.72 per 1,000 profiles | 2026-10-26 |
-| 26 | [Enrich Layer](https://datacircle.dev/linkedin-profile-apis/enrich-layer/299-monthly-growth-get-api-v2-profile-person-profile-endpoint) | $299 monthly, Growth | 50.3 | 49 | $11.96 per 1,000 profiles | 2026-10-21 |
+| 25 | [Vayne](https://datacircle.dev/linkedin-profile-apis/vayne/159-monthly) | $159 monthly, Expand | 50.8 | 56 | $12.72 per 1,000 profiles | 2026-10-26 |
+| 26 | [Enrich Layer](https://datacircle.dev/linkedin-profile-apis/enrich-layer/299-monthly-growth-get-api-v2-profile-person-profile-endpoint) | $299 monthly, Growth | 50.4 | 49 | $11.96 per 1,000 profiles | 2026-10-21 |
 | 27 | [Skael](https://datacircle.dev/linkedin-profile-apis/skael/top-up) | top-up | 50.3 | 46 | $11.25 per 1,000 profiles | 2026-11-25 |
 | 28 | [Generect](https://datacircle.dev/linkedin-profile-apis/generect/top-up-from-20-pay-as-you-go-post-api-v1-enrich-database-lead) | top-up from $20, Pay as you go, Enrich lead from database | 49.6 | 60 | $20.00 per 1,000 profiles | 2026-10-20 |
 | 29 | [Goma](https://datacircle.dev/linkedin-profile-apis/goma/99-pack) | $99 pack | 49.5 | 49 | $9.90 per 1,000 profiles | 2026-11-12 |
-| 30 | [Anakin](https://datacircle.dev/linkedin-profile-apis/anakin/top-up-from-10-business-top-up) | top-up from $10, Business top-up | 47.9 | 45 | $15.20 per 1,000 profiles | 2026-10-28 |
-| 31 | [Forager](https://datacircle.dev/linkedin-profile-apis/forager/250-monthly) | $250 monthly | 44.9 | 45 | $15.43 per 1,000 profiles | 2026-10-28 |
-| 32 | [ScraperCompany](https://datacircle.dev/linkedin-profile-apis/scrapercompany/20-pack) | $20 pack | 44.1 | 59 | $40.00 per 1,000 profiles | 2026-11-29 |
-| 33 | [Fiber AI](https://datacircle.dev/linkedin-profile-apis/fiber-ai/top-up-from-3) | top-up from $3, Pay-as-you-go | 43.9 | 64 | $60.00 per 1,000 profiles | 2026-10-25 |
+| 30 | [Anakin](https://datacircle.dev/linkedin-profile-apis/anakin/top-up-from-10-business-top-up) | top-up from $10, Business top-up | 48 | 45 | $15.20 per 1,000 profiles | 2026-10-28 |
+| 31 | [Forager](https://datacircle.dev/linkedin-profile-apis/forager/100-monthly) | $100 monthly | 44.9 | 45 | $19.05 per 1,000 profiles | 2026-10-28 |
+| 32 | [ScraperCompany](https://datacircle.dev/linkedin-profile-apis/scrapercompany/20-pack) | $20 pack | 44 | 59 | $40.00 per 1,000 profiles | 2026-11-29 |
+| 33 | [Fiber AI](https://datacircle.dev/linkedin-profile-apis/fiber-ai/top-up-from-3) | top-up from $3, Pay-as-you-go | 43.8 | 64 | $60.00 per 1,000 profiles | 2026-10-25 |
 | 34 | [Listar](https://datacircle.dev/linkedin-profile-apis/listar/top-up-from-10) | top-up from €10 | 43.5 | 49 | $33.76 per 1,000 profiles | 2026-11-24 |
 | 35 | [Zooq](https://datacircle.dev/linkedin-profile-apis/zooq/20-pack-builder-get-api-v1-profile-full) | $20 pack, Builder | 43 | 67 | $80.00 per 1,000 profiles | 2026-10-21 |
 | 36 | [Crustdata](https://datacircle.dev/linkedin-profile-apis/crustdata/top-up-from-5) | top-up from $5 | 42 | 48 | $294.12 per 1,000 profiles | 2026-10-24 |
@@ -52,24 +52,24 @@ Every plan below is on our ranking page, [LinkedIn profile API: best providers i
 | 42 | [GetLeads](https://datacircle.dev/linkedin-profile-apis/getleads/497-monthly-unlimited-post-api-v1-enrich-from-linkedin) | $497 monthly, Unlimited, From LinkedIn profile URL: JSON batch | 68.9 | 28 | $0.083 per 1,000 profiles | 2026-10-29 |
 | 43 | [BlitzAPI](https://datacircle.dev/linkedin-profile-apis/blitzapi/top-up-from-0-60) | top-up from $0.60 | 67.5 | 32 | $1.00 per 1,000 profiles | 2026-10-22 |
 | 44 | [Scrappa](https://datacircle.dev/linkedin-profile-apis/scrappa/10-pack) | $10 pack | 64.1 | 28 | $0.30 per 1,000 profiles | 2026-10-27 |
-| 45 | [SocialTap](https://datacircle.dev/linkedin-profile-apis/socialtap/29-monthly) | $29 monthly | 62.1 | 31 | $1.45 per 1,000 profiles | 2026-11-21 |
+| 45 | [SocialTap](https://datacircle.dev/linkedin-profile-apis/socialtap/29-monthly) | $29 monthly | 62.2 | 31 | $1.45 per 1,000 profiles | 2026-11-21 |
 | 46 | [Tapline](https://datacircle.dev/linkedin-profile-apis/tapline/199-monthly) | $199 monthly | 60 | 23 | $0.40 per 1,000 profiles | 2026-11-12 |
 | 47 | [WebAutomation](https://datacircle.dev/linkedin-profile-apis/webautomation/99-monthly) | $99 monthly | 59.8 | 24 | $0.25 per 1,000 profiles | 2026-11-16 |
 | 48 | [B2BProfile API](https://datacircle.dev/linkedin-profile-apis/b2bprofile-api/19-monthly-starter-get-v1-profile-enrich-person-profile-work-history-api-for-linkedin) | $19 monthly, Starter | 58.5 | 23 | $0.76 per 1,000 profiles | 2026-11-12 |
 | 49 | [NeuralVerge](https://datacircle.dev/linkedin-profile-apis/neuralverge/50-monthly-base-post-functions-v1-run-extract) | $50 monthly, Base | 54.5 | 43 | $5.00 per 1,000 profiles | 2026-10-21 |
 | 50 | [BedrockTap](https://datacircle.dev/linkedin-profile-apis/bedrocktap/29-monthly) | $29 monthly | 53.1 | 33 | $5.00 per 1,000 profiles | 2026-11-08 |
-| 51 | [BeReach](https://datacircle.dev/linkedin-profile-apis/bereach/10-pack) | €10 pack | 52.9 | 42 | $7.31 per 1,000 profiles | 2026-11-07 |
+| 51 | [BeReach](https://datacircle.dev/linkedin-profile-apis/bereach/10-pack) | €10 pack | 53 | 42 | $7.31 per 1,000 profiles | 2026-11-07 |
 | 52 | [Icypeas](https://datacircle.dev/linkedin-profile-apis/icypeas/499-monthly) | $499 monthly | 51.8 | 37 | $7.49 per 1,000 profiles | 2026-10-27 |
 | 53 | [Scrupp](https://datacircle.dev/linkedin-profile-apis/scrupp/499-monthly-100000-credits-month-post-linkedin-profile) | $499 monthly, 100,000 credits / month | 51.7 | 41 | $4.99 per 1,000 profiles | 2026-11-21 |
 | 54 | [ScrapingBot](https://datacircle.dev/linkedin-profile-apis/scrapingbot/171-monthly) | €171 monthly | 49.5 | 23 | $3.85 per 1,000 profiles | 2026-10-21 |
-| 55 | [RouterGrowth](https://datacircle.dev/linkedin-profile-apis/routergrowth/499-monthly-scale-post-v1-run-person-enrichment) | $499 monthly, Scale | 46.7 | 27 | $5.20 per 1,000 profiles | 2026-10-26 |
+| 55 | [RouterGrowth](https://datacircle.dev/linkedin-profile-apis/routergrowth/499-monthly-scale-post-v1-run-person-enrichment) | $499 monthly, Scale | 46.8 | 27 | $5.20 per 1,000 profiles | 2026-10-26 |
 | 56 | [graph8](https://datacircle.dev/linkedin-profile-apis/graph8/499-monthly) | $499 monthly | 46.2 | 29 | $13.31 per 1,000 profiles | 2026-10-25 |
 | 57 | [SocQ](https://datacircle.dev/linkedin-profile-apis/socq/top-up-from-5) | top-up from $5 | 45.3 | 34 | $12.50 per 1,000 profiles | 2026-10-27 |
-| 58 | [SocialCrawl](https://datacircle.dev/linkedin-profile-apis/socialcrawl/299-pack) | £299 (about $399) pack, Pro | 44.9 | 37 | $13.29 per 1,000 profiles | 2026-10-21 |
-| 59 | [Context.dev](https://datacircle.dev/linkedin-profile-apis/context-dev/500-monthly) | $500 monthly | 44.4 | 33 | $10.00 per 1,000 profiles | 2026-10-27 |
+| 58 | [SocialCrawl](https://datacircle.dev/linkedin-profile-apis/socialcrawl/299-pack) | £299 (about $399) pack, Pro | 45 | 37 | $13.29 per 1,000 profiles | 2026-10-21 |
+| 59 | [Context.dev](https://datacircle.dev/linkedin-profile-apis/context-dev/500-monthly) | $500 monthly | 44.5 | 33 | $10.00 per 1,000 profiles | 2026-10-27 |
 | 60 | [Bowmark](https://datacircle.dev/linkedin-profile-apis/bowmark/pay-as-you-go) | pay as you go | 43.9 | 24 | $1.00 per 1,000 profiles | 2026-11-21 |
 | 61 | [Anysite](https://datacircle.dev/linkedin-profile-apis/anysite/300-monthly) | $300 monthly, Scale | 43.8 | 34 | $1.58 per 1,000 profiles | 2026-10-25 |
-| 62 | [Wellbyte](https://datacircle.dev/linkedin-profile-apis/wellbyte/top-up-pay-as-you-go-get-v1-linkedin-web-v2-get-user-profile) | top-up, Pay as you go | 42.6 | 24 | $11.00 per 1,000 profiles | 2026-11-21 |
+| 62 | [Wellbyte](https://datacircle.dev/linkedin-profile-apis/wellbyte/top-up-pay-as-you-go-get-v1-linkedin-web-v2-get-user-profile) | top-up, Pay as you go | 42.7 | 24 | $11.00 per 1,000 profiles | 2026-11-21 |
 | 63 | [Scavio](https://datacircle.dev/linkedin-profile-apis/scavio/500-monthly-growth-monthly-post-api-v1-linkedin-person) | $500 monthly, Growth, LinkedIn Person Profile | 42.5 | 30 | $1.00 per 1,000 profiles | 2026-10-29 |
 | 64 | [Piloterr](https://datacircle.dev/linkedin-profile-apis/piloterr/49-monthly) | $49 monthly | 41.8 | 30 | $2.72 per 1,000 profiles | 2026-11-06 |
 | 65 | [Pipecorn](https://datacircle.dev/linkedin-profile-apis/pipecorn/49-monthly-build-3000-credits-a-month-post-leads-single-enrich-enrich-people) | $49 monthly | 41.8 | 29 | $16.33 per 1,000 profiles | 2026-10-26 |
@@ -115,14 +115,14 @@ Every plan below is on our ranking page, [LinkedIn profile API: best providers i
 | 105 | [Parseium](https://datacircle.dev/linkedin-profile-apis/parseium/49-monthly) | $49 monthly | 39.5 | 14 | $0.33 per 1,000 profiles | 2026-11-12 |
 | 106 | [LeadMagic](https://datacircle.dev/linkedin-profile-apis/leadmagic/499-monthly) | $499 monthly | 39.1 | 17 | $9.98 per 1,000 profiles | 2026-10-22 |
 | 107 | [LeadIQ](https://datacircle.dev/linkedin-profile-apis/leadiq/130-50-monthly) | $130.50 monthly | 38.6 | 22 | $4.50 per 1,000 profiles | 2026-10-20 |
-| 108 | [Sorzio](https://datacircle.dev/linkedin-profile-apis/sorzio/39-monthly) | $39 monthly | 38.4 | 17 | $10.00 per 1,000 profiles | 2026-11-25 |
-| 109 | [Scrollhound](https://datacircle.dev/linkedin-profile-apis/scrollhound/49-monthly) | $49 monthly | 38.4 | 11 | $9.80 per 1,000 profiles | 2026-11-12 |
+| 108 | [Sorzio](https://datacircle.dev/linkedin-profile-apis/sorzio/39-monthly) | $39 monthly | 38.5 | 17 | $10.00 per 1,000 profiles | 2026-11-25 |
+| 109 | [Scrollhound](https://datacircle.dev/linkedin-profile-apis/scrollhound/49-monthly) | $49 monthly | 38.5 | 11 | $9.80 per 1,000 profiles | 2026-11-12 |
 | 110 | [WebScraping.AI](https://datacircle.dev/linkedin-profile-apis/webscraping-ai/29-monthly) | $29 monthly | 38.1 | 17 | $1.74 per 1,000 profiles | 2026-10-28 |
 | 111 | [ScrapeCreators](https://datacircle.dev/linkedin-profile-apis/scrapecreators/47-pack) | $47 pack | 37.8 | 14 | $1.88 per 1,000 profiles | 2026-10-27 |
 | 112 | [AxioAPI](https://datacircle.dev/linkedin-profile-apis/axioapi/5-monthly-creator-get-api-v1-social-linkedin-profile) | $5 monthly, Creator | 37.8 | 10 | $1.43 per 1,000 profiles | 2026-11-25 |
 | 113 | [socially](https://datacircle.dev/linkedin-profile-apis/socially/149-monthly-scale-post-v1-profiles-lookup) | $149 monthly, Scale | 34.9 | 15 | $2.98 per 1,000 profiles | 2026-11-21 |
 | 114 | [CreatorCrawl](https://datacircle.dev/linkedin-profile-apis/creatorcrawl/299-pack) | $299 pack | 34.5 | 13 | $2.99 per 1,000 profiles | 2026-10-26 |
-| 115 | [ZenRows](https://datacircle.dev/linkedin-profile-apis/zenrows/279-monthly-growth-g2-post-v1-jobs) | $279 monthly, Growth G2, Submit a job | 32.9 | 14 | $3.50 per 1,000 profiles | 2026-10-27 |
+| 115 | [ZenRows](https://datacircle.dev/linkedin-profile-apis/zenrows/279-monthly-growth-g2-post-v1-jobs) | $279 monthly, Growth G2, Submit a job | 33 | 14 | $3.50 per 1,000 profiles | 2026-10-27 |
 | 116 | [Lusha](https://datacircle.dev/linkedin-profile-apis/lusha/69-90-monthly) | $69.90 monthly | 32 | 9 | $4.66 per 1,000 profiles | 2026-10-20 |
 | 117 | [looot](https://datacircle.dev/linkedin-profile-apis/looot/top-up) | top-up | 24.7 | 19 |  | 2026-11-08 |
 | 118 | [Parse](https://datacircle.dev/linkedin-profile-apis/parse/30-monthly) | $30 monthly | 23.6 | 14 | $150.00 per 1,000 profiles | 2026-10-31 |
@@ -136,9 +136,9 @@ Every plan below is on our ranking page, [LinkedIn profile API: best providers i
 | 126 | [CrawlFeed](https://datacircle.dev/linkedin-profile-apis/crawlfeed/349-pack) | $349 pack | 41.4 | 7 | $4.65 per 1,000 profiles | 2026-11-21 |
 | 127 | [ScrapingDaddy](https://datacircle.dev/linkedin-profile-apis/scrapingdaddy/49-monthly) | $49 monthly | 35.3 | 5 | $0.98 per 1,000 profiles | 2026-11-21 |
 | 128 | [Tomba](https://datacircle.dev/linkedin-profile-apis/tomba/449-monthly) | $449 monthly | 34.1 | 4 | $8.98 per 1,000 profiles | 2026-10-26 |
-| 129 | [Enrow](https://datacircle.dev/linkedin-profile-apis/enrow/87-monthly) | $87 monthly | 33.5 | 5 | $8.70 per 1,000 profiles | 2026-10-29 |
+| 129 | [Enrow](https://datacircle.dev/linkedin-profile-apis/enrow/87-monthly) | $87 monthly | 33.6 | 5 | $8.70 per 1,000 profiles | 2026-10-29 |
 | 130 | [OneShot](https://datacircle.dev/linkedin-profile-apis/oneshot/top-up-from-0-01-card-via-stripe-checkout) | top-up from $0.01, Card via Stripe Checkout | 30.4 | 4 | $5.00 per 1,000 profiles | 2026-10-24 |
-| 131 | [Clearout](https://datacircle.dev/linkedin-profile-apis/clearout/360-monthly) | $360 monthly | 30.3 | 3 | $14.40 per 1,000 profiles | 2026-10-20 |
+| 131 | [Clearout](https://datacircle.dev/linkedin-profile-apis/clearout/360-monthly) | $360 monthly | 30.4 | 3 | $14.40 per 1,000 profiles | 2026-10-20 |
 | 132 | [AeroLeads](https://datacircle.dev/linkedin-profile-apis/aeroleads/299-pack) | $299 pack | 27.9 | 1 | $14.95 per 1,000 profiles | 2026-10-21 |
 | 133 | [Kipflow by Driva](https://datacircle.dev/linkedin-profile-apis/kipflow-by-driva/r-799-monthly) | R$799 (about $157) monthly | 0 | 0 | $77.12 per 1,000 profiles | 2026-11-07 |
 

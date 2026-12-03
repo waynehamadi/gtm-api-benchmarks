@@ -39,18 +39,18 @@ Every plan below is on our ranking page, [Domain WHOIS API: best providers in 20
 | 29 | [ByteWaveNetwork](https://datacircle.dev/domain-whois-apis/bytewavenetwork/free) | free | 70.4 | 64 | $0.00 per 1,000 domains | 2026-12-01 |
 | 30 | [Datakoot](https://datacircle.dev/domain-whois-apis/datakoot/10-monthly-pro-post-mcp-domain-intel-mcp) | $10 monthly, Pro, Domain Intel (MCP) | 66.1 | 86 | $0.20 per 1,000 domains | 2026-11-19 |
 | 31 | [C99.nl](https://datacircle.dev/domain-whois-apis/c99-nl/5-monthly) | $5 monthly | 66 | 85 | $0.033 per 1,000 domains | 2026-11-06 |
-| 32 | [TrustLookup](https://datacircle.dev/domain-whois-apis/trustlookup/249-monthly) | $249 monthly | 65.3 | 74 | $1.99 per 1,000 domains | 2026-11-19 |
-| 33 | [Vee3](https://datacircle.dev/domain-whois-apis/vee3/20-monthly-pro-get-v1-domains-rdap) | $20 monthly, Pro, RDAP | 64.2 | 92 | $1.20 per 1,000 domains | 2026-11-19 |
-| 34 | [IPScanner](https://datacircle.dev/domain-whois-apis/ipscanner/5-pack) | $5 pack | 64.2 | 50 | $0 extra per 1,000 domains. IPScanner adds no charge per call to the $5 pack | 2026-11-19 |
-| 35 | [GMPSignal](https://datacircle.dev/domain-whois-apis/gmpsignal/24-99-pack) | $24.99 pack | 63.9 | 81 | $0.25 per 1,000 domains | 2026-12-01 |
+| 32 | [TrustLookup](https://datacircle.dev/domain-whois-apis/trustlookup/249-monthly) | $249 monthly | 65.2 | 74 | $1.99 per 1,000 domains | 2026-11-19 |
+| 33 | [IPScanner](https://datacircle.dev/domain-whois-apis/ipscanner/5-pack) | $5 pack | 64.2 | 50 | $0 extra per 1,000 domains. IPScanner adds no charge per call to the $5 pack | 2026-11-19 |
+| 34 | [Vee3](https://datacircle.dev/domain-whois-apis/vee3/20-monthly-pro-get-v1-domains-rdap) | $20 monthly, Pro, RDAP | 64.1 | 92 | $1.20 per 1,000 domains | 2026-11-19 |
+| 35 | [GMPSignal](https://datacircle.dev/domain-whois-apis/gmpsignal/49-99-pack) | $49.99 pack | 63.9 | 81 | $0.17 per 1,000 domains | 2026-12-01 |
 | 36 | [WhoisXML API](https://datacircle.dev/domain-whois-apis/whoisxml-api/129-monthly-wxa-one-starter-get-whoisserver-whoisservice-whois-api) | $129 monthly, WXA.ONE Starter | 63.6 | 100 | $8.70 per 1,000 domains | 2026-11-30 |
 | 37 | [WhoisJsonAPI](https://datacircle.dev/domain-whois-apis/whoisjsonapi/129-monthly-premium-get-v1-domain) | $129 monthly, Premium | 63.5 | 95 | $0.26 per 1,000 domains | 2026-11-19 |
 | 38 | [ipv4.fr](https://datacircle.dev/domain-whois-apis/ipv4-fr/9-monthly) | €9 monthly | 61.5 | 73 | $0.034 per 1,000 domains | 2026-11-19 |
-| 39 | [JsonWhois](https://datacircle.dev/domain-whois-apis/jsonwhois/362-29-monthly) | $362.29 monthly | 59.9 | 97 | $1.45 per 1,000 domains | 2026-11-30 |
+| 39 | [JsonWhois](https://datacircle.dev/domain-whois-apis/jsonwhois/353-77-monthly) | $353.77 monthly | 59.8 | 97 | $1.45 per 1,000 domains | 2026-11-30 |
 | 40 | [How.is](https://datacircle.dev/domain-whois-apis/how-is/top-up-from-5) | top-up from $5 | 59.6 | 99 | $5.00 per 1,000 domains | 2026-11-19 |
 | 41 | [HTMLWeb](https://datacircle.dev/domain-whois-apis/htmlweb/7800-pack) | ₽7,800 (about $93) pack | 58.9 | 68 | $0.93 per 1,000 domains | 2026-11-24 |
 | 42 | [DataAndAPIs](https://datacircle.dev/domain-whois-apis/dataandapis/99-99-monthly) | $99.99 monthly | 58.7 | 86 | $1.00 per 1,000 domains | 2026-11-19 |
-| 43 | [Pushbuild](https://datacircle.dev/domain-whois-apis/pushbuild/top-up) | top-up | 58.4 | 74 | $2.40 per 1,000 domains | 2026-11-06 |
+| 43 | [Pushbuild](https://datacircle.dev/domain-whois-apis/pushbuild/top-up) | top-up | 58.3 | 74 | $2.40 per 1,000 domains | 2026-11-06 |
 | 44 | [Tanod](https://datacircle.dev/domain-whois-apis/tanod/1-pack) | $1 pack | 58.2 | 67 | $2.00 per 1,000 domains | 2026-11-17 |
 | 45 | [ContrastAPI](https://datacircle.dev/domain-whois-apis/contrastapi/19-monthly) | $19 monthly | 56.6 | 85 |  | 2026-11-30 |
 | 46 | [DR Checker](https://datacircle.dev/domain-whois-apis/dr-checker/15-monthly) | $15 monthly | 54.4 | 100 | $75.00 per 1,000 domains | 2026-12-02 |
@@ -58,7 +58,7 @@ Every plan below is on our ranking page, [Domain WHOIS API: best providers in 20
 | 48 | [ViewDNS.info](https://datacircle.dev/domain-whois-apis/viewdns-info/179-monthly) | $179 monthly | 52.7 | 94 | $8.95 per 1,000 domains | 2026-11-19 |
 | 49 | [Suprsonic](https://datacircle.dev/domain-whois-apis/suprsonic/29-monthly) | $29 monthly | 52 | 84 | $14.50 per 1,000 domains | 2026-11-19 |
 | 50 | [Unstuckapi](https://datacircle.dev/domain-whois-apis/unstuckapi/10-pack) | $10 pack | 51.2 | 72 | $10.00 per 1,000 domains | 2026-11-17 |
-| 51 | [WhoAPI](https://datacircle.dev/domain-whois-apis/whoapi/52-monthly) | $52 monthly | 49.1 | 73 | $1.30 per 1,000 domains | 2026-11-19 |
+| 51 | [WhoAPI](https://datacircle.dev/domain-whois-apis/whoapi/52-monthly) | $52 monthly | 49 | 73 | $1.30 per 1,000 domains | 2026-11-19 |
 | 52 | [fetcher.cloud](https://datacircle.dev/domain-whois-apis/fetcher-cloud/pay-as-you-go) | pay as you go | 46.8 | 87 | $5.00 per 1,000 domains | 2026-11-19 |
 | 53 | [IP2Location.io](https://datacircle.dev/domain-whois-apis/ip2location-io/499-monthly) | $499 monthly | 44.8 | 72 | $3.33 per 1,000 domains | 2026-11-19 |
 | 54 | [JsonWhoisAPI](https://datacircle.dev/domain-whois-apis/jsonwhoisapi/pay-as-you-go-next-50000) | pay as you go, Next 50,000 | 34.9 | 53 | $9.00 per 1,000 domains | 2026-12-01 |
@@ -66,10 +66,10 @@ Every plan below is on our ranking page, [Domain WHOIS API: best providers in 20
 | 56 | [Searchwire](https://datacircle.dev/domain-whois-apis/searchwire/10-pack) | $10 pack | 72.5 | 49 | $0 extra per 1,000 domains. Searchwire adds no charge per call to the $10 pack | 2026-11-19 |
 | 57 | [NetworkCalc](https://datacircle.dev/domain-whois-apis/networkcalc/6-99-monthly) | $6.99 monthly | 67.2 | 34 | $0 extra per 1,000 domains. NetworkCalc adds no charge per call to the $6.99 monthly price | 2026-11-19 |
 | 58 | [Quiet Failures](https://datacircle.dev/domain-whois-apis/quiet-failures/free) | free | 67.1 | 49 | $0.00 per 1,000 domains | 2026-11-17 |
-| 59 | [Leadgen Romania](https://datacircle.dev/domain-whois-apis/leadgen-romania/29-monthly) | €29 monthly | 49.7 | 48 | $0.22 per 1,000 domains | 2026-11-19 |
+| 59 | [Leadgen Romania](https://datacircle.dev/domain-whois-apis/leadgen-romania/29-monthly) | €29 monthly | 49.6 | 48 | $0.22 per 1,000 domains | 2026-11-19 |
 | 60 | [Veille](https://datacircle.dev/domain-whois-apis/veille/49-monthly) | €49 monthly | 47.2 | 47 | $0.55 per 1,000 domains | 2026-11-19 |
 | 61 | [2s.io](https://datacircle.dev/domain-whois-apis/2s-io/pay-as-you-go) | pay as you go | 36.4 | 37 | $2.50 per 1,000 domains | 2026-11-17 |
-| 62 | [GetWhoisData](https://datacircle.dev/domain-whois-apis/getwhoisdata/top-up) | top-up | 31.6 | 41 | $2.00 per 1,000 domains | 2026-11-19 |
+| 62 | [GetWhoisData](https://datacircle.dev/domain-whois-apis/getwhoisdata/top-up) | top-up | 31.5 | 41 | $2.00 per 1,000 domains | 2026-11-19 |
 | 63 | [CanYouGrab](https://datacircle.dev/domain-whois-apis/canyougrab/9-monthly) | $9 monthly | 30.4 | 12 | $0.03 per 1,000 domains | 2026-11-30 |
 | 64 | [CheckAnySite](https://datacircle.dev/domain-whois-apis/checkanysite/5-pack-5-top-up-post-scans) | $5 pack, $5 top-up | 25.4 | 21 | $20.00 per 1,000 domains | 2026-11-30 |
 | 65 | [whs.is](https://datacircle.dev/domain-whois-apis/whs-is/30-pack) | $30 pack | 20.2 | 17 | $10.00 per 1,000 domains | 2026-11-19 |

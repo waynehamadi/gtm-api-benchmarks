@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Litescrape ranks first in our benchmark, with an Overall score of 80.4 out of 100. Litescrape scores 70 out of 100 for accuracy. On accuracy alone, FetchGoblin, Social Fetch and SociaVault score highest, with 87 out of 100 each. Litescrape's plan "top-up from $10" costs $0.0043 per 1,000 videos when each call returns 35 videos. We rank 52 providers. We last tested them on 2026-11-30. Our price sheet lists 174 TikTok video API providers: [TikTok video API pricing](https://datacircle.dev/tiktok-video-api-pricing).
+Litescrape ranks first in our benchmark, with an Overall score of 80.4 out of 100. Litescrape scores 70 out of 100 for accuracy. On accuracy alone, FetchGoblin, Social Fetch and SociaVault score highest, with 87 out of 100 each. Litescrape's plan "top-up from $10" costs $0.0043 per 1,000 videos when each call returns 35 videos. We rank 52 providers. We last tested them on 2026-11-30. Our price sheet lists 175 TikTok video API providers: [TikTok video API pricing](https://datacircle.dev/tiktok-video-api-pricing).
 
 Every plan below is on our ranking page, [TikTok video API: best providers in 2026](https://datacircle.dev/best-tiktok-video-api).
 

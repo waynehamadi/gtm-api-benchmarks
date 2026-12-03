@@ -15,29 +15,29 @@ Every plan below is on our ranking page, [LinkedIn company data API: best provid
 | 5 | [Tapline](https://datacircle.dev/linkedin-company-profile-apis/tapline/49-monthly) | $49 monthly | 77.9 | 63 | $0.49 per 1,000 companies | 2026-11-16 |
 | 6 | [Scrappa](https://datacircle.dev/linkedin-company-profile-apis/scrappa/10-pack) | $10 pack | 76.3 | 54 | $0.30 per 1,000 companies | 2026-10-26 |
 | 7 | [Bridgly](https://datacircle.dev/linkedin-company-profile-apis/bridgly/50-pack) | $50 pack | 72.9 | 57 | $1.82 per 1,000 companies | 2026-10-25 |
-| 8 | [EnrichGrid](https://datacircle.dev/linkedin-company-profile-apis/enrichgrid/299-monthly) | $299 monthly | 69.8 | 74 | $1.20 per 1,000 companies | 2026-11-26 |
+| 8 | [EnrichGrid](https://datacircle.dev/linkedin-company-profile-apis/enrichgrid/299-monthly) | $299 monthly | 69.9 | 74 | $1.20 per 1,000 companies | 2026-11-26 |
 | 9 | [lobstr.io](https://datacircle.dev/linkedin-company-profile-apis/lobstr-io/500-monthly) | $500 monthly | 69.1 | 52 | $0.50 per 1,000 companies | 2026-10-24 |
 | 10 | [Upscrape](https://datacircle.dev/linkedin-company-profile-apis/upscrape/499-pack) | $499 pack | 66.4 | 55 | $1.25 per 1,000 companies | 2026-11-03 |
 | 11 | [Baseloop](https://datacircle.dev/linkedin-company-profile-apis/baseloop/149-monthly) | €149 monthly | 66.4 | 51 | $0 extra per 1,000 companies. Baseloop adds no charge per call to the €149 monthly price | 2026-11-29 |
 | 12 | [CompanyEnrich](https://datacircle.dev/linkedin-company-profile-apis/companyenrich/149-monthly-pro-post-companies-enrich-enrich-by-properties) | $149 monthly, Pro | 66.2 | 54 | $2.98 per 1,000 companies | 2026-11-30 |
 | 13 | [Icypeas](https://datacircle.dev/linkedin-company-profile-apis/icypeas/499-monthly-hypergrowth-100000-credits-a-month-get-scrape-company) | $499 monthly, Hypergrowth, 100,000 credits a month | 65.8 | 78 | $2.50 per 1,000 companies | 2026-10-23 |
 | 14 | [ScrapeField](https://datacircle.dev/linkedin-company-profile-apis/scrapefield/149-pack) | $149 pack | 62.3 | 54 | $1.80 per 1,000 companies | 2026-11-07 |
-| 15 | [SociaVault](https://datacircle.dev/linkedin-company-profile-apis/sociavault/399-pack) | $399 pack | 62 | 54 | $2.00 per 1,000 companies | 2026-10-21 |
-| 16 | [Mindcase](https://datacircle.dev/linkedin-company-profile-apis/mindcase/19-99-pack) | $19.99 pack | 61.9 | 64 | $4.00 per 1,000 companies | 2026-11-09 |
-| 17 | [looot](https://datacircle.dev/linkedin-company-profile-apis/looot/top-up) | top-up | 61.4 | 45 | $1.90 per 1,000 companies | 2026-11-09 |
-| 18 | [CrustAPI](https://datacircle.dev/linkedin-company-profile-apis/crustapi/top-up-from-10-10-deposit-get-v1-linkedin) | top-up from $10, $10+ deposit | 61 | 58 | $3.00 per 1,000 companies | 2026-11-12 |
-| 19 | [Spidra](https://datacircle.dev/linkedin-company-profile-apis/spidra/249-monthly-pro-post-scrape) | $249 monthly, Pro | 61 | 54 | $1.99 per 1,000 companies | 2026-11-07 |
-| 20 | [Superagnt](https://datacircle.dev/linkedin-company-profile-apis/superagnt/29-monthly-data-credits-small-get-v1-data-linkedin-get-company-details) | $29 monthly, Data Credits Small | 60.9 | 68 | $8.10 per 1,000 companies | 2026-11-07 |
+| 15 | [Mindcase](https://datacircle.dev/linkedin-company-profile-apis/mindcase/19-99-pack) | $19.99 pack | 62 | 64 | $4.00 per 1,000 companies | 2026-11-09 |
+| 16 | [SociaVault](https://datacircle.dev/linkedin-company-profile-apis/sociavault/399-pack) | $399 pack | 62 | 54 | $2.00 per 1,000 companies | 2026-10-21 |
+| 17 | [looot](https://datacircle.dev/linkedin-company-profile-apis/looot/top-up) | top-up | 61.5 | 45 | $1.90 per 1,000 companies | 2026-11-09 |
+| 18 | [Spidra](https://datacircle.dev/linkedin-company-profile-apis/spidra/249-monthly-pro-post-scrape) | $249 monthly, Pro | 61.1 | 54 | $1.99 per 1,000 companies | 2026-11-07 |
+| 19 | [Superagnt](https://datacircle.dev/linkedin-company-profile-apis/superagnt/29-monthly-data-credits-small-get-v1-data-linkedin-get-company-details) | $29 monthly, Data Credits Small | 61 | 68 | $8.10 per 1,000 companies | 2026-11-07 |
+| 20 | [CrustAPI](https://datacircle.dev/linkedin-company-profile-apis/crustapi/top-up-from-10-10-deposit-get-v1-linkedin) | top-up from $10, $10+ deposit | 61 | 58 | $3.00 per 1,000 companies | 2026-11-12 |
 | 21 | [HarvestAPI](https://datacircle.dev/linkedin-company-profile-apis/harvestapi/20-pack) | $20 pack | 60.5 | 84 | $4.00 per 1,000 companies | 2026-10-26 |
-| 22 | [Enrich Layer](https://datacircle.dev/linkedin-company-profile-apis/enrich-layer/299-monthly-growth-get-api-v2-company-company-profile-endpoint) | $299 monthly, Growth | 59.6 | 79 | $11.96 per 1,000 companies | 2026-10-22 |
+| 22 | [Enrich Layer](https://datacircle.dev/linkedin-company-profile-apis/enrich-layer/299-monthly-growth-get-api-v2-company-company-profile-endpoint) | $299 monthly, Growth | 59.7 | 79 | $11.96 per 1,000 companies | 2026-10-22 |
 | 23 | [Fetchin](https://datacircle.dev/linkedin-company-profile-apis/fetchin/50-monthly-subscription-50k-get-api-v1-company) | $50 monthly, Subscription 50K | 57.9 | 62 | $1.00 per 1,000 companies | 2026-10-26 |
 | 24 | [Omkar Cloud](https://datacircle.dev/linkedin-company-profile-apis/omkar-cloud/48-monthly) | $48 monthly | 57.8 | 50 | $0.48 per 1,000 companies | 2026-10-30 |
-| 25 | [SocialCrawl](https://datacircle.dev/linkedin-company-profile-apis/socialcrawl/299-pack-pro-get-v1-linkedin-company) | £299 (about $399) pack, Pro | 56.9 | 73 | $13.29 per 1,000 companies | 2026-11-07 |
+| 25 | [SocialCrawl](https://datacircle.dev/linkedin-company-profile-apis/socialcrawl/299-pack-pro-get-v1-linkedin-company) | £299 (about $399) pack, Pro | 57 | 73 | $13.29 per 1,000 companies | 2026-11-07 |
 | 26 | [SandBase](https://datacircle.dev/linkedin-company-profile-apis/sandbase/top-up) | top-up | 56 | 55 | $1.10 per 1,000 companies | 2026-11-17 |
-| 27 | [API.SH](https://datacircle.dev/linkedin-company-profile-apis/api-sh/50-monthly) | $50 monthly | 54.4 | 50 | $1.00 per 1,000 companies | 2026-11-07 |
-| 28 | [API Direct](https://datacircle.dev/linkedin-company-profile-apis/api-direct/pay-as-you-go) | pay as you go, Pay per request | 54.3 | 67 | $6.00 per 1,000 companies | 2026-10-23 |
-| 29 | [Vayne](https://datacircle.dev/linkedin-company-profile-apis/vayne/159-monthly-expand-post-api-linkedin-scrapings) | $159 monthly, Expand | 53.6 | 85 | $12.72 per 1,000 companies | 2026-10-26 |
-| 30 | [ZenRows](https://datacircle.dev/linkedin-company-profile-apis/zenrows/top-up-from-5) | top-up from $5 | 53.6 | 49 | $0.50 per 1,000 companies | 2026-10-27 |
+| 27 | [API Direct](https://datacircle.dev/linkedin-company-profile-apis/api-direct/pay-as-you-go) | pay as you go, Pay per request | 54.4 | 67 | $6.00 per 1,000 companies | 2026-10-23 |
+| 28 | [API.SH](https://datacircle.dev/linkedin-company-profile-apis/api-sh/50-monthly) | $50 monthly | 54.4 | 50 | $1.00 per 1,000 companies | 2026-11-07 |
+| 29 | [Vayne](https://datacircle.dev/linkedin-company-profile-apis/vayne/159-monthly-expand-post-api-linkedin-scrapings) | $159 monthly, Expand | 53.7 | 85 | $12.72 per 1,000 companies | 2026-10-26 |
+| 30 | [ZenRows](https://datacircle.dev/linkedin-company-profile-apis/zenrows/top-up-from-5) | top-up from $5 | 53.7 | 49 | $0.50 per 1,000 companies | 2026-10-27 |
 | 31 | [Dumpling AI](https://datacircle.dev/linkedin-company-profile-apis/dumpling-ai/299-monthly) | $299 monthly | 53.6 | 43 | $3.74 per 1,000 companies | 2026-11-16 |
 | 32 | [Social Fetch](https://datacircle.dev/linkedin-company-profile-apis/social-fetch/29-monthly-starter-get-v2-linkedin-organizations) | $29 monthly, Starter, Get LinkedIn organization | 52.8 | 74 | $9.67 per 1,000 companies | 2026-10-28 |
 | 33 | [Edges](https://datacircle.dev/linkedin-company-profile-apis/edges/440-monthly-silver-20000-credits-month-post-actions-linkedin-extract-company-run-live) | $440 monthly, SILVER, 20,000 credits / month, Extract LinkedIn Company | 52.5 | 85 | $32.99 per 1,000 companies | 2026-10-21 |
@@ -47,13 +47,13 @@ Every plan below is on our ranking page, [LinkedIn company data API: best provid
 | 37 | [WizLeads](https://datacircle.dev/linkedin-company-profile-apis/wizleads/449-quarterly) | $449 quarterly | 51.3 | 48 | $4.49 per 1,000 companies | 2026-10-26 |
 | 38 | [SnitchFeed](https://datacircle.dev/linkedin-company-profile-apis/snitchfeed/15-pack) | $15 pack | 49.8 | 56 | $24.00 per 1,000 companies | 2026-11-26 |
 | 39 | [ScrapeLi](https://datacircle.dev/linkedin-company-profile-apis/scrapeli/12-monthly) | $12 monthly, Monthly 3,000 credits | 49.4 | 57 | $2.00 per 1,000 companies | 2026-10-26 |
-| 40 | [SocQ](https://datacircle.dev/linkedin-company-profile-apis/socq/top-up-from-5) | top-up from $5 | 49.3 | 47 | $10.00 per 1,000 companies | 2026-11-15 |
+| 40 | [SocQ](https://datacircle.dev/linkedin-company-profile-apis/socq/top-up-from-5) | top-up from $5 | 49.4 | 47 | $10.00 per 1,000 companies | 2026-11-15 |
 | 41 | [Generect](https://datacircle.dev/linkedin-company-profile-apis/generect/top-up-from-20-pay-as-you-go-post-api-v1-enrich-realtime-company) | top-up from $20, Pay as you go | 49.1 | 60 | $40.00 per 1,000 companies | 2026-10-21 |
 | 42 | [ScrapeCreators](https://datacircle.dev/linkedin-company-profile-apis/scrapecreators/497-pack) | $497 pack | 49 | 45 | $0.99 per 1,000 companies | 2026-10-27 |
 | 43 | [Up2Data](https://datacircle.dev/linkedin-company-profile-apis/up2data/25-pack-10k-post-v1-companies-enrich) | $25 pack, 10K | 48.8 | 46 | $2.50 per 1,000 companies | 2026-10-26 |
 | 44 | [LeadMagic](https://datacircle.dev/linkedin-company-profile-apis/leadmagic/499-monthly) | $499 monthly | 47.4 | 46 | $9.98 per 1,000 companies | 2026-10-26 |
 | 45 | [Renidly](https://datacircle.dev/linkedin-company-profile-apis/renidly/290-pack) | $290 pack | 47 | 57 | $5.80 per 1,000 companies | 2026-10-19 |
-| 46 | [EnrichLoops](https://datacircle.dev/linkedin-company-profile-apis/enrichloops/250-monthly) | $250 monthly | 46.1 | 54 | $10.00 per 1,000 companies | 2026-10-28 |
+| 46 | [EnrichLoops](https://datacircle.dev/linkedin-company-profile-apis/enrichloops/250-monthly) | $250 monthly | 46.2 | 54 | $10.00 per 1,000 companies | 2026-10-28 |
 | 47 | [ScraperCompany](https://datacircle.dev/linkedin-company-profile-apis/scrapercompany/20-pack) | $20 pack | 44.9 | 53 | $20.00 per 1,000 companies | 2026-11-29 |
 | 48 | [socially](https://datacircle.dev/linkedin-company-profile-apis/socially/149-monthly-scale-post-v1-profiles-lookup) | $149 monthly, Scale | 43.4 | 46 | $2.98 per 1,000 companies | 2026-11-16 |
 | 49 | [Datamagnet](https://datacircle.dev/linkedin-company-profile-apis/datamagnet/199-monthly) | $199 monthly, Scale | 42.1 | 47 | $7.96 per 1,000 companies | 2026-10-25 |
@@ -64,7 +64,7 @@ Every plan below is on our ranking page, [LinkedIn company data API: best provid
 | 54 | [ScrapeBadger](https://datacircle.dev/linkedin-company-profile-apis/scrapebadger/49-monthly) | $49 monthly | 64.9 | 40 | $0.74 per 1,000 companies | 2026-10-22 |
 | 55 | [Scrapingdog](https://datacircle.dev/linkedin-company-profile-apis/scrapingdog/500-monthly) | $500 monthly | 64.9 | 27 | $0.56 per 1,000 companies | 2026-10-30 |
 | 56 | [ChocoData](https://datacircle.dev/linkedin-company-profile-apis/chocodata/100-monthly-custom-100-get-api-v1-linkedin-company) | $100 monthly, Custom $100 | 63.4 | 26 | $0.50 per 1,000 companies | 2026-10-26 |
-| 57 | [ScrapeAtlas](https://datacircle.dev/linkedin-company-profile-apis/scrapeatlas/249-pack) | $249 pack | 63.1 | 41 | $1.25 per 1,000 companies | 2026-10-28 |
+| 57 | [ScrapeAtlas](https://datacircle.dev/linkedin-company-profile-apis/scrapeatlas/249-pack) | $249 pack | 63.2 | 41 | $1.25 per 1,000 companies | 2026-10-28 |
 | 58 | [LinkedIn Scraper API](https://datacircle.dev/linkedin-company-profile-apis/linkedin-scraper-api/19-monthly) | $19 monthly | 62.2 | 26 | $0.70 per 1,000 companies | 2026-10-26 |
 | 59 | [Village](https://datacircle.dev/linkedin-company-profile-apis/village/1-monthly-core-post-v2-companies-enrich-enrich-company-cached-only) | $1 monthly, Core, Enrich Company, cached only | 59.3 | 22 | $0 extra per 1,000 companies. Village adds no charge per call to the $1 monthly price | 2026-10-30 |
 | 60 | [ReefAPI](https://datacircle.dev/linkedin-company-profile-apis/reefapi/450-quarterly) | $450 quarterly | 57.7 | 22 | $1.00 per 1,000 companies | 2026-10-27 |
@@ -72,38 +72,38 @@ Every plan below is on our ranking page, [LinkedIn company data API: best provid
 | 62 | [Parseium](https://datacircle.dev/linkedin-company-profile-apis/parseium/49-monthly) | $49 monthly | 51.8 | 40 | $0.33 per 1,000 companies | 2026-11-12 |
 | 63 | [Bowmark](https://datacircle.dev/linkedin-company-profile-apis/bowmark/pay-as-you-go) | pay as you go | 51.6 | 41 | $0.40 per 1,000 companies | 2026-11-26 |
 | 64 | [Autobound](https://datacircle.dev/linkedin-company-profile-apis/autobound/499-pack) | $499 pack | 49.8 | 26 | $6.00 per 1,000 companies | 2026-11-07 |
-| 65 | [NeuralVerge](https://datacircle.dev/linkedin-company-profile-apis/neuralverge/50-monthly) | $50 monthly | 49.4 | 38 | $5.00 per 1,000 companies | 2026-10-21 |
+| 65 | [NeuralVerge](https://datacircle.dev/linkedin-company-profile-apis/neuralverge/50-monthly) | $50 monthly | 49.5 | 38 | $5.00 per 1,000 companies | 2026-10-21 |
 | 66 | [AnyAPI](https://datacircle.dev/linkedin-company-profile-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-company) | top-up from $10, Manual top-up, LinkedIn Company | 49.2 | 38 | $1.10 per 1,000 companies | 2026-10-23 |
 | 67 | [LurkAPI](https://datacircle.dev/linkedin-company-profile-apis/lurkapi/39-pack) | $39 pack | 49.2 | 31 | $0.93 per 1,000 companies | 2026-11-09 |
-| 68 | [Captapi](https://datacircle.dev/linkedin-company-profile-apis/captapi/9-monthly) | $9 monthly | 48.7 | 37 | $9.00 per 1,000 companies | 2026-10-28 |
-| 69 | [BeReach](https://datacircle.dev/linkedin-company-profile-apis/bereach/10-pack) | €10 pack | 48.4 | 36 | $7.31 per 1,000 companies | 2026-11-07 |
-| 70 | [The Swarm](https://datacircle.dev/linkedin-company-profile-apis/the-swarm/500-monthly) | $500 monthly | 48.3 | 30 | $10.00 per 1,000 companies | 2026-10-21 |
+| 68 | [Captapi](https://datacircle.dev/linkedin-company-profile-apis/captapi/9-monthly) | $9 monthly | 48.8 | 37 | $9.00 per 1,000 companies | 2026-10-28 |
+| 69 | [BeReach](https://datacircle.dev/linkedin-company-profile-apis/bereach/10-pack) | €10 pack | 48.5 | 36 | $7.31 per 1,000 companies | 2026-11-07 |
+| 70 | [The Swarm](https://datacircle.dev/linkedin-company-profile-apis/the-swarm/500-monthly) | $500 monthly | 48.4 | 30 | $10.00 per 1,000 companies | 2026-10-21 |
 | 71 | [FetchGoblin](https://datacircle.dev/linkedin-company-profile-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 48 | 41 | $1.49 per 1,000 companies | 2026-11-16 |
 | 72 | [Wellbyte](https://datacircle.dev/linkedin-company-profile-apis/wellbyte/top-up) | top-up | 46.9 | 40 | $11.00 per 1,000 companies | 2026-11-25 |
 | 73 | [Skael](https://datacircle.dev/linkedin-company-profile-apis/skael/top-up) | top-up | 45.9 | 42 | $11.25 per 1,000 companies | 2026-11-26 |
 | 74 | [Crawlora](https://datacircle.dev/linkedin-company-profile-apis/crawlora/499-monthly-enterprise-get-linkedin-company-id) | $499 monthly, Enterprise | 45.7 | 36 | $1.00 per 1,000 companies | 2026-11-15 |
 | 75 | [Scavio](https://datacircle.dev/linkedin-company-profile-apis/scavio/500-monthly) | $500 monthly | 44.7 | 36 | $1.00 per 1,000 companies | 2026-10-29 |
 | 76 | [Bright Data](https://datacircle.dev/linkedin-company-profile-apis/bright-data/top-up) | top-up | 43.6 | 41 | $1.50 per 1,000 companies | 2026-10-26 |
-| 77 | [Scrollhound](https://datacircle.dev/linkedin-company-profile-apis/scrollhound/49-monthly) | $49 monthly | 43.5 | 32 | $9.80 per 1,000 companies | 2026-11-12 |
-| 78 | [CreatorCrawl](https://datacircle.dev/linkedin-company-profile-apis/creatorcrawl/299-pack) | $299 pack | 43.2 | 40 | $2.99 per 1,000 companies | 2026-10-26 |
+| 77 | [Scrollhound](https://datacircle.dev/linkedin-company-profile-apis/scrollhound/49-monthly) | $49 monthly | 43.6 | 32 | $9.80 per 1,000 companies | 2026-11-12 |
+| 78 | [CreatorCrawl](https://datacircle.dev/linkedin-company-profile-apis/creatorcrawl/299-pack) | $299 pack | 43.3 | 40 | $2.99 per 1,000 companies | 2026-10-26 |
 | 79 | [SignalQub](https://datacircle.dev/linkedin-company-profile-apis/signalqub/43-pack) | $43 pack | 42.3 | 38 | $4.30 per 1,000 companies | 2026-10-28 |
 | 80 | [ProLevelMax](https://datacircle.dev/linkedin-company-profile-apis/prolevelmax/top-up) | top-up | 41.4 | 41 | $24.00 per 1,000 companies | 2026-11-18 |
 | 81 | [Anakin](https://datacircle.dev/linkedin-company-profile-apis/anakin/top-up-from-10-business-top-up) | top-up from $10, Business top-up | 37.2 | 34 | $11.40 per 1,000 companies | 2026-10-28 |
 | 82 | [Fiber AI](https://datacircle.dev/linkedin-company-profile-apis/fiber-ai/top-up-from-3-pay-as-you-go-post-v1-kitchen-sink-company) | top-up from $3, Pay-as-you-go, Kitchen sink company lookup | 36.3 | 42 | $60.00 per 1,000 companies | 2026-10-25 |
 | 83 | [InsightSocial](https://datacircle.dev/linkedin-company-profile-apis/insightsocial/9-99-monthly-pro-get-v1-linkedin-company) | $9.99 monthly, Pro | 35.7 | 28 | $49.95 per 1,000 companies | 2026-10-22 |
-| 84 | [Pipecorn](https://datacircle.dev/linkedin-company-profile-apis/pipecorn/49-monthly-build-3000-credits-a-month-post-accounts-single-enrich-enrich-account) | $49 monthly | 35.5 | 22 | $16.33 per 1,000 companies | 2026-10-26 |
-| 85 | [Crawlbase](https://datacircle.dev/linkedin-company-profile-apis/crawlbase/pay-as-you-go-next-1m-requests-a-month) | pay as you go, next 1M requests a month | 34.7 | 34 | $10.00 per 1,000 companies | 2026-11-14 |
+| 84 | [Pipecorn](https://datacircle.dev/linkedin-company-profile-apis/pipecorn/49-monthly-build-3000-credits-a-month-post-accounts-single-enrich-enrich-account) | $49 monthly | 35.6 | 22 | $16.33 per 1,000 companies | 2026-10-26 |
+| 85 | [Crawlbase](https://datacircle.dev/linkedin-company-profile-apis/crawlbase/pay-as-you-go-next-1m-requests-a-month) | pay as you go, next 1M requests a month | 34.8 | 34 | $10.00 per 1,000 companies | 2026-11-14 |
 | 86 | [GetSales](https://datacircle.dev/linkedin-company-profile-apis/getsales/345-monthly) | $345 monthly, Enrich companies | 32.2 | 41 | $69.00 per 1,000 companies | 2026-10-26 |
 | 87 | [KeyAPI](https://datacircle.dev/linkedin-company-profile-apis/keyapi/439-monthly) | $439 monthly | 19.6 | 23 | $19.51 per 1,000 companies | 2026-11-16 |
 | 88 | [Litescrape](https://datacircle.dev/linkedin-company-profile-apis/litescrape/top-up-from-10) | top-up from $10 | 64.7 | 18 | $0.15 per 1,000 companies | 2026-10-27 |
 | 89 | [WebAutomation](https://datacircle.dev/linkedin-company-profile-apis/webautomation/99-monthly) | $99 monthly | 59 | 17 | $0.25 per 1,000 companies | 2026-10-30 |
 | 90 | [SocialKit](https://datacircle.dev/linkedin-company-profile-apis/socialkit/210-monthly) | $210 monthly | 52.5 | 9 | $1.40 per 1,000 companies | 2026-10-30 |
-| 91 | [LinkFetch](https://datacircle.dev/linkedin-company-profile-apis/linkfetch/189-pack) | $189 pack | 46.8 | 20 | $9.45 per 1,000 companies | 2026-11-12 |
-| 92 | [CrawlFeed](https://datacircle.dev/linkedin-company-profile-apis/crawlfeed/349-pack) | $349 pack | 43.3 | 19 | $4.65 per 1,000 companies | 2026-11-16 |
+| 91 | [LinkFetch](https://datacircle.dev/linkedin-company-profile-apis/linkfetch/189-pack) | $189 pack | 46.9 | 20 | $9.45 per 1,000 companies | 2026-11-12 |
+| 92 | [CrawlFeed](https://datacircle.dev/linkedin-company-profile-apis/crawlfeed/349-pack) | $349 pack | 43.4 | 19 | $4.65 per 1,000 companies | 2026-11-16 |
 | 93 | [AxioAPI](https://datacircle.dev/linkedin-company-profile-apis/axioapi/5-monthly) | $5 monthly | 42.5 | 15 | $1.43 per 1,000 companies | 2026-11-17 |
 | 94 | [treg](https://datacircle.dev/linkedin-company-profile-apis/treg/top-up-from-10) | top-up from $10 | 41.5 | 14 | $1.11 per 1,000 companies | 2026-10-23 |
-| 95 | [ScraperSocial](https://datacircle.dev/linkedin-company-profile-apis/scrapersocial/top-up-from-4-50) | top-up from $4.50 | 40 | 19 | $9.00 per 1,000 companies | 2026-11-09 |
-| 96 | [Sorzio](https://datacircle.dev/linkedin-company-profile-apis/sorzio/39-monthly) | $39 monthly | 35.8 | 10 | $7.50 per 1,000 companies | 2026-11-23 |
+| 95 | [ScraperSocial](https://datacircle.dev/linkedin-company-profile-apis/scrapersocial/top-up-from-4-50) | top-up from $4.50 | 40.1 | 19 | $9.00 per 1,000 companies | 2026-11-09 |
+| 96 | [Sorzio](https://datacircle.dev/linkedin-company-profile-apis/sorzio/39-monthly) | $39 monthly | 35.9 | 10 | $7.50 per 1,000 companies | 2026-11-23 |
 | 97 | [ByCrawl](https://datacircle.dev/linkedin-company-profile-apis/bycrawl/29-monthly) | $29 monthly | 34.3 | 14 | $23.20 per 1,000 companies | 2026-11-07 |
 | 98 | [PeopleSearch.im](https://datacircle.dev/linkedin-company-profile-apis/peoplesearch-im/50-pack) | $50 pack | 29.5 | 13 | $27.78 per 1,000 companies | 2026-10-27 |
 | 99 | [Kipflow by Driva](https://datacircle.dev/linkedin-company-profile-apis/kipflow-by-driva/top-up) | top-up | 26.2 | 9 | $96.40 per 1,000 companies | 2026-11-07 |

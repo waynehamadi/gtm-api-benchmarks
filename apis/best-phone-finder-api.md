@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-MillionPhones ranks first in our benchmark, with an Overall score of 68.4 out of 100. MillionPhones scores 47 out of 100 for accuracy. On accuracy alone, Listar scores highest: 60 out of 100. MillionPhones's plan "$300 monthly, Pro 40,000 credits/mo" costs $75.00 per 1,000 numbers. We rank 61 providers. We last tested them on 2026-11-26. Our price sheet lists 224 phone finder API providers: [Phone finder API pricing](https://datacircle.dev/phone-finder-api-pricing).
+MillionPhones ranks first in our benchmark, with an Overall score of 68.4 out of 100. MillionPhones scores 47 out of 100 for accuracy. On accuracy alone, Listar scores highest: 60 out of 100. MillionPhones's plan "$300 monthly, Pro 40,000 credits/mo" costs $75.00 per 1,000 numbers. We rank 61 providers. We last tested them on 2026-11-26. Our price sheet lists 223 phone finder API providers: [Phone finder API pricing](https://datacircle.dev/phone-finder-api-pricing).
 
 Every plan below is on our ranking page, [Phone finder API: best providers in 2026](https://datacircle.dev/best-phone-finder-api).
 

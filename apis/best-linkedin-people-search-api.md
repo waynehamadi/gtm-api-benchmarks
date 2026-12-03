@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-EnrichGrid ranks first in our benchmark, with an Overall score of 86.8 out of 100. EnrichGrid scores 93 out of 100 for accuracy. On accuracy alone, Goma scores highest: 97 out of 100. EnrichGrid's plan "$299 monthly" costs $0.12 per 1,000 people when each call returns 10 people. We rank 28 providers. We last tested them on 2026-11-24. Our price sheet lists 96 LinkedIn people search API providers: [LinkedIn people search API pricing](https://datacircle.dev/linkedin-people-search-api-pricing).
+EnrichGrid ranks first in our benchmark, with an Overall score of 86.8 out of 100. EnrichGrid scores 93 out of 100 for accuracy. On accuracy alone, Goma scores highest: 97 out of 100. EnrichGrid's plan "$299 monthly" costs $0.12 per 1,000 people when each call returns 10 people. We rank 28 providers. We last tested them on 2026-11-24. Our price sheet lists 95 LinkedIn people search API providers: [LinkedIn people search API pricing](https://datacircle.dev/linkedin-people-search-api-pricing).
 
 Every plan below is on our ranking page, [LinkedIn people search API: best providers in 2026](https://datacircle.dev/best-linkedin-people-search-api).
 

@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 82.8 out of 100. Scrappa scores 74 out of 100 for accuracy. On accuracy alone, jsonscraper scores highest: 79 out of 100. Scrappa's plan "$10 pack" costs $0.0061 per 1,000 comments when each call returns 50 comments. We rank 12 providers. We last tested them on 2026-11-16. Our price sheet lists 53 TikTok comment API providers: [TikTok comment API pricing](https://datacircle.dev/tiktok-comment-api-pricing).
+Scrappa ranks first in our benchmark, with an Overall score of 82.8 out of 100. Scrappa scores 74 out of 100 for accuracy. On accuracy alone, jsonscraper scores highest: 79 out of 100. Scrappa's plan "$10 pack" costs $0.0061 per 1,000 comments when each call returns 50 comments. We rank 12 providers. We last tested them on 2026-11-16. Our price sheet lists 54 TikTok comment API providers: [TikTok comment API pricing](https://datacircle.dev/tiktok-comment-api-pricing).
 
 Every plan below is on our ranking page, [TikTok comment API: best providers in 2026](https://datacircle.dev/best-tiktok-comment-api).
 

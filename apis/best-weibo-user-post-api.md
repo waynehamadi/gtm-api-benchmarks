@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-DataXAPI ranks first in our benchmark, with an Overall score of 61.4 out of 100. DataXAPI scores 80 out of 100 for accuracy. On accuracy alone, AnyAPI scores highest: 86 out of 100. DataXAPI's plan "top-up from $10" costs $0.08 per 1,000 posts. We rank 3 providers. We last tested them on 2026-11-01. Our price sheet lists 29 Weibo user posts API providers: [Weibo user post API pricing](https://datacircle.dev/weibo-user-post-api-pricing).
+DataXAPI ranks first in our benchmark, with an Overall score of 61.4 out of 100. DataXAPI scores 80 out of 100 for accuracy. On accuracy alone, AnyAPI scores highest: 86 out of 100. DataXAPI's plan "top-up from $10" costs $0.08 per 1,000 posts. We rank 3 providers. We last tested them on 2026-11-01. Our price sheet lists 30 Weibo user posts API providers: [Weibo user post API pricing](https://datacircle.dev/weibo-user-post-api-pricing).
 
 Every plan below is on our ranking page, [Weibo user posts API: best providers in 2026](https://datacircle.dev/best-weibo-user-post-api).
 

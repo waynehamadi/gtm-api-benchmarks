@@ -2,7 +2,7 @@
 
 We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,681 providers of 169 kinds of API.
 
-Tapline ranks first in our benchmark, with an Overall score of 74.9 out of 100. Tapline scores 58 out of 100 for accuracy. On accuracy alone, GetSocialAPI scores highest: 85 out of 100. Tapline's plan "$199 monthly" costs $0.013 per 1,000 comments when each call returns 15 comments. We rank 11 providers. We last tested them on 2026-12-02. Our price sheet lists 42 Instagram comment API providers: [Instagram comment API pricing](https://datacircle.dev/instagram-comment-api-pricing).
+Tapline ranks first in our benchmark, with an Overall score of 74.9 out of 100. Tapline scores 58 out of 100 for accuracy. On accuracy alone, GetSocialAPI scores highest: 85 out of 100. Tapline's plan "$199 monthly" costs $0.013 per 1,000 comments when each call returns 15 comments. We rank 11 providers. We last tested them on 2026-12-02. Our price sheet lists 43 Instagram comment API providers: [Instagram comment API pricing](https://datacircle.dev/instagram-comment-api-pricing).
 
 Every plan below is on our ranking page, [Instagram comment API: best providers in 2026](https://datacircle.dev/best-instagram-comment-api).
 
