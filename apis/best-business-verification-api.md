@@ -1,31 +1,31 @@
 # Business verification API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
 
-GovFiles ranks first in our benchmark, with an Overall score of 74.8 out of 100. GovFiles scores 93 out of 100 for accuracy. On accuracy alone, Bosco Labs, SOSfinder and SavvyIQ score highest, with 100 out of 100 each. GovFiles's plan "top-up" costs $10.00 per 1,000 companies. We rank 17 providers. We last tested them on 2026-11-26. Our price sheet lists 225 business verification API providers: [Business verification API pricing](https://datacircle.dev/business-verification-api-pricing).
+GovFiles ranks first in our benchmark, with an Overall score of 74.8 out of 100. GovFiles scores 93 out of 100 for accuracy. On accuracy alone, Bosco Labs, SOSfinder and SavvyIQ score highest, with 100 out of 100 each. GovFiles's plan "top-up" costs $10.00 per 1,000 companies. We rank 17 providers. We last tested them on 2026-11-26. Our price sheet lists 225 business verification API providers: [Business verification API pricing](https://datacircle.dev/business-verification-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
-Every plan below is on our ranking page, [Business verification API: best providers in 2026](https://datacircle.dev/best-business-verification-api).
+Every plan below is on our ranking page, [Business verification API: best providers in 2026](https://datacircle.dev/best-business-verification-api?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GovFiles](https://datacircle.dev/business-verification-apis/govfiles/top-up) | top-up | 74.8 | 93 | $10.00 per 1,000 companies | 2026-11-02 |
-| 2 | [Didit](https://datacircle.dev/business-verification-apis/didit/top-up-from-50) | top-up from $50 | 61.9 | 96 | $500.00 per 1,000 companies | 2026-10-30 |
-| 3 | [CompanyData.com](https://datacircle.dev/business-verification-apis/companydata-com/249-monthly) | $249 monthly | 60.2 | 93 | $39.84 per 1,000 companies | 2026-11-01 |
-| 4 | [VOYGR](https://datacircle.dev/business-verification-apis/voygr/100-pack-post-v1-validate) | $100 pack | 57.3 | 92 | $10.00 per 1,000 companies | 2026-11-26 |
-| 5 | [SavvyIQ](https://datacircle.dev/business-verification-apis/savvyiq/top-up-from-5-pay-as-you-go-post-v3-entity-resolution-async) | top-up from $5, Pay as you go | 54.8 | 100 | $100.00 per 1,000 companies | 2026-11-03 |
-| 6 | [Pipeworx](https://datacircle.dev/business-verification-apis/pipeworx/10-pack-pay-as-you-go-starter-credit-pack-post-v1-tools-company-register-search) | $10 pack, Pay as you go: starter credit pack, company_register_search | 54 | 74 | $10.00 per 1,000 companies | 2026-11-23 |
-| 7 | [GlobalEntity API](https://datacircle.dev/business-verification-apis/globalentity-api/59-monthly) | €59 monthly | 64.6 | 79 | $2.66 per 1,000 companies | 2026-11-12 |
-| 8 | [Bosco Labs](https://datacircle.dev/business-verification-apis/bosco-labs/10-pack-10-credit-pack-post-v1-company-check) | $10 pack, $10 credit pack, Company profile | 59.4 | 100 | $30.00 per 1,000 companies |  |
-| 9 | [Netstate](https://datacircle.dev/business-verification-apis/netstate/49-monthly) | $49 monthly | 58.4 | 96 | $9.00 per 1,000 companies | 2026-11-15 |
-| 10 | [SOSfinder](https://datacircle.dev/business-verification-apis/sosfinder/99-monthly) | $99 monthly | 55.6 | 100 | $39.60 per 1,000 companies | 2026-11-15 |
-| 11 | [Filed](https://datacircle.dev/business-verification-apis/filed/499-monthly-scale-get-api-v1-search) | $499 monthly, Scale | 48.4 | 57 | $9.98 per 1,000 companies | 2026-11-07 |
-| 12 | [OpenSOSData](https://datacircle.dev/business-verification-apis/opensosdata/500-pack-enterprise-post-v1-lookup) | $500 pack, Enterprise | 41.8 | 67 | $31.40 per 1,000 companies | 2026-10-30 |
-| 13 | [GLEIF](https://datacircle.dev/business-verification-apis/gleif/free) | free | 0 | 0 | $0.00 per 1,000 companies | 2026-11-01 |
-| 14 | [IsValid](https://datacircle.dev/business-verification-apis/isvalid/9-monthly-starter-get-v0-lei-search) | €9 monthly, Starter | 0 | 0 | $0.034 per 1,000 companies | 2026-11-05 |
-| 15 | [OneShot](https://datacircle.dev/business-verification-apis/oneshot/pay-as-you-go) | pay as you go | 0 | 0 | $5.00 per 1,000 companies | 2026-11-01 |
-| 16 | [SAM.gov](https://datacircle.dev/business-verification-apis/sam-gov/free-non-federal-user-with-no-role-in-sam-gov) | free, Non-federal user with no Role in SAM.gov | 0 | 0 | $0.00 per 1,000 companies | 2026-11-06 |
-| 17 | [TIN Comply](https://datacircle.dev/business-verification-apis/tin-comply/20-monthly-basic-post-api-v1-validate-company-ein-lookup-by-name) | $20 monthly, Basic | 0 | 0 | $800.00 per 1,000 companies | 2026-11-05 |
+| 1 | [GovFiles](https://datacircle.dev/business-verification-apis/govfiles/top-up?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up | 74.8 | 93 | $10.00 per 1,000 companies | 2026-11-02 |
+| 2 | [Didit](https://datacircle.dev/business-verification-apis/didit/top-up-from-50?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $50 | 61.9 | 96 | $500.00 per 1,000 companies | 2026-10-30 |
+| 3 | [CompanyData.com](https://datacircle.dev/business-verification-apis/companydata-com/249-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $249 monthly | 60.2 | 93 | $39.84 per 1,000 companies | 2026-11-01 |
+| 4 | [VOYGR](https://datacircle.dev/business-verification-apis/voygr/100-pack-post-v1-validate?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $100 pack | 57.3 | 92 | $10.00 per 1,000 companies | 2026-11-26 |
+| 5 | [SavvyIQ](https://datacircle.dev/business-verification-apis/savvyiq/top-up-from-5-pay-as-you-go-post-v3-entity-resolution-async?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $5, Pay as you go | 54.8 | 100 | $100.00 per 1,000 companies | 2026-11-03 |
+| 6 | [Pipeworx](https://datacircle.dev/business-verification-apis/pipeworx/10-pack-pay-as-you-go-starter-credit-pack-post-v1-tools-company-register-search?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 pack, Pay as you go: starter credit pack, company_register_search | 54 | 74 | $10.00 per 1,000 companies | 2026-11-23 |
+| 7 | [GlobalEntity API](https://datacircle.dev/business-verification-apis/globalentity-api/59-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €59 monthly | 64.6 | 79 | $2.66 per 1,000 companies | 2026-11-12 |
+| 8 | [Bosco Labs](https://datacircle.dev/business-verification-apis/bosco-labs/10-pack-10-credit-pack-post-v1-company-check?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 pack, $10 credit pack, Company profile | 59.4 | 100 | $30.00 per 1,000 companies |  |
+| 9 | [Netstate](https://datacircle.dev/business-verification-apis/netstate/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 58.4 | 96 | $9.00 per 1,000 companies | 2026-11-15 |
+| 10 | [SOSfinder](https://datacircle.dev/business-verification-apis/sosfinder/99-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99 monthly | 55.6 | 100 | $39.60 per 1,000 companies | 2026-11-15 |
+| 11 | [Filed](https://datacircle.dev/business-verification-apis/filed/499-monthly-scale-get-api-v1-search?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly, Scale | 48.4 | 57 | $9.98 per 1,000 companies | 2026-11-07 |
+| 12 | [OpenSOSData](https://datacircle.dev/business-verification-apis/opensosdata/500-pack-enterprise-post-v1-lookup?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $500 pack, Enterprise | 41.8 | 67 | $31.40 per 1,000 companies | 2026-10-30 |
+| 13 | [GLEIF](https://datacircle.dev/business-verification-apis/gleif/free?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free | 0 | 0 | $0.00 per 1,000 companies | 2026-11-01 |
+| 14 | [IsValid](https://datacircle.dev/business-verification-apis/isvalid/9-monthly-starter-get-v0-lei-search?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €9 monthly, Starter | 0 | 0 | $0.034 per 1,000 companies | 2026-11-05 |
+| 15 | [OneShot](https://datacircle.dev/business-verification-apis/oneshot/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go | 0 | 0 | $5.00 per 1,000 companies | 2026-11-01 |
+| 16 | [SAM.gov](https://datacircle.dev/business-verification-apis/sam-gov/free-non-federal-user-with-no-role-in-sam-gov?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free, Non-federal user with no Role in SAM.gov | 0 | 0 | $0.00 per 1,000 companies | 2026-11-06 |
+| 17 | [TIN Comply](https://datacircle.dev/business-verification-apis/tin-comply/20-monthly-basic-post-api-v1-validate-company-ein-lookup-by-name?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $20 monthly, Basic | 0 | 0 | $800.00 per 1,000 companies | 2026-11-05 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 
-These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev) when you quote them.
+These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) when you quote them.

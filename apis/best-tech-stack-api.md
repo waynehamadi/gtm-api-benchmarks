@@ -1,80 +1,79 @@
 # Tech stack API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
 
-JobsPipe ranks first in our benchmark, with an Overall score of 68.6 out of 100. JobsPipe scores 68 out of 100 for accuracy. On accuracy alone, Crawlwise Data scores highest: 72 out of 100. JobsPipe's plan "top-up from $9.80, Credit pack without an account, Stack Scan" costs $1.96 per 1,000 companies. We rank 66 providers. We last tested them on 2026-12-01.
+JobsPipe ranks first in our benchmark, with an Overall score of 69 out of 100. JobsPipe scores 69 out of 100 for accuracy. JobsPipe's plan "top-up from $9.80, Credit pack without an account, Stack Scan" costs $1.96 per 1,000 companies. We rank 65 providers. We last tested them on 2026-11-30.
 
-Every plan below is on our ranking page, [Tech stack API: best providers in 2026](https://datacircle.dev/best-tech-stack-api).
+Every plan below is on our ranking page, [Tech stack API: best providers in 2026](https://datacircle.dev/best-tech-stack-api?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [JobsPipe](https://datacircle.dev/company-technology-apis/jobspipe/9-80-pack-credit-pack-without-an-account-post-v1-stack-scan) | top-up from $9.80, Credit pack without an account, Stack Scan | 68.6 | 68 | $1.96 per 1,000 companies | 2026-10-27 |
-| 2 | [Crawlwise Data](https://datacircle.dev/company-technology-apis/crawlwise-data/49-monthly) | $49 monthly | 67.5 | 72 | $1.96 per 1,000 companies | 2026-12-01 |
-| 3 | [DetectZeStack](https://datacircle.dev/company-technology-apis/detectzestack/79-monthly-mega-get-analyze) | $79 monthly, Mega | 59.2 | 37 | $1.58 per 1,000 companies | 2026-11-17 |
-| 4 | [TechLeads](https://datacircle.dev/company-technology-apis/techleads/300-pack-100k-credit-pack-get-web-lookup) | $300 pack, 100K credit pack | 54.9 | 50 | $3.00 per 1,000 companies | 2026-11-22 |
-| 5 | [PredictLeads](https://datacircle.dev/company-technology-apis/predictleads/pay-as-you-go-10001-100000-api-calls) | pay as you go, 10,001-100,000 API Calls | 43 | 48 | $10.00 per 1,000 companies | 2026-11-17 |
-| 6 | [Enrich-CRM](https://datacircle.dev/company-technology-apis/enrich-crm/29-monthly) | €29 monthly | 35.1 | 40 | $32.63 per 1,000 companies | 2026-11-17 |
-| 7 | [LeadMerlin](https://datacircle.dev/company-technology-apis/leadmerlin/free-tool-no-api-key) | free tool, no API key | 58.1 | 30 | $0.00 per 1,000 companies | 2026-11-22 |
-| 8 | [YourAITools](https://datacircle.dev/company-technology-apis/youraitools/free) | free | 55.8 | 18 | $0.00 per 1,000 companies | 2026-11-17 |
-| 9 | [URLpipe](https://datacircle.dev/company-technology-apis/urlpipe/19-monthly) | $19 monthly | 53.9 | 18 | $0.95 per 1,000 companies | 2026-11-17 |
-| 10 | [AgentData](https://datacircle.dev/company-technology-apis/agentdata/299-monthly) | $299 monthly | 51.3 | 28 | $1.99 per 1,000 companies | 2026-11-17 |
-| 11 | [StoreTechScan](https://datacircle.dev/company-technology-apis/storetechscan/49-pack-agency-get-api-v1-inspect) | $49 pack, Agency | 47.7 | 28 | $4.90 per 1,000 companies | 2026-11-23 |
-| 12 | [Botoi](https://datacircle.dev/company-technology-apis/botoi/9-monthly) | $9 monthly | 47.6 | 26 | $0.03 per 1,000 companies | 2026-11-17 |
-| 13 | [AxioAPI](https://datacircle.dev/company-technology-apis/axioapi/5-monthly) | $5 monthly | 43.8 | 21 | $0.71 per 1,000 companies | 2026-11-22 |
-| 14 | [Fokals](https://datacircle.dev/company-technology-apis/fokals/pay-as-you-go) | pay as you go | 40.9 | 27 | $60.00 per 1,000 companies | 2026-11-17 |
-| 15 | [BrowserSolver](https://datacircle.dev/company-technology-apis/browsersolver/49-monthly) | $49 monthly | 38.8 | 34 | $2.72 per 1,000 companies | 2026-11-17 |
-| 16 | [TechnologyChecker](https://datacircle.dev/company-technology-apis/technologychecker/249-monthly-scale-get-v1-domain-domain) | $249 monthly, Scale, Get domain technologies API | 37.1 | 29 | $4.98 per 1,000 companies | 2026-11-17 |
-| 17 | [LeadMagic](https://datacircle.dev/company-technology-apis/leadmagic/499-monthly) | $499 monthly | 37 | 21 | $9.98 per 1,000 companies | 2026-11-17 |
-| 18 | [RouterGrowth](https://datacircle.dev/company-technology-apis/routergrowth/499-monthly) | $499 monthly | 35.7 | 23 | $15.60 per 1,000 companies | 2026-10-26 |
-| 19 | [CyberMax DomainDNA](https://datacircle.dev/company-technology-apis/cybermax-domaindna/99-monthly-platform-get-api-tech) | $99 monthly, Platform | 35.2 | 19 | $2.48 per 1,000 companies | 2026-11-22 |
-| 20 | [RichAPI](https://datacircle.dev/company-technology-apis/richapi/100-pack) | $100 pack, Starter | 34.7 | 35 | $20.00 per 1,000 companies | 2026-11-14 |
-| 21 | [Strale](https://datacircle.dev/company-technology-apis/strale/top-up-from-10-prepaid-wallet-post-v1-do-tech-stack-detection) | top-up from €10, Prepaid wallet | 29.9 | 18 | $33.76 per 1,000 companies | 2026-10-23 |
-| 22 | [GetProspect](https://datacircle.dev/company-technology-apis/getprospect/49-monthly) | $49 monthly | 63.6 | 12 | $0 extra per 1,000. The $49 monthly price covers any number of companies | 2026-11-17 |
-| 23 | [DNSai](https://datacircle.dev/company-technology-apis/dnsai/free-anonymous) | free, Anonymous | 58.3 | 13 | $0.00 per 1,000 companies | 2026-11-22 |
-| 24 | [heade.rs](https://datacircle.dev/company-technology-apis/heade-rs/free) | free | 51.6 | 15 | $0.00 per 1,000 companies | 2026-11-17 |
-| 25 | [Companyfacts](https://datacircle.dev/company-technology-apis/companyfacts/49-monthly) | $49 monthly | 46 | 12 | $2.45 per 1,000 companies | 2026-11-19 |
-| 26 | [ReefAPI](https://datacircle.dev/company-technology-apis/reefapi/450-quarterly) | $450 quarterly | 40 | 9 | $3.00 per 1,000 companies | 2026-11-17 |
-| 27 | [upAPI](https://datacircle.dev/company-technology-apis/upapi/29-monthly) | $29 monthly | 39.8 | 9 | $0.29 per 1,000 companies | 2026-11-17 |
-| 28 | [TheirStack](https://datacircle.dev/company-technology-apis/theirstack/600-monthly) | $225 monthly | 39.7 | 8 | $6.75 per 1,000 companies | 2026-11-30 |
-| 29 | [HirePulse](https://datacircle.dev/company-technology-apis/hirepulse/0-10-pack) | $0.10 pack | 39.6 | 13 | $5.00 per 1,000 companies | 2026-11-17 |
-| 30 | [Skrapp](https://datacircle.dev/company-technology-apis/skrapp/349-monthly-enterprise-50k-get-api-v3-companies-enrich) | $349 monthly, Enterprise 50K | 38.8 | 10 | $13.96 per 1,000 companies | 2026-10-27 |
-| 31 | [DiscoLike](https://datacircle.dev/company-technology-apis/discolike/399-monthly) | $399 monthly | 37.4 | 9 | $2.50 per 1,000 companies | 2026-11-17 |
-| 32 | [ToolTrace](https://datacircle.dev/company-technology-apis/tooltrace/15-pack) | $15 pack | 37.2 | 13 | $1.50 per 1,000 companies | 2026-11-07 |
-| 33 | [Outsend](https://datacircle.dev/company-technology-apis/outsend/top-up) | top-up | 36.4 | 12 | $1.01 per 1,000 companies | 2026-11-07 |
-| 34 | [Bytemine](https://datacircle.dev/company-technology-apis/bytemine/top-up-from-0-50) | top-up from $0.50 | 36.2 | 12 | $10.00 per 1,000 companies | 2026-11-17 |
-| 35 | [StackPeek](https://datacircle.dev/company-technology-apis/stackpeek/29-monthly-pro-get-api-v1-detect) | $29 monthly, Pro | 33.1 | 14 | $1.16 per 1,000 companies | 2026-11-17 |
-| 36 | [Exepal](https://datacircle.dev/company-technology-apis/exepal/5-pack) | $5 pack | 32.7 | 15 | $5.00 per 1,000 companies | 2026-11-18 |
-| 37 | [ApiOne](https://datacircle.dev/company-technology-apis/apione/499-monthly) | $499 monthly | 31.6 | 10 | $19.96 per 1,000 companies | 2026-11-22 |
-| 38 | [Bloomberry](https://datacircle.dev/company-technology-apis/bloomberry/299-monthly) | $299 monthly | 29.8 | 11 | $23.00 per 1,000 companies | 2026-10-26 |
-| 39 | [RankParse](https://datacircle.dev/company-technology-apis/rankparse/199-pack) | $199 pack | 28.6 | 9 | $3.98 per 1,000 companies | 2026-11-17 |
-| 40 | [Forency](https://datacircle.dev/company-technology-apis/forency/49-monthly) | $49 monthly | 27.6 | 9 | $4.90 per 1,000 companies | 2026-11-17 |
-| 41 | [Tomba](https://datacircle.dev/company-technology-apis/tomba/449-monthly) | $449 monthly | 61.9 | 7 | $0 extra per 1,000. The $449 monthly price covers any number of companies | 2026-11-19 |
-| 42 | [CompanyEnrich](https://datacircle.dev/company-technology-apis/companyenrich/149-monthly) | $149 monthly | 48.5 | 6 | $2.98 per 1,000 companies | 2026-11-30 |
-| 43 | [Datakoot](https://datacircle.dev/company-technology-apis/datakoot/10-monthly-pro-post-mcp-tech-stack-mcp) | $10 monthly, Pro | 39.3 | 5 | $0.20 per 1,000 companies | 2026-11-17 |
-| 44 | [The Swarm](https://datacircle.dev/company-technology-apis/the-swarm/500-monthly) | $500 monthly | 37.7 | 1 | $10.00 per 1,000 companies | 2026-10-26 |
-| 45 | [ListSignal](https://datacircle.dev/company-technology-apis/listsignal/399-monthly) | $399 monthly | 37.3 | 5 | $5.32 per 1,000 companies | 2026-11-17 |
-| 46 | [SEO Score API](https://datacircle.dev/company-technology-apis/seo-score-api/99-monthly) | $99 monthly | 37.1 | 4 | $3.96 per 1,000 companies | 2026-11-06 |
-| 47 | [ParseAPI](https://datacircle.dev/company-technology-apis/parseapi/20-monthly) | $20 monthly | 37 | 3 | $0.02 per 1,000 companies | 2026-11-17 |
-| 48 | [DomScan](https://datacircle.dev/company-technology-apis/domscan/6-monthly-starter-get-v1-tech) | $6 monthly, Starter | 36.5 | 7 | $0.72 per 1,000 companies | 2026-11-06 |
-| 49 | [DomainDrift](https://datacircle.dev/company-technology-apis/domaindrift/5-monthly) | $5 monthly | 36.2 | 4 | $0.33 per 1,000 companies | 2026-11-17 |
-| 50 | [Lordevo](https://datacircle.dev/company-technology-apis/lordevo/pay-as-you-go) | pay as you go | 35.6 | 5 | $2.00 per 1,000 companies | 2026-11-19 |
-| 51 | [Hirebase](https://datacircle.dev/company-technology-apis/hirebase/249-monthly) | $249 monthly | 35.6 | 3 | $4.98 per 1,000 companies | 2026-11-26 |
-| 52 | [Agent Extraction API](https://datacircle.dev/company-technology-apis/agent-extraction-api/40-pack) | $40 pack | 33.3 | 5 | $10.00 per 1,000 companies | 2026-11-09 |
-| 53 | [WhatCMS](https://datacircle.dev/company-technology-apis/whatcms/500-monthly-500000-detections-get-api-host) | $500 monthly, 500,000 Detections, Host Detection | 31.4 | 6 | $1.00 per 1,000 companies | 2026-11-17 |
-| 54 | [TokenEnrich](https://datacircle.dev/company-technology-apis/tokenenrich/499-monthly-scale-tier-get-v1-enrich) | $499 monthly, Scale Tier | 31.2 | 3 | $4.99 per 1,000 companies | 2026-11-17 |
-| 55 | [WooRank](https://datacircle.dev/company-technology-apis/woorank/99-99-monthly) | $99.99 monthly | 26.6 | 4 | $199.98 per 1,000 companies | 2026-11-07 |
-| 56 | [DataForSEO](https://datacircle.dev/company-technology-apis/dataforseo/top-up-from-50) | top-up from $50 | 25.7 | 5 | $12.00 per 1,000 companies | 2026-11-17 |
-| 57 | [Suprsonic](https://datacircle.dev/company-technology-apis/suprsonic/29-monthly) | $29 monthly | 24.5 | 5 | $29.00 per 1,000 companies | 2026-11-17 |
-| 58 | [Pipecorn](https://datacircle.dev/company-technology-apis/pipecorn/189-monthly) | $189 monthly | 21.2 | 2 | $47.25 per 1,000 companies | 2026-11-14 |
-| 59 | [Sumble](https://datacircle.dev/company-technology-apis/sumble/99-monthly) | $99 monthly | 18.3 | 1 | $235.00 per 1,000 companies | 2026-10-26 |
-| 60 | [AnVendor](https://datacircle.dev/company-technology-apis/anvendor/99-pack) | $99 pack | 0 | 0 | $990.00 per 1,000 companies | 2026-11-17 |
-| 61 | [Aurelmark](https://datacircle.dev/company-technology-apis/aurelmark/pay-as-you-go) | pay as you go | 0 | 0 | $20.00 per 1,000 companies | 2026-11-17 |
-| 62 | [Datahyena](https://datacircle.dev/company-technology-apis/datahyena/30-pack-pay-as-you-go-get-v1-companies-hiring) | $30 pack, Pay as you go | 0 | 0 | $60.00 per 1,000 companies | 2026-11-17 |
-| 63 | [Detecto](https://datacircle.dev/company-technology-apis/detecto/19-monthly) | €19 monthly | 0 | 0 | $0.71 per 1,000 companies | 2026-11-19 |
-| 64 | [Echoloc](https://datacircle.dev/company-technology-apis/echoloc/pay-as-you-go) | pay as you go | 0 | 0 | $50.00 per 1,000 companies | 2026-11-17 |
-| 65 | [Funding Signals](https://datacircle.dev/company-technology-apis/funding-signals/1-pack-pay-as-you-go-1-pack-of-pro-credits) | $1 pack, Pay as you go, $1 pack of Pro credits | 0 | 0 | $700.00 per 1,000 companies | 2026-11-23 |
-| 66 | [Revnuvo](https://datacircle.dev/company-technology-apis/revnuvo/29-monthly-developer-get-companies-domain-technologies) | $29 monthly, Developer | 0 | 0 | $2.90 per 1,000 companies | 2026-11-23 |
+| 1 | [JobsPipe](https://datacircle.dev/company-technology-apis/jobspipe/9-80-pack-credit-pack-without-an-account-post-v1-stack-scan?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $9.80, Credit pack without an account, Stack Scan | 69 | 69 | $1.96 per 1,000 companies | 2026-10-27 |
+| 2 | [LeadMerlin](https://datacircle.dev/company-technology-apis/leadmerlin/free-tool-no-api-key?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free tool, no API key | 66.2 | 52 | $0.00 per 1,000 companies | 2026-11-22 |
+| 3 | [DetectZeStack](https://datacircle.dev/company-technology-apis/detectzestack/79-monthly-mega-get-analyze?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $79 monthly, Mega | 62.7 | 47 | $1.58 per 1,000 companies | 2026-11-17 |
+| 4 | [Botoi](https://datacircle.dev/company-technology-apis/botoi/9-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $9 monthly | 54.7 | 46 | $0.03 per 1,000 companies | 2026-11-17 |
+| 5 | [TechLeads](https://datacircle.dev/company-technology-apis/techleads/300-pack-100k-credit-pack-get-web-lookup?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $300 pack, 100K credit pack | 54.5 | 48 | $3.00 per 1,000 companies | 2026-11-22 |
+| 6 | [AxioAPI](https://datacircle.dev/company-technology-apis/axioapi/5-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $5 monthly | 52.1 | 44 | $0.71 per 1,000 companies | 2026-11-22 |
+| 7 | [StoreTechScan](https://datacircle.dev/company-technology-apis/storetechscan/49-pack-agency-get-api-v1-inspect?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 pack, Agency | 51.2 | 37 | $4.90 per 1,000 companies | 2026-11-23 |
+| 8 | [RichAPI](https://datacircle.dev/company-technology-apis/richapi/100-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $100 pack, Starter | 43.7 | 60 | $20.00 per 1,000 companies | 2026-11-14 |
+| 9 | [CyberMax DomainDNA](https://datacircle.dev/company-technology-apis/cybermax-domaindna/99-monthly-platform-get-api-tech?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99 monthly, Platform | 43.7 | 43 | $2.48 per 1,000 companies | 2026-11-22 |
+| 10 | [PredictLeads](https://datacircle.dev/company-technology-apis/predictleads/pay-as-you-go-10001-100000-api-calls?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go, 10,001-100,000 API Calls | 43.1 | 48 | $10.00 per 1,000 companies | 2026-11-17 |
+| 11 | [Strale](https://datacircle.dev/company-technology-apis/strale/top-up-from-10-prepaid-wallet-post-v1-do-tech-stack-detection?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from €10, Prepaid wallet | 37.4 | 38 | $33.76 per 1,000 companies | 2026-10-23 |
+| 12 | [Enrich-CRM](https://datacircle.dev/company-technology-apis/enrich-crm/29-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €29 monthly | 35.1 | 40 | $32.63 per 1,000 companies | 2026-11-17 |
+| 13 | [YourAITools](https://datacircle.dev/company-technology-apis/youraitools/free?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free | 55.9 | 18 | $0.00 per 1,000 companies | 2026-11-17 |
+| 14 | [URLpipe](https://datacircle.dev/company-technology-apis/urlpipe/19-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $19 monthly | 53.8 | 18 | $0.95 per 1,000 companies | 2026-11-17 |
+| 15 | [AgentData](https://datacircle.dev/company-technology-apis/agentdata/299-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $299 monthly | 51.4 | 28 | $1.99 per 1,000 companies | 2026-11-17 |
+| 16 | [Fokals](https://datacircle.dev/company-technology-apis/fokals/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go | 40.9 | 27 | $60.00 per 1,000 companies | 2026-11-17 |
+| 17 | [LeadMagic](https://datacircle.dev/company-technology-apis/leadmagic/499-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly | 39.5 | 28 | $9.98 per 1,000 companies | 2026-11-17 |
+| 18 | [TechnologyChecker](https://datacircle.dev/company-technology-apis/technologychecker/249-monthly-scale-get-v1-domain-domain?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $249 monthly, Scale, Get domain technologies API | 39.1 | 34 | $4.98 per 1,000 companies | 2026-11-17 |
+| 19 | [BrowserSolver](https://datacircle.dev/company-technology-apis/browsersolver/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 38.8 | 33 | $2.72 per 1,000 companies | 2026-11-17 |
+| 20 | [RouterGrowth](https://datacircle.dev/company-technology-apis/routergrowth/499-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly | 38.5 | 30 | $15.60 per 1,000 companies | 2026-10-26 |
+| 21 | [Exepal](https://datacircle.dev/company-technology-apis/exepal/5-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $5 pack | 36.8 | 26 | $5.00 per 1,000 companies | 2026-11-18 |
+| 22 | [ApiOne](https://datacircle.dev/company-technology-apis/apione/499-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly | 36 | 22 | $19.96 per 1,000 companies | 2026-11-22 |
+| 23 | [Tomba](https://datacircle.dev/company-technology-apis/tomba/449-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $449 monthly | 64.9 | 16 | $0 extra per 1,000. The $449 monthly price covers any number of companies | 2026-11-19 |
+| 24 | [GetProspect](https://datacircle.dev/company-technology-apis/getprospect/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 63.5 | 11 | $0 extra per 1,000. The $49 monthly price covers any number of companies | 2026-11-17 |
+| 25 | [DNSai](https://datacircle.dev/company-technology-apis/dnsai/free-anonymous?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free, Anonymous | 59.7 | 16 | $0.00 per 1,000 companies | 2026-11-22 |
+| 26 | [heade.rs](https://datacircle.dev/company-technology-apis/heade-rs/free?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free | 51.7 | 15 | $0.00 per 1,000 companies | 2026-11-17 |
+| 27 | [CompanyEnrich](https://datacircle.dev/company-technology-apis/companyenrich/149-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $149 monthly | 49.4 | 8 | $2.98 per 1,000 companies | 2026-11-30 |
+| 28 | [Companyfacts](https://datacircle.dev/company-technology-apis/companyfacts/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 46 | 12 | $2.45 per 1,000 companies | 2026-11-19 |
+| 29 | [ReefAPI](https://datacircle.dev/company-technology-apis/reefapi/450-quarterly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $450 quarterly | 40.2 | 9 | $3.00 per 1,000 companies | 2026-11-17 |
+| 30 | [TheirStack](https://datacircle.dev/company-technology-apis/theirstack/600-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $225 monthly | 39.9 | 8 | $6.75 per 1,000 companies | 2026-11-30 |
+| 31 | [HirePulse](https://datacircle.dev/company-technology-apis/hirepulse/0-10-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $0.10 pack | 39.8 | 13 | $5.00 per 1,000 companies | 2026-11-17 |
+| 32 | [upAPI](https://datacircle.dev/company-technology-apis/upapi/29-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 monthly | 39.8 | 9 | $0.29 per 1,000 companies | 2026-11-17 |
+| 33 | [Skrapp](https://datacircle.dev/company-technology-apis/skrapp/349-monthly-enterprise-50k-get-api-v3-companies-enrich?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $349 monthly, Enterprise 50K | 38.8 | 10 | $13.96 per 1,000 companies | 2026-10-27 |
+| 34 | [DiscoLike](https://datacircle.dev/company-technology-apis/discolike/399-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $399 monthly | 37.4 | 9 | $2.50 per 1,000 companies | 2026-11-17 |
+| 35 | [ToolTrace](https://datacircle.dev/company-technology-apis/tooltrace/15-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $15 pack | 37.2 | 13 | $1.50 per 1,000 companies | 2026-11-07 |
+| 36 | [DomScan](https://datacircle.dev/company-technology-apis/domscan/6-monthly-starter-get-v1-tech?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $6 monthly, Starter | 36.6 | 7 | $0.72 per 1,000 companies | 2026-11-06 |
+| 37 | [Bytemine](https://datacircle.dev/company-technology-apis/bytemine/top-up-from-0-50?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $0.50 | 36.4 | 12 | $10.00 per 1,000 companies | 2026-11-17 |
+| 38 | [Outsend](https://datacircle.dev/company-technology-apis/outsend/top-up?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up | 36.4 | 12 | $1.01 per 1,000 companies | 2026-11-07 |
+| 39 | [StackPeek](https://datacircle.dev/company-technology-apis/stackpeek/29-monthly-pro-get-api-v1-detect?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 monthly, Pro | 33.2 | 14 | $1.16 per 1,000 companies | 2026-11-17 |
+| 40 | [WhatCMS](https://datacircle.dev/company-technology-apis/whatcms/500-monthly-500000-detections-get-api-tech?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $500 monthly, 500,000 Detections, Technology Detection | 32.8 | 13 | $1.00 per 1,000 companies | 2026-11-17 |
+| 41 | [Bloomberry](https://datacircle.dev/company-technology-apis/bloomberry/299-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $299 monthly | 31.1 | 15 | $23.00 per 1,000 companies | 2026-10-26 |
+| 42 | [RankParse](https://datacircle.dev/company-technology-apis/rankparse/199-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $199 pack | 28.8 | 9 | $3.98 per 1,000 companies | 2026-11-17 |
+| 43 | [Forency](https://datacircle.dev/company-technology-apis/forency/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 27.8 | 9 | $4.90 per 1,000 companies | 2026-11-17 |
+| 44 | [Datakoot](https://datacircle.dev/company-technology-apis/datakoot/10-monthly-pro-post-mcp-tech-stack-mcp?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 monthly, Pro | 39.3 | 6 | $0.20 per 1,000 companies | 2026-11-17 |
+| 45 | [The Swarm](https://datacircle.dev/company-technology-apis/the-swarm/500-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $500 monthly | 37.8 | 1 | $10.00 per 1,000 companies | 2026-10-26 |
+| 46 | [ListSignal](https://datacircle.dev/company-technology-apis/listsignal/399-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $399 monthly | 37.5 | 5 | $5.32 per 1,000 companies | 2026-11-17 |
+| 47 | [SEO Score API](https://datacircle.dev/company-technology-apis/seo-score-api/99-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99 monthly | 37.3 | 4 | $3.96 per 1,000 companies | 2026-11-06 |
+| 48 | [ParseAPI](https://datacircle.dev/company-technology-apis/parseapi/20-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $20 monthly | 37 | 3 | $0.02 per 1,000 companies | 2026-11-17 |
+| 49 | [DomainDrift](https://datacircle.dev/company-technology-apis/domaindrift/5-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $5 monthly | 36.2 | 4 | $0.33 per 1,000 companies | 2026-11-17 |
+| 50 | [Hirebase](https://datacircle.dev/company-technology-apis/hirebase/249-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $249 monthly | 35.7 | 3 | $4.98 per 1,000 companies | 2026-11-26 |
+| 51 | [Lordevo](https://datacircle.dev/company-technology-apis/lordevo/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go | 35.6 | 5 | $2.00 per 1,000 companies | 2026-11-19 |
+| 52 | [Agent Extraction API](https://datacircle.dev/company-technology-apis/agent-extraction-api/40-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $40 pack | 33.4 | 5 | $10.00 per 1,000 companies | 2026-11-09 |
+| 53 | [TokenEnrich](https://datacircle.dev/company-technology-apis/tokenenrich/499-monthly-scale-tier-get-v1-enrich?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly, Scale Tier | 31.4 | 3 | $4.99 per 1,000 companies | 2026-11-17 |
+| 54 | [WooRank](https://datacircle.dev/company-technology-apis/woorank/99-99-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99.99 monthly | 26.6 | 4 | $199.98 per 1,000 companies | 2026-11-07 |
+| 55 | [DataForSEO](https://datacircle.dev/company-technology-apis/dataforseo/top-up-from-50?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $50 | 25.8 | 5 | $12.00 per 1,000 companies | 2026-11-17 |
+| 56 | [Suprsonic](https://datacircle.dev/company-technology-apis/suprsonic/29-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 monthly | 24.6 | 5 | $29.00 per 1,000 companies | 2026-11-17 |
+| 57 | [Pipecorn](https://datacircle.dev/company-technology-apis/pipecorn/189-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $189 monthly | 21.2 | 2 | $47.25 per 1,000 companies | 2026-11-14 |
+| 58 | [Echoloc](https://datacircle.dev/company-technology-apis/echoloc/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go | 21 | 1 | $50.00 per 1,000 companies | 2026-11-17 |
+| 59 | [Sumble](https://datacircle.dev/company-technology-apis/sumble/99-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99 monthly | 18.3 | 1 | $235.00 per 1,000 companies | 2026-10-26 |
+| 60 | [AnVendor](https://datacircle.dev/company-technology-apis/anvendor/99-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $99 pack | 0 | 0 | $990.00 per 1,000 companies | 2026-11-17 |
+| 61 | [Aurelmark](https://datacircle.dev/company-technology-apis/aurelmark/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go | 0 | 0 | $20.00 per 1,000 companies | 2026-11-17 |
+| 62 | [Datahyena](https://datacircle.dev/company-technology-apis/datahyena/30-pack-pay-as-you-go-get-v1-companies-hiring?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $30 pack, Pay as you go | 0 | 0 | $60.00 per 1,000 companies | 2026-11-17 |
+| 63 | [Detecto](https://datacircle.dev/company-technology-apis/detecto/19-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €19 monthly | 0 | 0 | $0.71 per 1,000 companies | 2026-11-19 |
+| 64 | [Funding Signals](https://datacircle.dev/company-technology-apis/funding-signals/1-pack-pay-as-you-go-1-pack-of-pro-credits?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $1 pack, Pay as you go, $1 pack of Pro credits | 0 | 0 | $700.00 per 1,000 companies | 2026-11-23 |
+| 65 | [Revnuvo](https://datacircle.dev/company-technology-apis/revnuvo/29-monthly-developer-get-companies-domain-technologies?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 monthly, Developer | 0 | 0 | $2.90 per 1,000 companies | 2026-11-23 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 
-These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev) when you quote them.
+These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) when you quote them.

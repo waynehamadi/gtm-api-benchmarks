@@ -1,44 +1,44 @@
 # LinkedIn post search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev). We gave the same tests to 1,685 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
 
-Scrappa ranks first in our benchmark, with an Overall score of 85.2 out of 100. Scrappa scores 91 out of 100 for accuracy. On accuracy alone, PreceptAI scores highest: 100 out of 100. Scrappa's plan "$10 pack" costs $0.015 per 1,000 posts when each call returns 20 posts. We rank 30 providers. We last tested them on 2026-11-18. Our price sheet lists 88 LinkedIn post search API providers: [LinkedIn post search API pricing](https://datacircle.dev/linkedin-post-search-api-pricing).
+Scrappa ranks first in our benchmark, with an Overall score of 85.2 out of 100. Scrappa scores 91 out of 100 for accuracy. On accuracy alone, PreceptAI scores highest: 100 out of 100. Scrappa's plan "$10 pack" costs $0.015 per 1,000 posts when each call returns 20 posts. We rank 30 providers. We last tested them on 2026-11-18. Our price sheet lists 88 LinkedIn post search API providers: [LinkedIn post search API pricing](https://datacircle.dev/linkedin-post-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
-Every plan below is on our ranking page, [LinkedIn post search API: best providers in 2026](https://datacircle.dev/best-linkedin-post-search-api).
+Every plan below is on our ranking page, [LinkedIn post search API: best providers in 2026](https://datacircle.dev/best-linkedin-post-search-api?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
 | Rank | Provider | Plan | Overall score | Accuracy | Price | Last tested |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Scrappa](https://datacircle.dev/linkedin-post-search-apis/scrappa/10-pack) | $10 pack | 85.2 | 91 | $0.015 per 1,000 posts when each call returns 20 posts | 2026-10-27 |
-| 2 | [EveryInfra](https://datacircle.dev/linkedin-post-search-apis/everyinfra/10-pack) | $10 pack | 73.7 | 79 | $0.064 per 1,000 posts when each call returns 50 posts | 2026-11-11 |
-| 3 | [Floqer](https://datacircle.dev/linkedin-post-search-apis/floqer/49-monthly) | $49 monthly | 72.4 | 78 | $0.27 per 1,000 posts when each call returns 50 posts | 2026-11-11 |
-| 4 | [Up2Data](https://datacircle.dev/linkedin-post-search-apis/up2data/25-pack-10k-post-v1-search-posts) | $25 pack, 10K | 71.8 | 78 | $0.10 per 1,000 posts when each call returns 25 posts | 2026-10-27 |
-| 5 | [ScrapeField](https://datacircle.dev/linkedin-post-search-apis/scrapefield/149-pack) | $149 pack | 71.8 | 74 | $0.042 per 1,000 posts when each call returns 100 posts | 2026-11-08 |
-| 6 | [BeReach](https://datacircle.dev/linkedin-post-search-apis/bereach/10-pack-pay-as-you-go-post-public-post-search) | €10 pack, Pay as you go | 67.3 | 96 | $0.73 per 1,000 posts | 2026-11-08 |
-| 7 | [DataForB2B](https://datacircle.dev/linkedin-post-search-apis/dataforb2b/499-monthly) | $499 monthly | 67.1 | 91 | $0.30 per 1,000 posts | 2026-10-25 |
-| 8 | [Fetchin](https://datacircle.dev/linkedin-post-search-apis/fetchin/50-monthly) | $50 monthly | 65 | 80 | $0.02 per 1,000 posts when each call returns 50 posts | 2026-10-27 |
-| 9 | [HarvestAPI](https://datacircle.dev/linkedin-post-search-apis/harvestapi/20-pack) | $20 pack | 64.3 | 77 | $0.04 per 1,000 posts when each call returns 100 posts | 2026-10-27 |
-| 10 | [AnyAPI](https://datacircle.dev/linkedin-post-search-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-search-posts-full) | top-up from $10, Manual top-up, LinkedIn Post Search (full) | 62.1 | 79 | $0.04 per 1,000 posts when each call returns 100 posts | 2026-10-25 |
-| 11 | [Anysite](https://datacircle.dev/linkedin-post-search-apis/anysite/300-monthly) | $300 monthly | 60.6 | 86 | $0.079 per 1,000 posts when each call returns 20 posts | 2026-10-25 |
-| 12 | [ScrapeAtlas](https://datacircle.dev/linkedin-post-search-apis/scrapeatlas/19-pack) | $19 pack | 59.8 | 91 | $0.38 per 1,000 posts when each call returns 10 posts | 2026-10-28 |
-| 13 | [RichAPI](https://datacircle.dev/linkedin-post-search-apis/richapi/100-pack) | $100 pack | 58.9 | 76 | $2.00 per 1,000 posts | 2026-10-25 |
-| 14 | [API Direct](https://datacircle.dev/linkedin-post-search-apis/api-direct/pay-as-you-go) | pay as you go, Pay per request | 56.2 | 73 | $0.30 per 1,000 posts when each call returns 20 posts | 2026-10-25 |
-| 15 | [PreceptAI](https://datacircle.dev/linkedin-post-search-apis/preceptai/109-monthly-core-post-v1-leads-post-search-discover-people-from-linkedin-posts) | £109 (about $145) monthly, Core | 55.9 | 100 | $4.85 per 1,000 posts | 2026-11-18 |
-| 16 | [Captapi](https://datacircle.dev/linkedin-post-search-apis/captapi/9-monthly) | $9 monthly | 55.6 | 83 | $3.60 per 1,000 posts | 2026-10-28 |
-| 17 | [Bridgly](https://datacircle.dev/linkedin-post-search-apis/bridgly/top-up-from-5) | top-up from $5 | 52.5 | 74 | $2.00 per 1,000 posts | 2026-11-08 |
-| 18 | [RouterGrowth](https://datacircle.dev/linkedin-post-search-apis/routergrowth/499-monthly) | $499 monthly | 52.4 | 77 | $2.60 per 1,000 posts | 2026-10-25 |
-| 19 | [FetchGoblin](https://datacircle.dev/linkedin-post-search-apis/fetchgoblin/top-up-from-5) | top-up from $5 | 52.2 | 92 |  | 2026-11-08 |
-| 20 | [Datamagnet](https://datacircle.dev/linkedin-post-search-apis/datamagnet/top-up-from-5) | top-up from $5 | 52.2 | 91 |  | 2026-10-26 |
-| 21 | [Octolens](https://datacircle.dev/linkedin-post-search-apis/octolens/199-monthly) | $199 monthly | 51.5 | 87 | $13.27 per 1,000 posts | 2026-11-04 |
-| 22 | [SociaVault](https://datacircle.dev/linkedin-post-search-apis/sociavault/29-pack) | $29 pack | 51.3 | 91 |  | 2026-10-29 |
-| 23 | [ScrapeCreators](https://datacircle.dev/linkedin-post-search-apis/scrapecreators/47-pack) | $47 pack | 51 | 93 |  | 2026-10-28 |
-| 24 | [Social Fetch](https://datacircle.dev/linkedin-post-search-apis/social-fetch/14-pack) | $14 pack | 50.9 | 91 |  | 2026-10-28 |
-| 25 | [ScrapeIO](https://datacircle.dev/linkedin-post-search-apis/scrapeio/47-pack) | $47 pack | 50.8 | 92 |  | 2026-11-11 |
-| 26 | [Layrcake](https://datacircle.dev/linkedin-post-search-apis/layrcake/top-up-from-20) | top-up from $20 | 46.7 | 66 | $5.00 per 1,000 posts | 2026-11-11 |
-| 27 | [SocialListeningAPI](https://datacircle.dev/linkedin-post-search-apis/sociallisteningapi/20-pack) | $20 pack | 45.9 | 73 |  | 2026-10-27 |
-| 28 | [B2BProfile API](https://datacircle.dev/linkedin-post-search-apis/b2bprofile-api/199-monthly-business-scale-get-v1-posts-search-search-public-b2b-posts-discussions-api-for-linkedin) | $199 monthly, Business / Scale | 58.7 | 29 | $0.08 per 1,000 posts | 2026-11-11 |
-| 29 | [CommunityTracker](https://datacircle.dev/linkedin-post-search-apis/communitytracker/4-99-pack) | $4.99 pack | 26 | 34 |  | 2026-11-18 |
-| 30 | [Superagnt](https://datacircle.dev/linkedin-post-search-apis/superagnt/29-monthly-data-credits-small-post-v1-data-linkedin-search-posts) | $29 monthly, Data Credits Small | 0 | 0 |  | 2026-11-08 |
+| 1 | [Scrappa](https://datacircle.dev/linkedin-post-search-apis/scrappa/10-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 pack | 85.2 | 91 | $0.015 per 1,000 posts when each call returns 20 posts | 2026-10-27 |
+| 2 | [EveryInfra](https://datacircle.dev/linkedin-post-search-apis/everyinfra/10-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 pack | 73.7 | 79 | $0.064 per 1,000 posts when each call returns 50 posts | 2026-11-11 |
+| 3 | [Floqer](https://datacircle.dev/linkedin-post-search-apis/floqer/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $49 monthly | 72.4 | 78 | $0.27 per 1,000 posts when each call returns 50 posts | 2026-11-11 |
+| 4 | [Up2Data](https://datacircle.dev/linkedin-post-search-apis/up2data/25-pack-10k-post-v1-search-posts?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $25 pack, 10K | 71.8 | 78 | $0.10 per 1,000 posts when each call returns 25 posts | 2026-10-27 |
+| 5 | [ScrapeField](https://datacircle.dev/linkedin-post-search-apis/scrapefield/149-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $149 pack | 71.8 | 74 | $0.042 per 1,000 posts when each call returns 100 posts | 2026-11-08 |
+| 6 | [BeReach](https://datacircle.dev/linkedin-post-search-apis/bereach/10-pack-pay-as-you-go-post-public-post-search?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €10 pack, Pay as you go | 67.3 | 96 | $0.73 per 1,000 posts | 2026-11-08 |
+| 7 | [DataForB2B](https://datacircle.dev/linkedin-post-search-apis/dataforb2b/499-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly | 67.1 | 91 | $0.30 per 1,000 posts | 2026-10-25 |
+| 8 | [Fetchin](https://datacircle.dev/linkedin-post-search-apis/fetchin/50-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $50 monthly | 65 | 80 | $0.02 per 1,000 posts when each call returns 50 posts | 2026-10-27 |
+| 9 | [HarvestAPI](https://datacircle.dev/linkedin-post-search-apis/harvestapi/20-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $20 pack | 64.3 | 77 | $0.04 per 1,000 posts when each call returns 100 posts | 2026-10-27 |
+| 10 | [AnyAPI](https://datacircle.dev/linkedin-post-search-apis/anyapi/top-up-from-10-manual-top-up-post-v1-run-linkedin-search-posts-full?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $10, Manual top-up, LinkedIn Post Search (full) | 62.1 | 79 | $0.04 per 1,000 posts when each call returns 100 posts | 2026-10-25 |
+| 11 | [Anysite](https://datacircle.dev/linkedin-post-search-apis/anysite/300-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $300 monthly | 60.6 | 86 | $0.079 per 1,000 posts when each call returns 20 posts | 2026-10-25 |
+| 12 | [ScrapeAtlas](https://datacircle.dev/linkedin-post-search-apis/scrapeatlas/19-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $19 pack | 59.8 | 91 | $0.38 per 1,000 posts when each call returns 10 posts | 2026-10-28 |
+| 13 | [RichAPI](https://datacircle.dev/linkedin-post-search-apis/richapi/100-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $100 pack | 58.9 | 76 | $2.00 per 1,000 posts | 2026-10-25 |
+| 14 | [API Direct](https://datacircle.dev/linkedin-post-search-apis/api-direct/pay-as-you-go?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | pay as you go, Pay per request | 56.2 | 73 | $0.30 per 1,000 posts when each call returns 20 posts | 2026-10-25 |
+| 15 | [PreceptAI](https://datacircle.dev/linkedin-post-search-apis/preceptai/109-monthly-core-post-v1-leads-post-search-discover-people-from-linkedin-posts?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | £109 (about $145) monthly, Core | 55.9 | 100 | $4.85 per 1,000 posts | 2026-11-18 |
+| 16 | [Captapi](https://datacircle.dev/linkedin-post-search-apis/captapi/9-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $9 monthly | 55.6 | 83 | $3.60 per 1,000 posts | 2026-10-28 |
+| 17 | [Bridgly](https://datacircle.dev/linkedin-post-search-apis/bridgly/top-up-from-5?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $5 | 52.5 | 74 | $2.00 per 1,000 posts | 2026-11-08 |
+| 18 | [RouterGrowth](https://datacircle.dev/linkedin-post-search-apis/routergrowth/499-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $499 monthly | 52.4 | 77 | $2.60 per 1,000 posts | 2026-10-25 |
+| 19 | [FetchGoblin](https://datacircle.dev/linkedin-post-search-apis/fetchgoblin/top-up-from-5?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $5 | 52.2 | 92 |  | 2026-11-08 |
+| 20 | [Datamagnet](https://datacircle.dev/linkedin-post-search-apis/datamagnet/top-up-from-5?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $5 | 52.2 | 91 |  | 2026-10-26 |
+| 21 | [Octolens](https://datacircle.dev/linkedin-post-search-apis/octolens/199-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $199 monthly | 51.5 | 87 | $13.27 per 1,000 posts | 2026-11-04 |
+| 22 | [SociaVault](https://datacircle.dev/linkedin-post-search-apis/sociavault/29-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 pack | 51.3 | 91 |  | 2026-10-29 |
+| 23 | [ScrapeCreators](https://datacircle.dev/linkedin-post-search-apis/scrapecreators/47-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $47 pack | 51 | 93 |  | 2026-10-28 |
+| 24 | [Social Fetch](https://datacircle.dev/linkedin-post-search-apis/social-fetch/14-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $14 pack | 50.9 | 91 |  | 2026-10-28 |
+| 25 | [ScrapeIO](https://datacircle.dev/linkedin-post-search-apis/scrapeio/47-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $47 pack | 50.8 | 92 |  | 2026-11-11 |
+| 26 | [Layrcake](https://datacircle.dev/linkedin-post-search-apis/layrcake/top-up-from-20?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | top-up from $20 | 46.7 | 66 | $5.00 per 1,000 posts | 2026-11-11 |
+| 27 | [SocialListeningAPI](https://datacircle.dev/linkedin-post-search-apis/sociallisteningapi/20-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $20 pack | 45.9 | 73 |  | 2026-10-27 |
+| 28 | [B2BProfile API](https://datacircle.dev/linkedin-post-search-apis/b2bprofile-api/199-monthly-business-scale-get-v1-posts-search-search-public-b2b-posts-discussions-api-for-linkedin?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $199 monthly, Business / Scale | 58.7 | 29 | $0.08 per 1,000 posts | 2026-11-11 |
+| 29 | [CommunityTracker](https://datacircle.dev/linkedin-post-search-apis/communitytracker/4-99-pack?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $4.99 pack | 26 | 34 |  | 2026-11-18 |
+| 30 | [Superagnt](https://datacircle.dev/linkedin-post-search-apis/superagnt/29-monthly-data-credits-small-post-v1-data-linkedin-search-posts?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $29 monthly, Data Credits Small | 0 | 0 |  | 2026-11-08 |
 
 A script scores each answer, with no model and no person judging, the same way for every provider of this API. We score each plan on five parts and scale the total to 100: price 40, accuracy 40, cost to get started 10, bundled calls 10 and performance 10. We list the top group first, the plans that get at least half as many answers right as the most accurate one, then the other plans, each group by Overall score.
 
-These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev) when you quote them.
+These rows are in [benchmark_results.csv](../benchmark_results.csv) with every other API's. Free to use under CC BY 4.0: please link to [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) when you quote them.
