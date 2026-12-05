@@ -1,6 +1,6 @@
 # X (Twitter) post search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 TwitterAPI.io ranks first in our benchmark, with an Overall score of 67.8 out of 100. TwitterAPI.io scores 98 out of 100 for accuracy. On accuracy alone, ProLevelMax scores highest: 99 out of 100. TwitterAPI.io's plan "$10 pack" costs $0.15 per 1,000 posts. We rank 3 providers. We last tested them on 2026-11-20. Our price sheet lists 54 X (Twitter) post search API providers: [X (Twitter) post search API pricing](https://datacircle.dev/x-twitter-post-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

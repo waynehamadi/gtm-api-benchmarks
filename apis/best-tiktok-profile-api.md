@@ -1,6 +1,6 @@
 # TikTok profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Tapline ranks first in our benchmark, with an Overall score of 84.8 out of 100. Tapline scores 91 out of 100 for accuracy. Tapline's plan "$199 monthly" costs $0.20 per 1,000 profiles. We rank 63 providers. We last tested them on 2026-12-02. Our price sheet lists 214 TikTok profile API providers: [TikTok profile API pricing](https://datacircle.dev/tiktok-profile-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

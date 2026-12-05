@@ -1,6 +1,6 @@
 # Address autocomplete API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 PostGrid ranks first in our benchmark, with an Overall score of 87.2 out of 100. PostGrid scores 77 out of 100 for accuracy. On accuracy alone, OpenGeocoding scores highest: 78 out of 100. PostGrid's plan "$84 monthly, International Essential" costs $0 extra per 1,000 searches. The $84 monthly price covers any number of searches. We rank 30 providers. We last tested them on 2026-11-24. Our price sheet lists 79 address autocomplete API providers: [Address autocomplete API pricing](https://datacircle.dev/address-autocomplete-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

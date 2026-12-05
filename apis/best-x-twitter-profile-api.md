@@ -1,6 +1,6 @@
 # X (Twitter) profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 XCROP ranks first in our benchmark, with an Overall score of 74.8 out of 100. XCROP scores 55 out of 100 for accuracy. On accuracy alone, TwittrAPI and 5 others score highest, with 78 out of 100 each. XCROP's plan "$2.90 pack, Pay as You Go, User Lookup" costs $0.081 per 1,000 profiles. We rank 65 providers. We last tested them on 2026-12-01.
 

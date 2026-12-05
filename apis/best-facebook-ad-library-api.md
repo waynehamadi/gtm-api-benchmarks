@@ -1,6 +1,6 @@
 # Facebook Ad Library API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 80 out of 100. Scrappa scores 57 out of 100 for accuracy. On accuracy alone, Scrape.ly scores highest: 78 out of 100. Scrappa's plan "$10 pack" costs $0.03 per 1,000 ads when each call returns 10 ads. We rank 22 providers. We last tested them on 2026-11-24.
 

@@ -1,6 +1,6 @@
 # LinkedIn company post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Tapline ranks first in our benchmark, with an Overall score of 84.1 out of 100. Tapline scores 80 out of 100 for accuracy. On accuracy alone, HarvestAPI scores highest: 88 out of 100. Tapline's plan "$499 monthly" costs $0.013 per 1,000 posts when each call returns 10 posts. We rank 32 providers. We last tested them on 2026-11-27. Our price sheet lists 111 LinkedIn company post API providers: [LinkedIn company post API pricing](https://datacircle.dev/linkedin-company-post-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

@@ -1,6 +1,6 @@
 # Google Play API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 AppSkyline ranks first in our benchmark, with an Overall score of 82.9 out of 100. AppSkyline scores 81 out of 100 for accuracy. On accuracy alone, Zembra scores highest: 88 out of 100. AppSkyline's plan "free" costs nothing. We rank 14 providers. We last tested them on 2026-12-02. Our price sheet lists 72 Google Play API providers: [Google Play API pricing](https://datacircle.dev/google-play-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

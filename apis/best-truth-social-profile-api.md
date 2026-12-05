@@ -1,6 +1,6 @@
 # Truth Social profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 95 out of 100. Scrappa scores 100 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 profiles. We rank 10 providers. We last tested them on 2026-11-16. Our price sheet lists 30 Truth Social profile API providers: [Truth Social profile API pricing](https://datacircle.dev/truth-social-profile-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

@@ -1,6 +1,6 @@
 # LinkedIn Ad Library API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Stophy ranks first in our benchmark, with an Overall score of 71.5 out of 100. Stophy scores 47 out of 100 for accuracy. On accuracy alone, ScrapeCreators scores highest: 92 out of 100. Stophy's plan "top-up from $500" costs $0.05 per 1,000 ads when each call returns 24 ads. We rank 11 providers. We last tested them on 2026-11-30.
 

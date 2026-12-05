@@ -1,6 +1,6 @@
 # Perplexity scraper API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 CrakSEO ranks first in our benchmark, with an Overall score of 77.9 out of 100. CrakSEO scores 100 out of 100 for accuracy. CrakSEO's plan "$5 pack" costs $18.20 per 1,000 answers. We rank 8 providers. We last tested them on 2026-12-01. Our price sheet lists 86 Perplexity scraper API providers: [Perplexity scraper API pricing](https://datacircle.dev/perplexity-scraper-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

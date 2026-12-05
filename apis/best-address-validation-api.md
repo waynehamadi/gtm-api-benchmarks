@@ -1,6 +1,6 @@
 # Address validation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Click2Mail ranks first in our benchmark, with an Overall score of 66.1 out of 100. Click2Mail scores 54 out of 100 for accuracy. On accuracy alone, Loqate scores highest: 90 out of 100. Click2Mail's plan "free" costs nothing. We rank 12 providers. We last tested them on 2026-12-02. Our price sheet lists 33 address validation API providers: [Address validation API pricing](https://datacircle.dev/address-validation-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

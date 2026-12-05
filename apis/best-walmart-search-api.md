@@ -1,6 +1,6 @@
 # Walmart search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 ScrapeUnblocker ranks first in our benchmark, with an Overall score of 78.4 out of 100. ScrapeUnblocker scores 84 out of 100 for accuracy. On accuracy alone, kwery scores highest: 86 out of 100. ScrapeUnblocker's plan "€299 monthly" costs $0.76 per 1,000 searches. We rank 22 providers. We last tested them on 2026-11-24. Our price sheet lists 75 Walmart search API providers: [Walmart search API pricing](https://datacircle.dev/walmart-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

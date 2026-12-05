@@ -1,6 +1,6 @@
 # Telegram channel API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 TrueScrape ranks first in our benchmark, with an Overall score of 80.9 out of 100. TrueScrape scores 100 out of 100 for accuracy. TrueScrape's plan "$500 pack" costs $0.80 per 1,000 channels. We rank 11 providers. We last tested them on 2026-11-27. Our price sheet lists 53 Telegram channel API providers: [Telegram channel API pricing](https://datacircle.dev/telegram-channel-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

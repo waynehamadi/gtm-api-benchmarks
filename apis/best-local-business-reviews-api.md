@@ -1,6 +1,6 @@
 # Local business reviews API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Tapline ranks first in our benchmark, with an Overall score of 81 out of 100. Tapline scores 83 out of 100 for accuracy. Tapline's plan "$499 monthly" costs $0.0062 per 1,000 reviews when each call returns 60 reviews. We rank 23 providers. We last tested them on 2026-11-30.
 

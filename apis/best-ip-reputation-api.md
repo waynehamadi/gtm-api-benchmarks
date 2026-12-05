@@ -1,6 +1,6 @@
 # IP reputation API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 CheckIP.me ranks first in our benchmark, with an Overall score of 89.2 out of 100. CheckIP.me scores 95 out of 100 for accuracy. On accuracy alone, Pipeworx and Scamalytics score highest, with 100 out of 100 each. CheckIP.me's plan "free" costs nothing. We rank 43 providers. We last tested them on 2026-12-01. Our price sheet lists 109 IP reputation API providers: [IP reputation API pricing](https://datacircle.dev/ip-reputation-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

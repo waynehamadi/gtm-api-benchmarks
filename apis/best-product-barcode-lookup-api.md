@@ -1,6 +1,6 @@
 # Product barcode lookup API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 EAN-DB ranks first in our benchmark, with an Overall score of 52.5 out of 100. EAN-DB scores 27 out of 100 for accuracy. On accuracy alone, EcomSource scores highest: 44 out of 100. EAN-DB's plan "€249 pack" costs $0.93 per 1,000 barcodes. We rank 14 providers. We last tested them on 2026-11-30. Our price sheet lists 21 product barcode lookup API providers: [Product barcode lookup API pricing](https://datacircle.dev/product-barcode-lookup-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

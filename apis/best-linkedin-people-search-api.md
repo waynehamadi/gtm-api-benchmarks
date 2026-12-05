@@ -1,6 +1,6 @@
 # LinkedIn people search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 EnrichGrid ranks first in our benchmark, with an Overall score of 86.8 out of 100. EnrichGrid scores 93 out of 100 for accuracy. On accuracy alone, Goma scores highest: 97 out of 100. EnrichGrid's plan "$299 monthly" costs $0.12 per 1,000 people when each call returns 10 people. We rank 28 providers. We last tested them on 2026-11-24. Our price sheet lists 95 LinkedIn people search API providers: [LinkedIn people search API pricing](https://datacircle.dev/linkedin-people-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

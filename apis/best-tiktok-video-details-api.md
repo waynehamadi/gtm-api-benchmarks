@@ -1,6 +1,6 @@
 # TikTok video details API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 ShortVidAPI ranks first in our benchmark, with an Overall score of 75.7 out of 100. ShortVidAPI scores 70 out of 100 for accuracy. On accuracy alone, ScrapeCreators scores highest: 90 out of 100. ShortVidAPI's plan "$199 monthly" costs $0.40 per 1,000 videos. We rank 16 providers. We last tested them on 2026-11-23. Our price sheet lists 57 TikTok video details API providers: [TikTok video details API pricing](https://datacircle.dev/tiktok-video-details-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

@@ -1,6 +1,6 @@
 # Capterra review API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 ScraperCompany ranks first in our benchmark, with an Overall score of 59.9 out of 100. ScraperCompany scores 51 out of 100 for accuracy. On accuracy alone, ProLevelMax scores highest: 93 out of 100. ScraperCompany's plan "$20 pack" costs $0.16 per 1,000 reviews when each call returns 25 reviews. We rank 9 providers. We last tested them on 2026-11-19. Our price sheet lists 21 Capterra review API providers: [Capterra review API pricing](https://datacircle.dev/capterra-review-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

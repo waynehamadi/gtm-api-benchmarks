@@ -1,6 +1,6 @@
 # Truth Social post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 92.7 out of 100. Scrappa scores 89 out of 100 for accuracy. On accuracy alone, ScrapeCreators scores highest: 98 out of 100. Scrappa's plan "$250 pack" costs $0.013 per 1,000 posts when each call returns 20 posts. We rank 4 providers. We last tested them on 2026-11-15. Our price sheet lists 31 Truth Social post API providers: [Truth Social post API pricing](https://datacircle.dev/truth-social-post-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

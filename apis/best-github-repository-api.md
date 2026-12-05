@@ -1,6 +1,6 @@
 # GitHub repository API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 75.3 out of 100. Scrappa scores 68 out of 100 for accuracy. Scrappa's plan "$10 pack" costs $0.30 per 1,000 repositories. We rank 19 providers. We last tested them on 2026-11-16. Our price sheet lists 56 GitHub repository API providers: [GitHub repository API pricing](https://datacircle.dev/github-repository-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

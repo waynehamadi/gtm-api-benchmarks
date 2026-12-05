@@ -1,6 +1,6 @@
 # Search autocomplete API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 SERPHouse ranks first in our benchmark, with an Overall score of 71.4 out of 100. SERPHouse scores 94 out of 100 for accuracy. SERPHouse's plan "$49.99 monthly" costs $0.31 per 1,000 queries. We rank 17 providers. We last tested them on 2026-11-27. Our price sheet lists 92 search autocomplete API providers: [Search autocomplete API pricing](https://datacircle.dev/search-autocomplete-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

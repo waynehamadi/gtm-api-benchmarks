@@ -1,6 +1,6 @@
 # Amazon review API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 ReefAPI ranks first in our benchmark, with an Overall score of 72.1 out of 100. ReefAPI scores 48 out of 100 for accuracy. On accuracy alone, YepAPI scores highest: 90 out of 100. ReefAPI's plan "$200 monthly" costs $0.027 per 1,000 reviews when each call returns 25 reviews. We rank 9 providers. We last tested them on 2026-12-01. Our price sheet lists 23 Amazon review API providers: [Amazon review API pricing](https://datacircle.dev/amazon-review-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

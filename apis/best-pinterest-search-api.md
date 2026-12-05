@@ -1,6 +1,6 @@
 # Pinterest search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 ScrapeAtlas ranks first in our benchmark, with an Overall score of 85.7 out of 100. ScrapeAtlas scores 100 out of 100 for accuracy. ScrapeAtlas's plan "$249 pack" costs $1.25 per 1,000 searches. We rank 14 providers. We last tested them on 2026-11-25. Our price sheet lists 46 Pinterest search API providers: [Pinterest search API pricing](https://datacircle.dev/pinterest-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

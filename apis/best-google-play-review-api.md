@@ -1,6 +1,6 @@
 # Google Play review API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 SignalShelf ranks first in our benchmark, with an Overall score of 84.6 out of 100. SignalShelf scores 84 out of 100 for accuracy. On accuracy alone, EveryInfra scores highest: 94 out of 100. SignalShelf's plan "$499 pack" costs $0.005 per 1,000 reviews when each call returns 100 reviews. We rank 14 providers. We last tested them on 2026-12-01.
 

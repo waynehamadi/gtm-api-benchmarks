@@ -1,6 +1,6 @@
 # GitHub profile API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 85.4 out of 100. Scrappa scores 96 out of 100 for accuracy. On accuracy alone, ReefAPI and GitHub score highest, with 98 out of 100 each. Scrappa's plan "$10 pack" costs $0.30 per 1,000 profiles. We rank 11 providers. We last tested them on 2026-11-15. Our price sheet lists 47 GitHub profile API providers: [GitHub profile API pricing](https://datacircle.dev/github-profile-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

@@ -1,6 +1,6 @@
 # Company hierarchy API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 DiscoLike ranks first in our benchmark, with an Overall score of 63.5 out of 100. DiscoLike scores 100 out of 100 for accuracy. DiscoLike's plan "$99 monthly" costs $3.50 per 1,000 companies. We rank 14 providers. We last tested them on 2026-11-23. Our price sheet lists 123 company hierarchy API providers: [Company hierarchy API pricing](https://datacircle.dev/company-hierarchy-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 
@@ -14,7 +14,7 @@ Every plan below is on our ranking page, [Company hierarchy API: best providers 
 | 4 | [SEC API](https://datacircle.dev/company-hierarchy-apis/sec-api/239-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $239 monthly | 27.9 | 14 |  | 2026-11-15 |
 | 5 | [Charity Commission](https://datacircle.dev/company-hierarchy-apis/charity-commission/free-register-of-charities-get-linkedcharities-registerednumber-suffix?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | free, Register of Charities | 90.9 | 100 | $0.00 per 1,000 companies | 2026-11-09 |
 | 6 | [Edgrapi](https://datacircle.dev/company-hierarchy-apis/edgrapi/10-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | $10 monthly | 70.7 | 90 | $2.00 per 1,000 companies | 2026-11-09 |
-| 7 | [Insourcia](https://datacircle.dev/company-hierarchy-apis/insourcia/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €49 monthly | 67.9 | 73 | $5.51 per 1,000 companies | 2026-11-17 |
+| 7 | [Insourcia](https://datacircle.dev/company-hierarchy-apis/insourcia/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | €49 monthly | 67.9 | 73 | $5.51 per 1,000 companies |  |
 | 8 | [Firmainfo](https://datacircle.dev/company-hierarchy-apis/firmainfo/kr499-monthly-builder-get-api-v1-companies-company-id-group?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | kr499 (about $50) monthly, Builder | 66.7 | 80 | $2.02 per 1,000 companies | 2026-11-16 |
 | 9 | [Registrum](https://datacircle.dev/company-hierarchy-apis/registrum/49-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | £49 (about $65) monthly | 61.5 | 100 | $16.34 per 1,000 companies | 2026-11-09 |
 | 10 | [AnalizaFirm](https://datacircle.dev/company-hierarchy-apis/analizafirm/pln-299-monthly?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks) | PLN 299 (about $77) monthly | 56.9 | 50 | $19.25 per 1,000 companies | 2026-11-17 |

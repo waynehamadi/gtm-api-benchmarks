@@ -1,6 +1,6 @@
 # Tech stack API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 JobsPipe ranks first in our benchmark, with an Overall score of 69 out of 100. JobsPipe scores 69 out of 100 for accuracy. JobsPipe's plan "top-up from $9.80, Credit pack without an account, Stack Scan" costs $1.96 per 1,000 companies. We rank 65 providers. We last tested them on 2026-11-30.
 

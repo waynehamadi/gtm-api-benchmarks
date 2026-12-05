@@ -1,6 +1,6 @@
 # Rank tracking API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Searlo ranks first in our benchmark, with an Overall score of 47.6 out of 100. Searlo scores 36 out of 100 for accuracy. Searlo's plan "$29.99 pack, Builder" costs $12.00 per 1,000 checks. We rank 6 providers. We last tested them on 2026-12-01. Our price sheet lists 44 rank tracking API providers: [Rank tracking API pricing](https://datacircle.dev/rank-tracking-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

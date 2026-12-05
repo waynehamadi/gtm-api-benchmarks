@@ -1,6 +1,6 @@
 # Google Shopping search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 SerpKite ranks first in our benchmark, with an Overall score of 74.9 out of 100. SerpKite scores 71 out of 100 for accuracy. On accuracy alone, GloryCloud scores highest: 79 out of 100. SerpKite's plan "$300 pack" costs $0.60 per 1,000 searches. We rank 24 providers. We last tested them on 2026-11-29. Our price sheet lists 74 Google Shopping search API providers: [Google Shopping search API pricing](https://datacircle.dev/google-shopping-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

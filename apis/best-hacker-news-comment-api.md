@@ -1,6 +1,6 @@
 # Hacker News comment API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Algolia ranks first in our benchmark, with an Overall score of 90.7 out of 100. Algolia scores 100 out of 100 for accuracy. Algolia's plan "free" costs nothing. We rank 7 providers. We last tested them on 2026-11-23. Our price sheet lists 29 Hacker News comment API providers: [Hacker News comment API pricing](https://datacircle.dev/hacker-news-comment-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

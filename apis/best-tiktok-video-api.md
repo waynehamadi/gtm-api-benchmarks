@@ -1,6 +1,6 @@
 # TikTok video API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Litescrape ranks first in our benchmark, with an Overall score of 80.4 out of 100. Litescrape scores 70 out of 100 for accuracy. On accuracy alone, FetchGoblin, Social Fetch and SociaVault score highest, with 87 out of 100 each. Litescrape's plan "top-up from $10" costs $0.0043 per 1,000 videos when each call returns 35 videos. We rank 52 providers. We last tested them on 2026-11-30. Our price sheet lists 177 TikTok video API providers: [TikTok video API pricing](https://datacircle.dev/tiktok-video-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

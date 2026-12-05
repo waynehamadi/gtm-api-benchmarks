@@ -1,6 +1,6 @@
 # X (Twitter) post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Scrappa ranks first in our benchmark, with an Overall score of 65.7 out of 100. Scrappa scores 46 out of 100 for accuracy. On accuracy alone, twitr.sh scores highest: 71 out of 100. Scrappa's plan "$25 pack" costs $0.015 per 1,000 posts when each call returns 20 posts. We rank 60 providers. We last tested them on 2026-12-01. Our price sheet lists 168 X (Twitter) post API providers: [X (Twitter) post API pricing](https://datacircle.dev/x-twitter-post-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

@@ -1,6 +1,6 @@
 # Website screenshot API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 PagePeeker ranks first in our benchmark, with an Overall score of 77.6 out of 100. PagePeeker scores 55 out of 100 for accuracy. On accuracy alone, Website Screenshot World scores highest: 74 out of 100. PagePeeker's plan "$25 monthly" costs $0.50 per 1,000 screenshots. We rank 20 providers. We last tested them on 2026-11-30. Our price sheet lists 66 website screenshot API providers: [Website screenshot API pricing](https://datacircle.dev/website-screenshot-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

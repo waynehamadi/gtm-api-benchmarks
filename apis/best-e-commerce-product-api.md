@@ -1,6 +1,6 @@
 # E-commerce product API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Iframely ranks first in our benchmark, with an Overall score of 77 out of 100. Iframely scores 71 out of 100 for accuracy. On accuracy alone, Zyte scores highest: 78 out of 100. Iframely's plan "$399 monthly, Enterprise" costs $0.80 per 1,000 products. We rank 8 providers. We last tested them on 2026-12-01. Our price sheet lists 19 e-commerce product API providers: [E-commerce product API pricing](https://datacircle.dev/e-commerce-product-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

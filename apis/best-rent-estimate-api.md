@@ -1,6 +1,6 @@
 # Rent estimate API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Zillapi ranks first in our benchmark, with an Overall score of 65.2 out of 100. Zillapi scores 70 out of 100 for accuracy. Zillapi's plan "$5 monthly" costs $5.00 per 1,000 addresses. We rank 4 providers. We last tested them on 2026-11-22. Our price sheet lists 16 rent estimate API providers: [Rent estimate API pricing](https://datacircle.dev/rent-estimate-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

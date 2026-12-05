@@ -1,6 +1,6 @@
 # Zhihu question answer API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 EveryInfra ranks first in our benchmark, with an Overall score of 84.6 out of 100. EveryInfra scores 74 out of 100 for accuracy. On accuracy alone, SandBase and ProLevelMax score highest, with 91 out of 100 each. EveryInfra's plan "$10 pack" costs $0.04 per 1,000 answers when each call returns 20 answers. We rank 4 providers. We last tested them on 2026-11-23. Our price sheet lists 18 Zhihu question answer API providers: [Zhihu question answer API pricing](https://datacircle.dev/zhihu-question-answer-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

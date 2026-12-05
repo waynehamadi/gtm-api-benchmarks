@@ -1,6 +1,6 @@
 # Telegram channel post API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 TrueScrape ranks first in our benchmark, with an Overall score of 75.5 out of 100. TrueScrape scores 89 out of 100 for accuracy. TrueScrape's plan "$500 pack" costs $0.04 per 1,000 posts when each call returns 20 posts. We rank 9 providers. We last tested them on 2026-11-23. Our price sheet lists 51 Telegram channel post API providers: [Telegram channel post API pricing](https://datacircle.dev/telegram-channel-post-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

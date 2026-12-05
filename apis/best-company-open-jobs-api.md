@@ -1,6 +1,6 @@
 # Company job openings API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 OpenKrill ranks first in our benchmark, with an Overall score of 73.3 out of 100. OpenKrill scores 55 out of 100 for accuracy. On accuracy alone, ScrapeUnblocker scores highest: 91 out of 100. OpenKrill's plan "free, find_company_jobs" costs nothing, up to 750,000 calls a month. We rank 47 providers. We last tested them on 2026-12-02. Our price sheet lists 113 company job openings API providers: [Company open jobs API pricing](https://datacircle.dev/company-open-jobs-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

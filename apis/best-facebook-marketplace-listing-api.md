@@ -1,6 +1,6 @@
 # Facebook Marketplace listing API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 SocialAPIs ranks first in our benchmark, with an Overall score of 67.6 out of 100. SocialAPIs scores 93 out of 100 for accuracy. SocialAPIs's plan "$179 monthly" costs $1.49 per 1,000 listings. We rank 8 providers. We last tested them on 2026-11-18. Our price sheet lists 38 Facebook Marketplace listing API providers: [Facebook Marketplace listing API pricing](https://datacircle.dev/facebook-marketplace-listing-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

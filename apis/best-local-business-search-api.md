@@ -1,6 +1,6 @@
 # Local business search API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 Longdo Map ranks first in our benchmark, with an Overall score of 49.9 out of 100. Longdo Map scores 60 out of 100 for accuracy. On accuracy alone, OutreachPilot scores highest: 63 out of 100. Longdo Map's plan "฿13,750 (about $411) monthly, Basic" costs $0.034 per 1,000 places when each call returns 20 places. We rank 108 providers. We last tested them on 2026-12-02. Our price sheet lists 243 local business search API providers: [Local business search API pricing](https://datacircle.dev/local-business-search-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks).
 

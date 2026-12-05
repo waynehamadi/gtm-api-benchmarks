@@ -1,6 +1,6 @@
 # Related keywords API: best providers in 2026
 
-We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,683 providers of 169 kinds of API.
+We are Datacircle, at [datacircle.dev](https://datacircle.dev/?utm_source=github.com&utm_medium=referral&utm_campaign=gtm-api-benchmarks). We gave the same tests to 1,686 providers of 169 kinds of API.
 
 DataForSEO ranks first in our benchmark, with an Overall score of 61.2 out of 100. DataForSEO scores 87 out of 100 for accuracy. DataForSEO's plan "top-up from $50, Pay as you go, Keyword Ideas" costs $0.12 per 1,000 keywords. We rank 23 providers. We last tested them on 2026-12-01.
 
